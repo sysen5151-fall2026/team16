@@ -24,7 +24,7 @@ The classroom ratings apply to one release of final integration, using a local m
 | AI-05 | Abandoned dependency | PA.6, local model adapter | 1 / 2 / 2 / 2 | 2 / 2 | The classroom package declares no third-party npm dependencies. A fresh Windows checkout ran successfully, and the model-disabled path passed 81/81 checks. |
 | AI-06 | Unintended data egress | PA.6.1, P-NFR.02 | 2 / 1 / 1 / 2 | 1 / 2 | The model endpoint is loopback-only. The dataset is synthetic. Log and JSON export destinations had yet to be checked end to end at the time of the assessment. |
 
-[Windows integration verification](https://github.com/sysen5151-fall2026/team16/blob/a031f314dbd3bd17b9e7485935cc732d9840e71e/docs/integration-verification.md) · [Ask PANTRI evaluation](https://github.com/sysen5151-fall2026/team16/blob/a031f314dbd3bd17b9e7485935cc732d9840e71e/docs/integration-verification.md#live-interpretation-evaluation) · [Model-on and model-off checks](https://github.com/sysen5151-fall2026/team16/blob/a031f314dbd3bd17b9e7485935cc732d9840e71e/docs/integration-verification.md#final-review-verification).
+[Windows integration verification](integration-verification.md) · [Ask PANTRI evaluation](integration-verification.md#live-interpretation-evaluation) · [Model-on and model-off checks](integration-verification.md#final-review-verification).
 
 ## Control before operation
 

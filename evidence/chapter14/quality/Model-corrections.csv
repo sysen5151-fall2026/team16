@@ -1,0 +1,224 @@
+﻿Type,Source,Field or relationship,Value or target,Evidence
+Field,UC.A.199041 [199041],number,UC.A.199041,Verified by comparing the two native project exports.
+Field,UC.A.199042 [199042],number,UC.A.199042,Verified by comparing the two native project exports.
+Field,UC.A.199043 [199043],number,UC.A.199043,Verified by comparing the two native project exports.
+Field,UC.A.199045 [199045],number,UC.A.199045,Verified by comparing the two native project exports.
+Field,UC.A.199046 [199046],number,UC.A.199046,Verified by comparing the two native project exports.
+Field,UC.A.199051 [199051],number,UC.A.199051,Verified by comparing the two native project exports.
+Field,UC.A.199055 [199055],number,UC.A.199055,Verified by comparing the two native project exports.
+Field,UC.A.199061 [199061],number,UC.A.199061,Verified by comparing the two native project exports.
+Field,UC.0 [199011],number,UC.0,Verified by comparing the two native project exports.
+Field,UC.2.IO.01 [272737],description,Restaurant/ingredient-scoped inventory-view request. Refinement of existing P-IO.01; does not request a stock change.<p>Legacy diagram step 1.</p>,Verified by comparing the two native project exports.
+Field,UC.2.IO.01 [272737],name,Inventory Status View Request,Verified by comparing the two native project exports.
+Field,UC.2.IO.02 [272738],description,Scoped inventory lookup under existing authorization constraints. Refinement of P-IF.01.<p>Legacy diagram step 1.1.</p>,Verified by comparing the two native project exports.
+Field,UC.2.IO.02 [272738],name,Scoped Inventory Query,Verified by comparing the two native project exports.
+Field,UC.2.IO.03 [272739],description,"Current recorded quantities, units and retained correction summary if present. Refines P-IF.08; explicit unknown values and restaurant/request association are preserved.<p>Legacy diagram step 1.2.</p>",Verified by comparing the two native project exports.
+Field,UC.2.IO.03 [272739],name,Scoped Inventory Records,Verified by comparing the two native project exports.
+Field,UC.2.IO.04 [272740],description,"Current inventory display with quantities, units, expiration and explicit uncertainty. Refines P-IO.08. This is not the later detailed correction-history response.<p>Legacy diagram step 2.</p>",Verified by comparing the two native project exports.
+Field,UC.2.IO.04 [272740],name,Inventory and Expiration Information,Verified by comparing the two native project exports.
+Field,UC.2.IO.05 [273096],description,Non-triggering expiration-lookup context accompanying the scoped inventory records from UC.2.3 to UC.2.3A. The inventory record token enables the action; this context does not add an independent prerequisite. Same-scope refinement of P-IF.01.<p>Legacy diagram step 1.3.</p>,Verified by comparing the two native project exports.
+Field,UC.2.IO.05 [273096],name,Expiration Data Query,Verified by comparing the two native project exports.
+Field,UC.2.IO.06 [273097],description,"Scoped inventory records enriched with recorded expiration dates and explicit unknowns, preserving quantities, units and source association for inventory-status assembly. Existing P-IF.08 payload refinement.<p>Legacy diagram step 1.4.</p>",Verified by comparing the two native project exports.
+Field,UC.2.IO.06 [273097],name,Recorded Expiration Data,Verified by comparing the two native project exports.
+Field,UC.2.IO.07 [273098],description,Prepared inventory/expiration display data. Internal presentation refinement of existing P-IF.08; not a new architecture arrow.<p>Legacy diagram step 1.5.</p>,Verified by comparing the two native project exports.
+Field,UC.2.IO.07 [273098],name,Inventory Display Data,Verified by comparing the two native project exports.
+Field,UC.2.IO.09 [273100],description,"Read-only history request, restaurant, ingredient scope and period. Reuses existing P-IO.01.<p>Legacy diagram step 3.</p>",Verified by comparing the two native project exports.
+Field,UC.2.IO.09 [273100],name,Correction History View Request,Verified by comparing the two native project exports.
+Field,UC.2.IO.10 [273101],description,Existing inventory query specialized to retained corrections; same authorized scope and association.<p>Legacy diagram step 3.1.</p>,Verified by comparing the two native project exports.
+Field,UC.2.IO.10 [273101],name,Scoped Correction History Query,Verified by comparing the two native project exports.
+Field,UC.2.IO.11 [273102],description,"One/multiple corrections including prior/new quantity, unit, reason, user and time, or explicit no-history; no mutation.<p>Legacy diagram step 3.2.</p>",Verified by comparing the two native project exports.
+Field,UC.2.IO.11 [273102],name,Retained Correction Details,Verified by comparing the two native project exports.
+Field,UC.2.IO.12 [273103],description,Associated chronological history or explicit no-history display; existing inventory-information output.<p>Legacy diagram step 4.</p>,Verified by comparing the two native project exports.
+Field,UC.2.IO.12 [273103],name,Inventory Correction History,Verified by comparing the two native project exports.
+Entity,VVT.TERM.01 [325054],created,VVT.TERM.01,"Project name for the restaurant ingredient planning and coordination system modeled as Asset 1.1. It covers the recorded workflows of managers, restaurant staff, suppliers, recovery partners and support staff."
+Entity,P-F.0.5.2.1 [325055],created,P-F.0.5.2.1,The local Ollama runtime receives the qualitative advice context and returns a candidate string or model failure. The adapter checks the returned candidate before display. The operating product implements this exchange in its local model adapter and exercises it in classroom-demo/tests/model-adapter.test.cjs.
+Entity,P-F.0.5.2.2 [325078],created,P-F.0.5.2.2,The local model adapter validates candidate text before the planning view can display it. It checks model advice against the selected ingredient and excludes model-supplied quantities. A failed check selects the deterministic fallback. The model-adapter regression covers the containment rule.
+Relationship,P-SFR.03 [265659],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.01 [246355],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.3 [265066],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-DFR.03 [297544],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.14 [265059],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-NFR.03 [265031],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.13 [269389],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.1.5 [265071],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.11 [246368],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-NFR.01 [265029],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.1 [265068],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.18 [269399],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.9 [265060],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.10 [246366],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.13 [246370],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.03 [246357],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-DFR.04 [297546],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-DFR.02 [297542],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-SFR.01 [265657],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.21 [269405],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.22 [319916],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.04 [269371],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.06 [246361],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.1.6 [265070],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.02 [246356],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.3.3 [265056],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.09 [246365],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.5 [265064],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-SFR.02 [265658],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.08 [269379],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.6 [265063],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.06 [269375],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.1.2 [265074],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.1.1 [265075],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.14 [269391],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.08 [246364],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.15 [269393],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.3.2 [265057],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.7 [265062],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.11 [269385],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.8 [265061],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.1.7 [265069],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.3.1 [265058],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.3.5 [265054],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.10 [269383],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.20 [269403],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.15 [246372],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.4 [265065],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-NFR.02 [265030],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.05 [269373],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-DFR.01 [297540],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.14 [246371],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.1.4 [265072],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-DFR.05 [297548],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.17 [269397],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.16 [269395],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.03 [269369],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-DFR.06 [297550],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.2.2 [265067],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.12 [246369],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-SFR.04 [265660],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.04 [246359],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.19 [269401],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-SFR.05 [265661],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.07 [269377],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.03A [246358],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.05 [246360],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.1.3 [265073],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.09 [269381],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,SR.07 [246363],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.12 [269387],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.01 [269365],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,1.3.4 [265055],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-AFR.02 [269367],relates,VVT.TERM.01 [325054],Native requirement uses the exact defined project name.
+Relationship,P-F.0.5.2.1 [325055],decomposes,P-F.0.5.2 [269333],PA.2.6 and the loopback exchange describe the runtime response. The model-adapter regression inspects the request and returned advice.
+Relationship,P-F.0.5.2.1 [325055],performed by,PA.2.6 [319914],PA.2.6 and the loopback exchange describe the runtime response. The model-adapter regression inspects the request and returned advice.
+Relationship,P-F.0.5.2.1 [325055],receives,P-IF.28 [319910],PA.2.6 and the loopback exchange describe the runtime response. The model-adapter regression inspects the request and returned advice.
+Relationship,P-F.0.5.2.1 [325055],generates,P-IF.29 [319911],PA.2.6 and the loopback exchange describe the runtime response. The model-adapter regression inspects the request and returned advice.
+Relationship,P-F.0.5.2 [269333],receives,P-IF.29 [319911],The parent planning-information function uses the validated response for display or falls back to deterministic text.
+Relationship,SIM.S1 [310211],references,PANTRI_S1_D0_100 - Monte Carlo Simulation [310273],Run artifact names the S1 or S2 configuration. Same relation as existing native simulation evidence.
+Relationship,SIM.S2 [310237],references,PANTRI_S2_D0_100 - Monte Carlo Simulation [310274],Run artifact names the S1 or S2 configuration. Same relation as existing native simulation evidence.
+Relationship,SIM.S1 [310211],references,PANTRI_S1_FINAL_100 - Monte Carlo Simulation [310361],Run artifact names the S1 or S2 configuration. Same relation as existing native simulation evidence.
+Relationship,SIM.S2 [310237],references,PANTRI_S2_FINAL_100 - Monte Carlo Simulation [310362],Run artifact names the S1 or S2 configuration. Same relation as existing native simulation evidence.
+Relationship,SIM.S1 [310211],references,PANTRI_S1_RESOURCES_100 - Monte Carlo Simulation [310366],Run artifact names the S1 or S2 configuration. Same relation as existing native simulation evidence.
+Relationship,SIM.S2 [310237],references,PANTRI_S2_RESOURCES_100 - Monte Carlo Simulation [310367],Run artifact names the S1 or S2 configuration. Same relation as existing native simulation evidence.
+Relationship,P-NFR [265028],source of,P-NFR.01 [265029],"The native document names availability, authorization and recovery as its three obligations."
+Relationship,P-NFR [265028],source of,P-NFR.02 [265030],"The native document names availability, authorization and recovery as its three obligations."
+Relationship,P-NFR [265028],source of,P-NFR.03 [265031],"The native document names availability, authorization and recovery as its three obligations."
+Relationship,P-C.1.3 [297384],satisfies,P-PCR.IF.03 [297592],The two actual conduit endpoints match the named subsystem pair and interface duty.
+Relationship,P-C.2.3 [297393],satisfies,P-PCR.IF.04 [297594],The two actual conduit endpoints match the named subsystem pair and interface duty.
+Relationship,P-C.3.5 [297392],satisfies,P-PCR.IF.05 [297596],The two actual conduit endpoints match the named subsystem pair and interface duty.
+Relationship,P-C.3.6 [297389],satisfies,P-PCR.IF.06 [297598],The two actual conduit endpoints match the named subsystem pair and interface duty.
+Relationship,P-IO.02 [265012],satisfies,P-PCR.IO.01 [297552],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IO.05 [265015],satisfies,P-PCR.IO.02 [297554],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.05 [269344],satisfies,P-PCR.IO.03 [297556],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.14 [269353],satisfies,P-PCR.IO.04 [297558],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.21 [269360],satisfies,P-PCR.IO.05 [297560],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.23 [269362],satisfies,P-PCR.IO.06 [297562],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IO.03 [265013],satisfies,P-PCR.IO.07 [297564],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.16 [269355],satisfies,P-PCR.IO.08 [297566],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IO.11 [265021],satisfies,P-PCR.IO.09 [297568],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.06 [269345],satisfies,P-PCR.IO.10 [297570],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.07 [269346],satisfies,P-PCR.IO.11 [297572],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.12 [269351],satisfies,P-PCR.IO.12 [297574],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.19 [269358],satisfies,P-PCR.IO.13 [297576],The named exchange and required direction match the purchase function allocation.
+Relationship,P-IF.24 [269363],satisfies,P-PCR.IO.14 [297578],The named exchange and required direction match the purchase function allocation.
+Relationship,P-F.0.5.2.2 [325078],decomposes,P-F.0.5.2 [269333],The release model-adapter test distinguishes candidate generation from validation and grounded display.
+Relationship,P-F.0.5.2.2 [325078],performed by,PA.2.5 [319899],The release model-adapter test distinguishes candidate generation from validation and grounded display.
+Relationship,P-F.0.5.2.2 [325078],receives,P-IF.29 [319911],The release model-adapter test distinguishes candidate generation from validation and grounded display.
+Relationship,P-F.0.5.2.2 [325078],satisfies,P-AFR.22 [319916],The release model-adapter test distinguishes candidate generation from validation and grounded display.
+Relationship,P-F.0.5.2.1 [325055],traced from,P-AFR.22 [319916],Candidate generation implements the qualitative-advice portion of the requirement.
+Relationship,P-TR.01 [265032],mitigated by,PA.1.2 [297522],The allocated design component implements a control named in the risk mitigation. The risk remains open.
+Relationship,P-TR.02 [265033],mitigated by,PA.3.2 [297378],The allocated design component implements a control named in the risk mitigation. The risk remains open.
+Relationship,P-TR.02 [265033],mitigated by,PA.3.3 [297379],The allocated design component implements a control named in the risk mitigation. The risk remains open.
+Relationship,P-TR.03 [265034],mitigated by,PA.3.4 [297380],The allocated design component implements a control named in the risk mitigation. The risk remains open.
+Relationship,P-TR.03 [265034],mitigated by,PA.4.3 [297530],The allocated design component implements a control named in the risk mitigation. The risk remains open.
+Relationship,P-TR.04 [265035],mitigated by,PA.6.1 [297534],The allocated design component implements a control named in the risk mitigation. The risk remains open.
+Relationship,P-TR.04 [265035],mitigated by,PA.6.3 [297536],The allocated design component implements a control named in the risk mitigation. The risk remains open.
+Relationship,1.1.3 [265073],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.1.1 [265075],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.1.2 [265074],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.3.1 [265058],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.07 [297564],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-SFR.02 [265658],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.1 [265068],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.3 [265066],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.6 [265063],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.2 [265067],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.01 [297552],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,SR.01 [246355],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,SR.03A [246358],traced to,1.2 [265046],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.1.4 [265072],traced to,1.8 [199005],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-SFR.03 [265659],traced to,1.8 [199005],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.7 [265062],traced to,1.8 [199005],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.3.5 [265054],traced to,1.8 [199005],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,SR.08 [246364],traced to,1.8 [199005],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.1.7 [265069],traced to,1.6 [198994],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.14 [265059],traced to,1.6 [198994],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.8 [265061],traced to,1.6 [198994],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.2.9 [265060],traced to,1.6 [198994],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,1.3.4 [265055],traced to,1.6 [198994],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.09 [297568],traced to,1.4 [265044],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.02 [297554],traced to,1.4 [265044],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,SR.03 [246357],traced to,1.4 [265044],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.18 [269399],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.13 [269389],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.09 [269381],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.07 [269377],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-DFR.03 [297544],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-DFR.04 [297546],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-DFR.02 [297542],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.06 [269375],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.21 [269405],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.04 [269371],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-DFR.06 [297550],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.11 [269385],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-DFR.01 [297540],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.12 [269387],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.17 [269397],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-DFR.05 [297548],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.16 [269395],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.02 [269367],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.03 [269369],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.05 [269373],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.20 [269403],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.01 [269365],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.14 [269391],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.19 [269401],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.15 [269393],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.10 [269383],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-AFR.08 [269379],traced to,1.1 [198986],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.04 [297558],traced to,PA.6 [297376],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.08 [297566],traced to,PA.6 [297376],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.14 [297578],traced to,PA.6 [297376],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IF.06 [297598],traced to,PA.6 [297376],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.12 [297574],traced to,PA.6 [297376],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.06 [297562],traced to,PA.5 [297375],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IF.05 [297596],traced to,PA.5 [297375],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.11 [297572],traced to,PA.5 [297375],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.10 [297570],traced to,PA.5 [297375],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.F.04 [297586],traced to,PA.3 [297373],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.F.02 [297582],traced to,PA.3 [297373],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.F.01 [297580],traced to,PA.3 [297373],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.F.03 [297584],traced to,PA.3 [297373],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.03 [297556],traced to,PA.2 [297372],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IF.04 [297594],traced to,PA.2 [297372],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IF.03 [297592],traced to,PA.1 [297371],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.05 [297560],traced to,PA.1 [297371],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."
+Relationship,P-PCR.IO.13 [297576],traced to,PA.1 [297371],"Native Intelligence explicitly identified this actor, product, or subsystem in the requirement. The target is the canonical architecture object."

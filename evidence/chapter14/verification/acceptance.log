@@ -1,0 +1,20 @@
+✔ Baseline end-to-end path preserves revised quantities through approval, transmission, receipt and status review (9.1152ms)
+✔ An out-of-order send, skipped supplier, or duplicate action is blocked without changing the run (2.9915ms)
+✔ Unchecked or missing explicit approval cannot commit a purchase (1.5765ms)
+✔ Review acknowledgments are required before adjustment and completion (3.1228ms)
+✔ Invalid or empty order edits fail atomically, allowing a subsequent valid edit (2.0934ms)
+✔ Mutating returned snapshots cannot alter approval or transmitted quantities (1.3873ms)
+✔ Recommendation exposes assumptions and distinguishes recorded stock from expired or unknown stock (0.7172ms)
+✔ An expiration date equal to the scenario date is included by the explicitly defined demo rule (0.5408ms)
+✔ PANTRI remains awaiting confirmation until supplier receipt and confirmation are recorded (4.2128ms)
+✔ Independent sessions and exported evidence retain the scope and simulation disclosures (3.1588ms)
+✔ Delivered HTML executes its actual UI handlers through all 22 actions and exports the edited order (18.5396ms)
+✔ UI rejects blank quantity input and allows correction without advancing prematurely (6.5522ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 681.3098

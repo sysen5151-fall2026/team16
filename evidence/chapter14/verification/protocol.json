@@ -1,0 +1,64 @@
+{
+  "baseline": "0b834bcaa3b33abe3683aa95f0c5d3f045b762f6",
+  "needs": [
+    "N.13",
+    "N.14"
+  ],
+  "activities": {
+    "T1": "One fresh fixture. Seven seeded accounts each read its own snapshot. Manager and staff read inventory. Support reads diagnostics. Manager approves one seeded draft. All 11 allowed tasks must complete (decision minimum 95%). On the same fixture four wrong-role tasks (staff purchase approval, supplier and recovery inventory reads, manager support diagnostics) must return 403, expose no protected payload and leave saved business state unchanged. Three independent restaurant fixtures are needed for full pilot coverage.",
+    "T2": "Forty fresh fixtures; ten interruptions at each of four boundaries: edited draft before approval, after persisted approval, after dispatch, after supplier exception. Vary manager quantity from 5 through 14 kg in each stratum. Write one usage, one waste and one corrected count to each fixture. Capture a pre-interruption role-visible record manifest, kill the dedicated server process after the successful response, restart on the same store, sign in again, and compare all business records and nested link fields exactly. Require at least 50 linked records, 100% intact records and links and zero additional purchase commitments on saved dispatch replay. Record time through the first restored snapshot with no latency threshold.",
+    "A1": "Measure trial-level restoration success on the 40 product restarts. Report the fraction per boundary, aggregate Wilson 95% interval as descriptive reference and median/range of restart latency. All 40 complete with intact manifests for bounded pass.",
+    "A2": "Run 10000 paired interruption phases (seed 515114) through the S1 and S2 serial event timelines using the frozen native stage budgets. Sample uniform relative phase within each designed transaction; measure fraction after durable approval but before durable dispatch. Compare each sample proportion to its exact time fraction (absolute error at most 0.02); report paired difference and Monte Carlo SE. Diagnostic model of where recovery is exercised; no field interruption distribution assumed.",
+    "W4": "Run repository root JavaScript suite, root Python requirements/contract suite and integrated classroom suite without editing criteria."
+  },
+  "rows": [
+    [
+      "SR.13",
+      "Test",
+      "T1",
+      "11 allowed tasks, at least 95% complete. All four wrong-role tasks denied, zero protected returns or saved changes. Three-restaurant coverage required for full acceptance."
+    ],
+    [
+      "P-AFR.18",
+      "Test",
+      "T1",
+      "All four prescribed denials return 403, disclose no business records and leave the business state unchanged. Restaurant dimension must be exercised for full scope."
+    ],
+    [
+      "P-NFR.02",
+      "Test",
+      "T1",
+      "Deny 4/4 prepared wrong-role tasks and complete at least 95% of 11 allowed tasks. Report restaurant and task coverage separately."
+    ],
+    [
+      "P-PCR.SW.02",
+      "Test",
+      "T1; W4",
+      "Manager approval succeeds, staff approval is denied with no change. Existing supplier-scope and purchase regressions must pass. Cross-restaurant purchase slice remains required."
+    ],
+    [
+      "SR.14",
+      "Test",
+      "T2; A1",
+      "40/40 post-interruption manifests match. Reference set includes at least 50 confirmed linked records spanning inventory, usage, waste, orders and exceptions. All identifiers, quantities, units, approvals and correction links preserved."
+    ],
+    [
+      "P-AFR.20",
+      "Test",
+      "T2",
+      "Exact structural equality for every restored role-visible business record and its nested link fields across 40 selected current snapshots, including approvals and stock corrections."
+    ],
+    [
+      "P-NFR.03",
+      "Analysis",
+      "T2; A1; A2",
+      "100% of confirmed reference records and links intact across 40 product trials. Report 95% Wilson interval at trial level. A2 separately checks the recovery exposure model within 0.02 of the exact probability per design."
+    ],
+    [
+      "P-PCR.SW.03",
+      "Test",
+      "T2; A1; A2; W4",
+      "All purchase subsets intact at four interruption boundaries; no extra commitment from replay of any of the 20 already dispatched operations. A2 evaluates interruption coverage and the regression suite checks rejected contradictory snapshots."
+    ]
+  ]
+}

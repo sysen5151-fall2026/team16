@@ -13,8 +13,6 @@ npm.cmd run seed --prefix classroom-demo
 npm.cmd start --prefix classroom-demo
 ~~~
 
-For a pre-merge review, add --branch final-integration to the clone command.
-
 The verified direct launch runs node classroom-demo/build.mjs followed by node classroom-demo/serve.mjs from the repository root.
 
 Open [PANTRI](http://127.0.0.1:5173) and choose **Restaurant Manager**. The sample dataset describes one restaurant on October 21, 2026. It begins with 132 tracked ingredients, 3 drafts, 7 ingredients with a primary Low stock status, and 8 kg of Sliced beef on hand. On first start, PANTRI seeds the data file automatically if it is missing.
@@ -118,6 +116,6 @@ node classroom-demo/study/assistant-eval.mjs
 
 If the saved approval and order conflict, the service quarantines transaction writes. The manager can export the saved UTF-8 record and prior verified checkpoint for reconciliation, then use **Reload saved data** to revalidate a repaired file. The project team owns any manual reconciliation and storage recovery. Keep a secure copy of the data file if retaining the records and stop the service before moving or retiring its file. The application keeps no explanation cache on disk.
 
-### macOS
+### Platform scope
 
-to be verified
+Recorded verification runs were executed on Windows 11 (Node.js 22+/24.x, Edge, optional Ollama `qwen2.5:3b`). The Node.js standard-library service and browser UI use cross-platform APIs; macOS and Linux runs remain outside the recorded Windows verification evidence.

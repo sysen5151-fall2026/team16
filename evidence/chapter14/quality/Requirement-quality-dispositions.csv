@@ -1,0 +1,1125 @@
+﻿Requirement,Name,Attribute,Native message,Native result,Review disposition
+1.1.1,Accept Planning and Information Requests,Appropriate,N/A,Yes,Native check passed.
+1.1.1,Accept Planning and Information Requests,Complete,N/A,Yes,Native check passed.
+1.1.1,Accept Planning and Information Requests,Conforming,N/A,Yes,Native check passed.
+1.1.1,Accept Planning and Information Requests,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.1.1,Accept Planning and Information Requests,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.1.1,Accept Planning and Information Requests,Necessary,N/A,Yes,Native check passed.
+1.1.1,Accept Planning and Information Requests,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.1.1,Accept Planning and Information Requests,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.1.1,Accept Planning and Information Requests,Verifiable,N/A,Yes,Native check passed.
+1.1.2,Accept Purchase Quantity Revisions,Appropriate,N/A,Yes,Native check passed.
+1.1.2,Accept Purchase Quantity Revisions,Complete,N/A,Yes,Native check passed.
+1.1.2,Accept Purchase Quantity Revisions,Conforming,N/A,Yes,Native check passed.
+1.1.2,Accept Purchase Quantity Revisions,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.1.2,Accept Purchase Quantity Revisions,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.1.2,Accept Purchase Quantity Revisions,Necessary,R30 - Potential duplicate of: [P-PCR.IO.01 Purchase Quantity Revisions (77.0% similar)],No,Trace the obligation to its parent need or external constraint.
+1.1.2,Accept Purchase Quantity Revisions,Singular,N/A,Yes,Native check passed.
+1.1.2,Accept Purchase Quantity Revisions,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.1.2,Accept Purchase Quantity Revisions,Verifiable,N/A,Yes,Native check passed.
+1.1.3,Accept Explicit Purchase Approvals,Appropriate,N/A,Yes,Native check passed.
+1.1.3,Accept Explicit Purchase Approvals,Complete,N/A,Yes,Native check passed.
+1.1.3,Accept Explicit Purchase Approvals,Conforming,N/A,Yes,Native check passed.
+1.1.3,Accept Explicit Purchase Approvals,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.1.3,Accept Explicit Purchase Approvals,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.1.3,Accept Explicit Purchase Approvals,Necessary,R30 - Potential duplicate of: [P-PCR.IO.07 Explicit Purchase Approvals (73.8% similar)],No,Trace the obligation to its parent need or external constraint.
+1.1.3,Accept Explicit Purchase Approvals,Singular,N/A,Yes,Native check passed.
+1.1.3,Accept Explicit Purchase Approvals,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.1.3,Accept Explicit Purchase Approvals,Verifiable,N/A,Yes,Native check passed.
+1.1.4,Accept Restaurant Operational Records,Appropriate,N/A,Yes,Native check passed.
+1.1.4,Accept Restaurant Operational Records,Complete,N/A,Yes,Native check passed.
+1.1.4,Accept Restaurant Operational Records,Conforming,N/A,Yes,Native check passed.
+1.1.4,Accept Restaurant Operational Records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.1.4,Accept Restaurant Operational Records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.1.4,Accept Restaurant Operational Records,Necessary,R30 - Potential duplicate of: [1.2.7 Provide Operational Record Acknowledgments (70.4% similar)],No,Trace the obligation to its parent need or external constraint.
+1.1.4,Accept Restaurant Operational Records,Singular,N/A,Yes,Native check passed.
+1.1.4,Accept Restaurant Operational Records,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.1.4,Accept Restaurant Operational Records,Verifiable,N/A,Yes,Native check passed.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Appropriate,N/A,Yes,Native check passed.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Complete,N/A,Yes,Native check passed.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Conforming,N/A,Yes,Native check passed.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.02 Supplier Confirmation Delivery and Exception Information (81.5% similar), 1.3.2 Approved Orders & Delivery Information (70.2% similar)]",No,Trace the obligation to its parent need or external constraint.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.1.5,Accept Supplier Confirmation Delivery and Exception Information,Verifiable,N/A,Yes,Native check passed.
+1.1.6,Accept Recovery Response and Exception Information,Appropriate,N/A,Yes,Native check passed.
+1.1.6,Accept Recovery Response and Exception Information,Complete,N/A,Yes,Native check passed.
+1.1.6,Accept Recovery Response and Exception Information,Conforming,N/A,Yes,Native check passed.
+1.1.6,Accept Recovery Response and Exception Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.1.6,Accept Recovery Response and Exception Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.1.6,Accept Recovery Response and Exception Information,Necessary,N/A,Yes,Native check passed.
+1.1.6,Accept Recovery Response and Exception Information,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.1.6,Accept Recovery Response and Exception Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.1.6,Accept Recovery Response and Exception Information,Verifiable,N/A,Yes,Native check passed.
+1.1.7,Accept Service Policies and Authorized Support Commands,Appropriate,N/A,Yes,Native check passed.
+1.1.7,Accept Service Policies and Authorized Support Commands,Complete,N/A,Yes,Native check passed.
+1.1.7,Accept Service Policies and Authorized Support Commands,Conforming,N/A,Yes,Native check passed.
+1.1.7,Accept Service Policies and Authorized Support Commands,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.1.7,Accept Service Policies and Authorized Support Commands,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.1.7,Accept Service Policies and Authorized Support Commands,Necessary,N/A,Yes,Native check passed.
+1.1.7,Accept Service Policies and Authorized Support Commands,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.1.7,Accept Service Policies and Authorized Support Commands,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.1.7,Accept Service Policies and Authorized Support Commands,Verifiable,N/A,Yes,Native check passed.
+1.2.1,Provide Inventory and Expiration Information,Appropriate,N/A,Yes,Native check passed.
+1.2.1,Provide Inventory and Expiration Information,Complete,N/A,Yes,Native check passed.
+1.2.1,Provide Inventory and Expiration Information,Conforming,N/A,Yes,Native check passed.
+1.2.1,Provide Inventory and Expiration Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.1,Provide Inventory and Expiration Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.1,Provide Inventory and Expiration Information,Necessary,N/A,Yes,Native check passed.
+1.2.1,Provide Inventory and Expiration Information,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.2.1,Provide Inventory and Expiration Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.1,Provide Inventory and Expiration Information,Verifiable,N/A,Yes,Native check passed.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Appropriate,N/A,Yes,Native check passed.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Complete,N/A,Yes,Native check passed.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Conforming,N/A,Yes,Native check passed.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Necessary,"R30 - Potential duplicate of: [P-SFR.03 Provide Authorized PANTRI Interaction State to Restaurant Staff (93.8% similar), P-SFR.02 Provide Authorized PANTRI Interaction State to Restaurant Manager (86.6% similar), P-SFR.04 Provide Authorized PANTRI Interaction State to Ingredient Supplier (86.6% similar), P-SFR.05 Provide Authorized PANTRI Interaction State to Recovery Partner (86.6% similar), 1.2.9 Provide Recovered and Handover Records (75.4% similar), 1.2.8 Provide Exception and Service Monitoring Information (72.2% similar)]",No,Trace the obligation to its parent need or external constraint.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Singular,N/A,Yes,Native check passed.
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.14,Provide Authorized PANTRI Interaction State (PANTRI Staff),Verifiable,N/A,Yes,Native check passed.
+1.2.2,Provide Reviewable Purchasing Recommendations,Appropriate,N/A,Yes,Native check passed.
+1.2.2,Provide Reviewable Purchasing Recommendations,Complete,N/A,Yes,Native check passed.
+1.2.2,Provide Reviewable Purchasing Recommendations,Conforming,N/A,Yes,Native check passed.
+1.2.2,Provide Reviewable Purchasing Recommendations,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.2,Provide Reviewable Purchasing Recommendations,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.2,Provide Reviewable Purchasing Recommendations,Necessary,N/A,Yes,Native check passed.
+1.2.2,Provide Reviewable Purchasing Recommendations,Singular,N/A,Yes,Native check passed.
+1.2.2,Provide Reviewable Purchasing Recommendations,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.2,Provide Reviewable Purchasing Recommendations,Verifiable,N/A,Yes,Native check passed.
+1.2.3,Provide Joint Waste and Availability Measures,Appropriate,N/A,Yes,Native check passed.
+1.2.3,Provide Joint Waste and Availability Measures,Complete,N/A,Yes,Native check passed.
+1.2.3,Provide Joint Waste and Availability Measures,Conforming,N/A,Yes,Native check passed.
+1.2.3,Provide Joint Waste and Availability Measures,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.3,Provide Joint Waste and Availability Measures,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.3,Provide Joint Waste and Availability Measures,Necessary,N/A,Yes,Native check passed.
+1.2.3,Provide Joint Waste and Availability Measures,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.2.3,Provide Joint Waste and Availability Measures,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.3,Provide Joint Waste and Availability Measures,Verifiable,N/A,Yes,Native check passed.
+1.2.4,Provide Approved Purchase Orders,Appropriate,N/A,Yes,Native check passed.
+1.2.4,Provide Approved Purchase Orders,Complete,N/A,Yes,Native check passed.
+1.2.4,Provide Approved Purchase Orders,Conforming,N/A,Yes,Native check passed.
+1.2.4,Provide Approved Purchase Orders,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.4,Provide Approved Purchase Orders,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.4,Provide Approved Purchase Orders,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.09 Approved Purchase Orders (77.0% similar), P-DFR.03 Coordinate Approved Ingredient Orders (75.6% similar), 1.3.2 Approved Orders & Delivery Information (73.8% similar)]",No,Trace the obligation to its parent need or external constraint.
+1.2.4,Provide Approved Purchase Orders,Singular,N/A,Yes,Native check passed.
+1.2.4,Provide Approved Purchase Orders,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.4,Provide Approved Purchase Orders,Verifiable,N/A,Yes,Native check passed.
+1.2.5,Provide Waste Collection Requests,Appropriate,N/A,Yes,Native check passed.
+1.2.5,Provide Waste Collection Requests,Complete,N/A,Yes,Native check passed.
+1.2.5,Provide Waste Collection Requests,Conforming,N/A,Yes,Native check passed.
+1.2.5,Provide Waste Collection Requests,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.5,Provide Waste Collection Requests,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.5,Provide Waste Collection Requests,Necessary,R30 - Potential duplicate of: [1.3.3 Waste Collection & Recovery Information (77.0% similar)],No,Trace the obligation to its parent need or external constraint.
+1.2.5,Provide Waste Collection Requests,Singular,N/A,Yes,Native check passed.
+1.2.5,Provide Waste Collection Requests,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.5,Provide Waste Collection Requests,Verifiable,N/A,Yes,Native check passed.
+1.2.6,Provide Recorded Order and Collection Status,Appropriate,N/A,Yes,Native check passed.
+1.2.6,Provide Recorded Order and Collection Status,Complete,N/A,Yes,Native check passed.
+1.2.6,Provide Recorded Order and Collection Status,Conforming,N/A,Yes,Native check passed.
+1.2.6,Provide Recorded Order and Collection Status,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.6,Provide Recorded Order and Collection Status,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.6,Provide Recorded Order and Collection Status,Necessary,N/A,Yes,Native check passed.
+1.2.6,Provide Recorded Order and Collection Status,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.2.6,Provide Recorded Order and Collection Status,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.6,Provide Recorded Order and Collection Status,Verifiable,N/A,Yes,Native check passed.
+1.2.7,Provide Operational Record Acknowledgments,Appropriate,N/A,Yes,Native check passed.
+1.2.7,Provide Operational Record Acknowledgments,Complete,N/A,Yes,Native check passed.
+1.2.7,Provide Operational Record Acknowledgments,Conforming,N/A,Yes,Native check passed.
+1.2.7,Provide Operational Record Acknowledgments,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.7,Provide Operational Record Acknowledgments,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.7,Provide Operational Record Acknowledgments,Necessary,R30 - Potential duplicate of: [1.1.4 Accept Restaurant Operational Records (70.4% similar)],No,Trace the obligation to its parent need or external constraint.
+1.2.7,Provide Operational Record Acknowledgments,Singular,N/A,Yes,Native check passed.
+1.2.7,Provide Operational Record Acknowledgments,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.7,Provide Operational Record Acknowledgments,Verifiable,N/A,Yes,Native check passed.
+1.2.8,Provide Exception and Service Monitoring Information,Appropriate,N/A,Yes,Native check passed.
+1.2.8,Provide Exception and Service Monitoring Information,Complete,N/A,Yes,Native check passed.
+1.2.8,Provide Exception and Service Monitoring Information,Conforming,N/A,Yes,Native check passed.
+1.2.8,Provide Exception and Service Monitoring Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.8,Provide Exception and Service Monitoring Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.8,Provide Exception and Service Monitoring Information,Necessary,R30 - Potential duplicate of: [1.2.14 Provide Authorized PANTRI Interaction State (PANTRI Staff) (72.2% similar)],No,Trace the obligation to its parent need or external constraint.
+1.2.8,Provide Exception and Service Monitoring Information,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.2.8,Provide Exception and Service Monitoring Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.8,Provide Exception and Service Monitoring Information,Verifiable,N/A,Yes,Native check passed.
+1.2.9,Provide Recovered and Handover Records,Appropriate,N/A,Yes,Native check passed.
+1.2.9,Provide Recovered and Handover Records,Complete,N/A,Yes,Native check passed.
+1.2.9,Provide Recovered and Handover Records,Conforming,N/A,Yes,Native check passed.
+1.2.9,Provide Recovered and Handover Records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.2.9,Provide Recovered and Handover Records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.2.9,Provide Recovered and Handover Records,Necessary,R30 - Potential duplicate of: [1.2.14 Provide Authorized PANTRI Interaction State (PANTRI Staff) (75.4% similar)],No,Trace the obligation to its parent need or external constraint.
+1.2.9,Provide Recovered and Handover Records,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.2.9,Provide Recovered and Handover Records,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.2.9,Provide Recovered and Handover Records,Verifiable,N/A,Yes,Native check passed.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Appropriate,N/A,Yes,Native check passed.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Complete,N/A,Yes,Native check passed.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Conforming,N/A,Yes,Native check passed.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Necessary,N/A,Yes,Native check passed.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.3.1,"Demand, Order Approval, Recommendations & Alerts",Verifiable,N/A,Yes,Native check passed.
+1.3.2,Approved Orders & Delivery Information,Appropriate,N/A,Yes,Native check passed.
+1.3.2,Approved Orders & Delivery Information,Complete,N/A,Yes,Native check passed.
+1.3.2,Approved Orders & Delivery Information,Conforming,N/A,Yes,Native check passed.
+1.3.2,Approved Orders & Delivery Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.3.2,Approved Orders & Delivery Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.3.2,Approved Orders & Delivery Information,Necessary,"R30 - Potential duplicate of: [1.2.4 Provide Approved Purchase Orders (73.8% similar), P-DFR.03 Coordinate Approved Ingredient Orders (71.7% similar), 1.1.5 Accept Supplier Confirmation Delivery and Exception Information (70.2% similar)]",No,Trace the obligation to its parent need or external constraint.
+1.3.2,Approved Orders & Delivery Information,Singular,N/A,Yes,Native check passed.
+1.3.2,Approved Orders & Delivery Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.3.2,Approved Orders & Delivery Information,Verifiable,N/A,Yes,Native check passed.
+1.3.3,Waste Collection & Recovery Information,Appropriate,N/A,Yes,Native check passed.
+1.3.3,Waste Collection & Recovery Information,Complete,N/A,Yes,Native check passed.
+1.3.3,Waste Collection & Recovery Information,Conforming,N/A,Yes,Native check passed.
+1.3.3,Waste Collection & Recovery Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.3.3,Waste Collection & Recovery Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.3.3,Waste Collection & Recovery Information,Necessary,R30 - Potential duplicate of: [1.2.5 Provide Waste Collection Requests (77.0% similar)],No,Trace the obligation to its parent need or external constraint.
+1.3.3,Waste Collection & Recovery Information,Singular,N/A,Yes,Native check passed.
+1.3.3,Waste Collection & Recovery Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.3.3,Waste Collection & Recovery Information,Verifiable,N/A,Yes,Native check passed.
+1.3.4,System Operation & Support Information,Appropriate,N/A,Yes,Native check passed.
+1.3.4,System Operation & Support Information,Complete,N/A,Yes,Native check passed.
+1.3.4,System Operation & Support Information,Conforming,N/A,Yes,Native check passed.
+1.3.4,System Operation & Support Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.3.4,System Operation & Support Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.3.4,System Operation & Support Information,Necessary,N/A,Yes,Native check passed.
+1.3.4,System Operation & Support Information,Singular,N/A,Yes,Native check passed.
+1.3.4,System Operation & Support Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.3.4,System Operation & Support Information,Verifiable,N/A,Yes,Native check passed.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Appropriate,N/A,Yes,Native check passed.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Complete,N/A,Yes,Native check passed.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Conforming,N/A,Yes,Native check passed.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Necessary,N/A,Yes,Native check passed.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+1.3.5,"Receiving, Usage, Inventory & Waste Information",Verifiable,N/A,Yes,Native check passed.
+P-AFR.01,Retain accepted ingredient events,Appropriate,N/A,Yes,Native check passed.
+P-AFR.01,Retain accepted ingredient events,Complete,N/A,Yes,Native check passed.
+P-AFR.01,Retain accepted ingredient events,Conforming,N/A,Yes,Native check passed.
+P-AFR.01,Retain accepted ingredient events,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.01,Retain accepted ingredient events,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.01,Retain accepted ingredient events,Necessary,"R30 - Number is not unique.
+R30 - Potential duplicate of: [P-AFR.10 Transmit only the approved final order (71.1% similar), SR.07 Record actual ingredient delivery (70.3% similar), SR.09 Preserve inventory reconciliation history (70.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-AFR.01,Retain accepted ingredient events,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.01,Retain accepted ingredient events,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.01,Retain accepted ingredient events,Verifiable,N/A,Yes,Native check passed.
+P-AFR.02,Preserve reconciliation history,Appropriate,N/A,Yes,Native check passed.
+P-AFR.02,Preserve reconciliation history,Complete,N/A,Yes,Native check passed.
+P-AFR.02,Preserve reconciliation history,Conforming,N/A,Yes,Native check passed.
+P-AFR.02,Preserve reconciliation history,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.02,Preserve reconciliation history,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.02,Preserve reconciliation history,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.02,Preserve reconciliation history,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.02,Preserve reconciliation history,Unambiguous,"R5 - Contains indefinite article(s): [an]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.02,Preserve reconciliation history,Verifiable,N/A,Yes,Native check passed.
+P-AFR.03,Preserve transaction relationships,Appropriate,N/A,Yes,Native check passed.
+P-AFR.03,Preserve transaction relationships,Complete,N/A,Yes,Native check passed.
+P-AFR.03,Preserve transaction relationships,Conforming,N/A,Yes,Native check passed.
+P-AFR.03,Preserve transaction relationships,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.03,Preserve transaction relationships,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.03,Preserve transaction relationships,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.03,Preserve transaction relationships,Singular,"R19 - Contains combinator(s): [and, or]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.03,Preserve transaction relationships,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.03,Preserve transaction relationships,Verifiable,N/A,Yes,Native check passed.
+P-AFR.04,Forecast scoped ingredient demand,Appropriate,N/A,Yes,Native check passed.
+P-AFR.04,Forecast scoped ingredient demand,Complete,N/A,Yes,Native check passed.
+P-AFR.04,Forecast scoped ingredient demand,Conforming,N/A,Yes,Native check passed.
+P-AFR.04,Forecast scoped ingredient demand,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.04,Forecast scoped ingredient demand,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.04,Forecast scoped ingredient demand,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.04,Forecast scoped ingredient demand,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.04,Forecast scoped ingredient demand,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.04,Forecast scoped ingredient demand,Verifiable,N/A,Yes,Native check passed.
+P-AFR.05,Provide purchasing advice basis,Appropriate,N/A,Yes,Native check passed.
+P-AFR.05,Provide purchasing advice basis,Complete,N/A,Yes,Native check passed.
+P-AFR.05,Provide purchasing advice basis,Conforming,N/A,Yes,Native check passed.
+P-AFR.05,Provide purchasing advice basis,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.05,Provide purchasing advice basis,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.05,Provide purchasing advice basis,Necessary,"R30 - Number is not unique.
+R30 - Potential duplicate of: [SR.02 Review the basis of purchasing advice (80.5% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-AFR.05,Provide purchasing advice basis,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.05,Provide purchasing advice basis,Unambiguous,"R7 - Contains vague terms: [usable]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.05,Provide purchasing advice basis,Verifiable,N/A,Yes,Native check passed.
+P-AFR.06,Distinguish expiration information,Appropriate,N/A,Yes,Native check passed.
+P-AFR.06,Distinguish expiration information,Complete,N/A,Yes,Native check passed.
+P-AFR.06,Distinguish expiration information,Conforming,N/A,Yes,Native check passed.
+P-AFR.06,Distinguish expiration information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.06,Distinguish expiration information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.06,Distinguish expiration information,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.06,Distinguish expiration information,Singular,N/A,Yes,Native check passed.
+P-AFR.06,Distinguish expiration information,Unambiguous,"R7 - Contains vague terms: [relative]
+R35 - Contains indefinite temporal word(s): [as]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.06,Distinguish expiration information,Verifiable,N/A,Yes,Native check passed.
+P-AFR.07,Calculate paired waste and availability measures,Appropriate,N/A,Yes,Native check passed.
+P-AFR.07,Calculate paired waste and availability measures,Complete,N/A,Yes,Native check passed.
+P-AFR.07,Calculate paired waste and availability measures,Conforming,N/A,Yes,Native check passed.
+P-AFR.07,Calculate paired waste and availability measures,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.07,Calculate paired waste and availability measures,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.07,Calculate paired waste and availability measures,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.07,Calculate paired waste and availability measures,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.07,Calculate paired waste and availability measures,Unambiguous,"R7 - Contains vague terms: [same]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.07,Calculate paired waste and availability measures,Verifiable,N/A,Yes,Native check passed.
+P-AFR.08,Version quantity revisions,Appropriate,N/A,Yes,Native check passed.
+P-AFR.08,Version quantity revisions,Complete,N/A,Yes,Native check passed.
+P-AFR.08,Version quantity revisions,Conforming,N/A,Yes,Native check passed.
+P-AFR.08,Version quantity revisions,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.08,Version quantity revisions,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.08,Version quantity revisions,Necessary,"R30 - Number is not unique.
+R30 - Potential duplicate of: [P-PCR.F.01 Revise Purchase Drafts (80.1% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-AFR.08,Version quantity revisions,Singular,N/A,Yes,Native check passed.
+P-AFR.08,Version quantity revisions,Unambiguous,"R5 - Contains indefinite article(s): [an]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.08,Version quantity revisions,Verifiable,N/A,Yes,Native check passed.
+P-AFR.09,Bind approval to the final version,Appropriate,N/A,Yes,Native check passed.
+P-AFR.09,Bind approval to the final version,Complete,N/A,Yes,Native check passed.
+P-AFR.09,Bind approval to the final version,Conforming,N/A,Yes,Native check passed.
+P-AFR.09,Bind approval to the final version,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.09,Bind approval to the final version,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.09,Bind approval to the final version,Necessary,"R30 - Number is not unique.
+R30 - Potential duplicate of: [P-PCR.F.02 Record Explicit Purchase Approval (82.8% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-AFR.09,Bind approval to the final version,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.09,Bind approval to the final version,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.09,Bind approval to the final version,Verifiable,N/A,Yes,Native check passed.
+P-AFR.10,Transmit only the approved final order,Appropriate,N/A,Yes,Native check passed.
+P-AFR.10,Transmit only the approved final order,Complete,N/A,Yes,Native check passed.
+P-AFR.10,Transmit only the approved final order,Conforming,N/A,Yes,Native check passed.
+P-AFR.10,Transmit only the approved final order,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.10,Transmit only the approved final order,Feasible,R26 - Potential use of absolutes detected: [only],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.10,Transmit only the approved final order,Necessary,"R30 - Number is not unique.
+R30 - Potential duplicate of: [P-PCR.F.03 Transmit Approved Purchase Orders (91.8% similar), P-AFR.01 Retain accepted ingredient events (71.1% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-AFR.10,Transmit only the approved final order,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.10,Transmit only the approved final order,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.10,Transmit only the approved final order,Verifiable,N/A,Yes,Native check passed.
+P-AFR.11,Maintain evidence based order state,Appropriate,N/A,Yes,Native check passed.
+P-AFR.11,Maintain evidence based order state,Complete,N/A,Yes,Native check passed.
+P-AFR.11,Maintain evidence based order state,Conforming,N/A,Yes,Native check passed.
+P-AFR.11,Maintain evidence based order state,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.11,Maintain evidence based order state,Feasible,R26 - Potential use of absolutes detected: [only],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.11,Maintain evidence based order state,Necessary,"R30 - Number is not unique.
+R30 - Potential duplicate of: [P-PCR.F.04 Maintain Supplier Order State (86.5% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-AFR.11,Maintain evidence based order state,Singular,"R19 - Contains combinator(s): [or]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.11,Maintain evidence based order state,Unambiguous,"R5 - Contains indefinite article(s): [a, an]. Consider replacing with the definite article, ""the.""
+R7 - Contains vague terms: [valid]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.11,Maintain evidence based order state,Verifiable,N/A,Yes,Native check passed.
+P-AFR.12,Prepare authorized recovery requests,Appropriate,N/A,Yes,Native check passed.
+P-AFR.12,Prepare authorized recovery requests,Complete,N/A,Yes,Native check passed.
+P-AFR.12,Prepare authorized recovery requests,Conforming,N/A,Yes,Native check passed.
+P-AFR.12,Prepare authorized recovery requests,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.12,Prepare authorized recovery requests,Feasible,R26 - Potential use of absolutes detected: [only],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.12,Prepare authorized recovery requests,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.12,Prepare authorized recovery requests,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.12,Prepare authorized recovery requests,Unambiguous,"R2 - Passive voice detected: [are associated]
+R5 - Contains indefinite article(s): [a, a]. Consider replacing with the definite article, ""the.""
+R7 - Contains vague terms: [same]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.12,Prepare authorized recovery requests,Verifiable,N/A,Yes,Native check passed.
+P-AFR.13,Associate recovery responses,Appropriate,N/A,Yes,Native check passed.
+P-AFR.13,Associate recovery responses,Complete,N/A,Yes,Native check passed.
+P-AFR.13,Associate recovery responses,Conforming,N/A,Yes,Native check passed.
+P-AFR.13,Associate recovery responses,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.13,Associate recovery responses,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.13,Associate recovery responses,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.13,Associate recovery responses,Singular,N/A,Yes,Native check passed.
+P-AFR.13,Associate recovery responses,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.13,Associate recovery responses,Verifiable,N/A,Yes,Native check passed.
+P-AFR.14,Retain recovery exception context,Appropriate,N/A,Yes,Native check passed.
+P-AFR.14,Retain recovery exception context,Complete,N/A,Yes,Native check passed.
+P-AFR.14,Retain recovery exception context,Conforming,N/A,Yes,Native check passed.
+P-AFR.14,Retain recovery exception context,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.14,Retain recovery exception context,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.14,Retain recovery exception context,Necessary,"R30 - Number is not unique.
+R30 - Potential duplicate of: [SR.11 Maintain actionable exception records (72.7% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-AFR.14,Retain recovery exception context,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.14,Retain recovery exception context,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.14,Retain recovery exception context,Verifiable,N/A,Yes,Native check passed.
+P-AFR.15,Scope information requests,Appropriate,N/A,Yes,Native check passed.
+P-AFR.15,Scope information requests,Complete,N/A,Yes,Native check passed.
+P-AFR.15,Scope information requests,Conforming,N/A,Yes,Native check passed.
+P-AFR.15,Scope information requests,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.15,Scope information requests,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.15,Scope information requests,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.15,Scope information requests,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.15,Scope information requests,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.15,Scope information requests,Verifiable,N/A,Yes,Native check passed.
+P-AFR.16,Present reviewable planning results,Appropriate,N/A,Yes,Native check passed.
+P-AFR.16,Present reviewable planning results,Complete,N/A,Yes,Native check passed.
+P-AFR.16,Present reviewable planning results,Conforming,N/A,Yes,Native check passed.
+P-AFR.16,Present reviewable planning results,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.16,Present reviewable planning results,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.16,Present reviewable planning results,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.16,Present reviewable planning results,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and, or]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.16,Present reviewable planning results,Unambiguous,"R7 - Contains vague terms: [applicable]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.16,Present reviewable planning results,Verifiable,N/A,Yes,Native check passed.
+P-AFR.17,Present recorded transaction status,Appropriate,N/A,Yes,Native check passed.
+P-AFR.17,Present recorded transaction status,Complete,N/A,Yes,Native check passed.
+P-AFR.17,Present recorded transaction status,Conforming,N/A,Yes,Native check passed.
+P-AFR.17,Present recorded transaction status,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.17,Present recorded transaction status,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.17,Present recorded transaction status,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.17,Present recorded transaction status,Singular,"R19 - Contains combinator(s): [or]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.17,Present recorded transaction status,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.17,Present recorded transaction status,Verifiable,N/A,Yes,Native check passed.
+P-AFR.18,Apply scoped task authorization,Appropriate,N/A,Yes,Native check passed.
+P-AFR.18,Apply scoped task authorization,Complete,N/A,Yes,Native check passed.
+P-AFR.18,Apply scoped task authorization,Conforming,N/A,Yes,Native check passed.
+P-AFR.18,Apply scoped task authorization,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.18,Apply scoped task authorization,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.18,Apply scoped task authorization,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.18,Apply scoped task authorization,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [or]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.18,Apply scoped task authorization,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.18,Apply scoped task authorization,Verifiable,N/A,Yes,Native check passed.
+P-AFR.19,Retain service and exception observations,Appropriate,N/A,Yes,Native check passed.
+P-AFR.19,Retain service and exception observations,Complete,N/A,Yes,Native check passed.
+P-AFR.19,Retain service and exception observations,Conforming,N/A,Yes,Native check passed.
+P-AFR.19,Retain service and exception observations,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.19,Retain service and exception observations,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.19,Retain service and exception observations,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.19,Retain service and exception observations,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.19,Retain service and exception observations,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.19,Retain service and exception observations,Verifiable,N/A,Yes,Native check passed.
+P-AFR.20,Restore confirmed linked records,Appropriate,N/A,Yes,Native check passed.
+P-AFR.20,Restore confirmed linked records,Complete,N/A,Yes,Native check passed.
+P-AFR.20,Restore confirmed linked records,Conforming,N/A,Yes,Native check passed.
+P-AFR.20,Restore confirmed linked records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.20,Restore confirmed linked records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.20,Restore confirmed linked records,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.20,Restore confirmed linked records,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.20,Restore confirmed linked records,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.20,Restore confirmed linked records,Verifiable,N/A,Yes,Native check passed.
+P-AFR.21,Export scoped handover records,Appropriate,N/A,Yes,Native check passed.
+P-AFR.21,Export scoped handover records,Complete,N/A,Yes,Native check passed.
+P-AFR.21,Export scoped handover records,Conforming,N/A,Yes,Native check passed.
+P-AFR.21,Export scoped handover records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.21,Export scoped handover records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.21,Export scoped handover records,Necessary,R30 - Number is not unique.,No,Trace the obligation to its parent need or external constraint.
+P-AFR.21,Export scoped handover records,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.21,Export scoped handover records,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.21,Export scoped handover records,Verifiable,N/A,Yes,Native check passed.
+P-AFR.22,Ground model-assisted information in PANTRI records,Appropriate,N/A,Yes,Native check passed.
+P-AFR.22,Ground model-assisted information in PANTRI records,Complete,N/A,Yes,Native check passed.
+P-AFR.22,Ground model-assisted information in PANTRI records,Conforming,N/A,Yes,Native check passed.
+P-AFR.22,Ground model-assisted information in PANTRI records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-AFR.22,Ground model-assisted information in PANTRI records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-AFR.22,Ground model-assisted information in PANTRI records,Necessary,N/A,Yes,Native check passed.
+P-AFR.22,Ground model-assisted information in PANTRI records,Singular,"R18 - Contains multiple sentences.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-AFR.22,Ground model-assisted information in PANTRI records,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-AFR.22,Ground model-assisted information in PANTRI records,Verifiable,N/A,Yes,Native check passed.
+P-DFR.01,Maintain Ingredient Operational Records,Appropriate,N/A,Yes,Native check passed.
+P-DFR.01,Maintain Ingredient Operational Records,Complete,N/A,Yes,Native check passed.
+P-DFR.01,Maintain Ingredient Operational Records,Conforming,N/A,Yes,Native check passed.
+P-DFR.01,Maintain Ingredient Operational Records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-DFR.01,Maintain Ingredient Operational Records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-DFR.01,Maintain Ingredient Operational Records,Necessary,N/A,Yes,Native check passed.
+P-DFR.01,Maintain Ingredient Operational Records,Singular,N/A,Yes,Native check passed.
+P-DFR.01,Maintain Ingredient Operational Records,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-DFR.01,Maintain Ingredient Operational Records,Verifiable,N/A,Yes,Native check passed.
+P-DFR.02,Derive Ingredient Planning Information,Appropriate,N/A,Yes,Native check passed.
+P-DFR.02,Derive Ingredient Planning Information,Complete,N/A,Yes,Native check passed.
+P-DFR.02,Derive Ingredient Planning Information,Conforming,N/A,Yes,Native check passed.
+P-DFR.02,Derive Ingredient Planning Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-DFR.02,Derive Ingredient Planning Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-DFR.02,Derive Ingredient Planning Information,Necessary,N/A,Yes,Native check passed.
+P-DFR.02,Derive Ingredient Planning Information,Singular,N/A,Yes,Native check passed.
+P-DFR.02,Derive Ingredient Planning Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-DFR.02,Derive Ingredient Planning Information,Verifiable,N/A,Yes,Native check passed.
+P-DFR.03,Coordinate Approved Ingredient Orders,Appropriate,N/A,Yes,Native check passed.
+P-DFR.03,Coordinate Approved Ingredient Orders,Complete,N/A,Yes,Native check passed.
+P-DFR.03,Coordinate Approved Ingredient Orders,Conforming,N/A,Yes,Native check passed.
+P-DFR.03,Coordinate Approved Ingredient Orders,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-DFR.03,Coordinate Approved Ingredient Orders,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-DFR.03,Coordinate Approved Ingredient Orders,Necessary,"R30 - Potential duplicate of: [1.2.4 Provide Approved Purchase Orders (75.6% similar), 1.3.2 Approved Orders & Delivery Information (71.7% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-DFR.03,Coordinate Approved Ingredient Orders,Singular,N/A,Yes,Native check passed.
+P-DFR.03,Coordinate Approved Ingredient Orders,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-DFR.03,Coordinate Approved Ingredient Orders,Verifiable,N/A,Yes,Native check passed.
+P-DFR.04,Coordinate Food Recovery Requests,Appropriate,N/A,Yes,Native check passed.
+P-DFR.04,Coordinate Food Recovery Requests,Complete,N/A,Yes,Native check passed.
+P-DFR.04,Coordinate Food Recovery Requests,Conforming,N/A,Yes,Native check passed.
+P-DFR.04,Coordinate Food Recovery Requests,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-DFR.04,Coordinate Food Recovery Requests,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-DFR.04,Coordinate Food Recovery Requests,Necessary,N/A,Yes,Native check passed.
+P-DFR.04,Coordinate Food Recovery Requests,Singular,N/A,Yes,Native check passed.
+P-DFR.04,Coordinate Food Recovery Requests,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-DFR.04,Coordinate Food Recovery Requests,Verifiable,N/A,Yes,Native check passed.
+P-DFR.05,Present Restaurant Decision Information,Appropriate,N/A,Yes,Native check passed.
+P-DFR.05,Present Restaurant Decision Information,Complete,N/A,Yes,Native check passed.
+P-DFR.05,Present Restaurant Decision Information,Conforming,N/A,Yes,Native check passed.
+P-DFR.05,Present Restaurant Decision Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-DFR.05,Present Restaurant Decision Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-DFR.05,Present Restaurant Decision Information,Necessary,N/A,Yes,Native check passed.
+P-DFR.05,Present Restaurant Decision Information,Singular,N/A,Yes,Native check passed.
+P-DFR.05,Present Restaurant Decision Information,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-DFR.05,Present Restaurant Decision Information,Verifiable,N/A,Yes,Native check passed.
+P-DFR.06,Govern PANTRI Service Continuity,Appropriate,N/A,Yes,Native check passed.
+P-DFR.06,Govern PANTRI Service Continuity,Complete,N/A,Yes,Native check passed.
+P-DFR.06,Govern PANTRI Service Continuity,Conforming,N/A,Yes,Native check passed.
+P-DFR.06,Govern PANTRI Service Continuity,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-DFR.06,Govern PANTRI Service Continuity,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-DFR.06,Govern PANTRI Service Continuity,Necessary,N/A,Yes,Native check passed.
+P-DFR.06,Govern PANTRI Service Continuity,Singular,N/A,Yes,Native check passed.
+P-DFR.06,Govern PANTRI Service Continuity,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-DFR.06,Govern PANTRI Service Continuity,Verifiable,N/A,Yes,Native check passed.
+P-NFR.01,Provide Operating Hour Workflow Availability,Appropriate,N/A,Yes,Native check passed.
+P-NFR.01,Provide Operating Hour Workflow Availability,Complete,N/A,Yes,Native check passed.
+P-NFR.01,Provide Operating Hour Workflow Availability,Conforming,N/A,Yes,Native check passed.
+P-NFR.01,Provide Operating Hour Workflow Availability,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-NFR.01,Provide Operating Hour Workflow Availability,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-NFR.01,Provide Operating Hour Workflow Availability,Necessary,R30 - Potential duplicate of: [SR.12 Maintain operating-hour availability (100.0% similar)],No,Trace the obligation to its parent need or external constraint.
+P-NFR.01,Provide Operating Hour Workflow Availability,Singular,N/A,Yes,Native check passed.
+P-NFR.01,Provide Operating Hour Workflow Availability,Unambiguous,"R7 - Contains vague terms: [at least]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-NFR.01,Provide Operating Hour Workflow Availability,Verifiable,N/A,Yes,Native check passed.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Appropriate,N/A,Yes,Native check passed.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Complete,N/A,Yes,Native check passed.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Conforming,N/A,Yes,Native check passed.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Feasible,R26 - Potential use of absolutes detected: [all],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Necessary,N/A,Yes,Native check passed.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Singular,"R19 - Contains combinator(s): [and, so]
+Consider splitting into multiple requirements.
+R20 - Contains purpose phrase(s): [so that]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Unambiguous,"R2 - Passive voice detected: [are denied]
+R7 - Contains vague terms: [at least]
+R32 - Contains universal qualifier(s): [all]. Consider replacing with the universal quantifier, ""each.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-NFR.02,Support Authorized Use Without Cross Restaurant Access,Verifiable,N/A,Yes,Native check passed.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Appropriate,N/A,Yes,Native check passed.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Complete,N/A,Yes,Native check passed.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Conforming,N/A,Yes,Native check passed.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Feasible,R26 - Potential use of absolutes detected: [100 %],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Necessary,R30 - Potential duplicate of: [SR.14 Recover confirmed operational records (82.9% similar)],No,Trace the obligation to its parent need or external constraint.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-NFR.03,Preserve Confirmed Records Through Recovery,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-NFR.03,Preserve Confirmed Records Through Recovery,Verifiable,N/A,Yes,Native check passed.
+P-PCR.F.01,Revise Purchase Drafts,Appropriate,N/A,Yes,Native check passed.
+P-PCR.F.01,Revise Purchase Drafts,Complete,N/A,Yes,Native check passed.
+P-PCR.F.01,Revise Purchase Drafts,Conforming,N/A,Yes,Native check passed.
+P-PCR.F.01,Revise Purchase Drafts,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.F.01,Revise Purchase Drafts,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.F.01,Revise Purchase Drafts,Necessary,R30 - Potential duplicate of: [P-AFR.08 Version quantity revisions (80.1% similar)],No,Trace the obligation to its parent need or external constraint.
+P-PCR.F.01,Revise Purchase Drafts,Singular,N/A,Yes,Native check passed.
+P-PCR.F.01,Revise Purchase Drafts,Unambiguous,"R5 - Contains indefinite article(s): [an]. Consider replacing with the definite article, ""the.""",No,"Use explicit quantities, units and named conditions for each decision."
+P-PCR.F.01,Revise Purchase Drafts,Verifiable,N/A,Yes,Native check passed.
+P-PCR.F.02,Record Explicit Purchase Approval,Appropriate,N/A,Yes,Native check passed.
+P-PCR.F.02,Record Explicit Purchase Approval,Complete,N/A,Yes,Native check passed.
+P-PCR.F.02,Record Explicit Purchase Approval,Conforming,N/A,Yes,Native check passed.
+P-PCR.F.02,Record Explicit Purchase Approval,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.F.02,Record Explicit Purchase Approval,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.F.02,Record Explicit Purchase Approval,Necessary,R30 - Potential duplicate of: [P-AFR.09 Bind approval to the final version (82.8% similar)],No,Trace the obligation to its parent need or external constraint.
+P-PCR.F.02,Record Explicit Purchase Approval,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-PCR.F.02,Record Explicit Purchase Approval,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.F.02,Record Explicit Purchase Approval,Verifiable,N/A,Yes,Native check passed.
+P-PCR.F.03,Transmit Approved Purchase Orders,Appropriate,N/A,Yes,Native check passed.
+P-PCR.F.03,Transmit Approved Purchase Orders,Complete,N/A,Yes,Native check passed.
+P-PCR.F.03,Transmit Approved Purchase Orders,Conforming,N/A,Yes,Native check passed.
+P-PCR.F.03,Transmit Approved Purchase Orders,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.F.03,Transmit Approved Purchase Orders,Feasible,R26 - Potential use of absolutes detected: [only],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.F.03,Transmit Approved Purchase Orders,Necessary,R30 - Potential duplicate of: [P-AFR.10 Transmit only the approved final order (91.8% similar)],No,Trace the obligation to its parent need or external constraint.
+P-PCR.F.03,Transmit Approved Purchase Orders,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-PCR.F.03,Transmit Approved Purchase Orders,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""",No,"Use explicit quantities, units and named conditions for each decision."
+P-PCR.F.03,Transmit Approved Purchase Orders,Verifiable,N/A,Yes,Native check passed.
+P-PCR.F.04,Maintain Supplier Order State,Appropriate,N/A,Yes,Native check passed.
+P-PCR.F.04,Maintain Supplier Order State,Complete,N/A,Yes,Native check passed.
+P-PCR.F.04,Maintain Supplier Order State,Conforming,N/A,Yes,Native check passed.
+P-PCR.F.04,Maintain Supplier Order State,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.F.04,Maintain Supplier Order State,Feasible,R26 - Potential use of absolutes detected: [only],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.F.04,Maintain Supplier Order State,Necessary,R30 - Potential duplicate of: [P-AFR.11 Maintain evidence based order state (86.5% similar)],No,Trace the obligation to its parent need or external constraint.
+P-PCR.F.04,Maintain Supplier Order State,Singular,"R19 - Contains combinator(s): [or]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-PCR.F.04,Maintain Supplier Order State,Unambiguous,"R5 - Contains indefinite article(s): [a, an]. Consider replacing with the definite article, ""the.""
+R7 - Contains vague terms: [valid]",No,"Use explicit quantities, units and named conditions for each decision."
+P-PCR.F.04,Maintain Supplier Order State,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IF.01,Manager Approval Interface,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IF.01,Manager Approval Interface,Complete,N/A,Yes,Native check passed.
+P-PCR.IF.01,Manager Approval Interface,Conforming,N/A,Yes,Native check passed.
+P-PCR.IF.01,Manager Approval Interface,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IF.01,Manager Approval Interface,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IF.01,Manager Approval Interface,Necessary,N/A,Yes,Native check passed.
+P-PCR.IF.01,Manager Approval Interface,Singular,N/A,Yes,Native check passed.
+P-PCR.IF.01,Manager Approval Interface,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IF.01,Manager Approval Interface,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IF.02,Supplier Order Interface,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IF.02,Supplier Order Interface,Complete,N/A,Yes,Native check passed.
+P-PCR.IF.02,Supplier Order Interface,Conforming,N/A,Yes,Native check passed.
+P-PCR.IF.02,Supplier Order Interface,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IF.02,Supplier Order Interface,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IF.02,Supplier Order Interface,Necessary,N/A,Yes,Native check passed.
+P-PCR.IF.02,Supplier Order Interface,Singular,N/A,Yes,Native check passed.
+P-PCR.IF.02,Supplier Order Interface,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IF.02,Supplier Order Interface,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IF.03,Purchase Record Interface,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IF.03,Purchase Record Interface,Complete,N/A,Yes,Native check passed.
+P-PCR.IF.03,Purchase Record Interface,Conforming,N/A,Yes,Native check passed.
+P-PCR.IF.03,Purchase Record Interface,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IF.03,Purchase Record Interface,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IF.03,Purchase Record Interface,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.13 Purchase Transaction Record (86.7% similar), P-PCR.IO.05 Purchase Record Retention Result (83.9% similar), P-PCR.IF.06 Purchase Governance Interface (80.0% similar), P-PCR.IF.05 Purchase Presentation Interface (75.1% similar), P-PCR.IF.04 Purchasing Advice Interface (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IF.03,Purchase Record Interface,Singular,N/A,Yes,Native check passed.
+P-PCR.IF.03,Purchase Record Interface,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IF.03,Purchase Record Interface,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IF.04,Purchasing Advice Interface,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IF.04,Purchasing Advice Interface,Complete,N/A,Yes,Native check passed.
+P-PCR.IF.04,Purchasing Advice Interface,Conforming,N/A,Yes,Native check passed.
+P-PCR.IF.04,Purchasing Advice Interface,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IF.04,Purchasing Advice Interface,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IF.04,Purchasing Advice Interface,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.03 Proposed Purchasing Advice (76.9% similar), P-PCR.IF.03 Purchase Record Interface (71.6% similar), P-PCR.IF.06 Purchase Governance Interface (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IF.04,Purchasing Advice Interface,Singular,N/A,Yes,Native check passed.
+P-PCR.IF.04,Purchasing Advice Interface,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IF.04,Purchasing Advice Interface,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IF.05,Purchase Presentation Interface,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IF.05,Purchase Presentation Interface,Complete,N/A,Yes,Native check passed.
+P-PCR.IF.05,Purchase Presentation Interface,Conforming,N/A,Yes,Native check passed.
+P-PCR.IF.05,Purchase Presentation Interface,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IF.05,Purchase Presentation Interface,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IF.05,Purchase Presentation Interface,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.10 Reviewable Purchase Draft (81.4% similar), P-PCR.IF.03 Purchase Record Interface (75.1% similar), P-PCR.IF.06 Purchase Governance Interface (75.1% similar), P-PCR.IO.06 Order State Query (74.0% similar), P-PCR.IO.11 Recorded Supplier Order State (71.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IF.05,Purchase Presentation Interface,Singular,N/A,Yes,Native check passed.
+P-PCR.IF.05,Purchase Presentation Interface,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IF.05,Purchase Presentation Interface,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IF.06,Purchase Governance Interface,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IF.06,Purchase Governance Interface,Complete,N/A,Yes,Native check passed.
+P-PCR.IF.06,Purchase Governance Interface,Conforming,N/A,Yes,Native check passed.
+P-PCR.IF.06,Purchase Governance Interface,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IF.06,Purchase Governance Interface,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IF.06,Purchase Governance Interface,Necessary,"R30 - Potential duplicate of: [P-PCR.IF.03 Purchase Record Interface (80.0% similar), P-PCR.IF.05 Purchase Presentation Interface (75.1% similar), P-PCR.IO.12 Supply Exception Context (71.6% similar), P-PCR.IF.04 Purchasing Advice Interface (71.6% similar), P-PCR.IO.14 Operating Task Observations (71.6% similar), P-PCR.IO.08 Authorized Task Constraints (71.6% similar), P-PCR.IO.04 Authorized Supply Disposition (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IF.06,Purchase Governance Interface,Singular,N/A,Yes,Native check passed.
+P-PCR.IF.06,Purchase Governance Interface,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IF.06,Purchase Governance Interface,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.01,Purchase Quantity Revisions,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.01,Purchase Quantity Revisions,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.01,Purchase Quantity Revisions,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.01,Purchase Quantity Revisions,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.01,Purchase Quantity Revisions,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.01,Purchase Quantity Revisions,Necessary,"R30 - Potential duplicate of: [1.1.2 Accept Purchase Quantity Revisions (77.0% similar), P-PCR.IO.07 Explicit Purchase Approvals (73.0% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.01,Purchase Quantity Revisions,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.01,Purchase Quantity Revisions,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.01,Purchase Quantity Revisions,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Necessary,R30 - Potential duplicate of: [1.1.5 Accept Supplier Confirmation Delivery and Exception Information (81.5% similar)],No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.02,Supplier Confirmation Delivery and Exception Information,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.03,Proposed Purchasing Advice,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.03,Proposed Purchasing Advice,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.03,Proposed Purchasing Advice,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.03,Proposed Purchasing Advice,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.03,Proposed Purchasing Advice,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.03,Proposed Purchasing Advice,Necessary,R30 - Potential duplicate of: [P-PCR.IF.04 Purchasing Advice Interface (76.9% similar)],No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.03,Proposed Purchasing Advice,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.03,Proposed Purchasing Advice,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.03,Proposed Purchasing Advice,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.04,Authorized Supply Disposition,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.04,Authorized Supply Disposition,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.04,Authorized Supply Disposition,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.04,Authorized Supply Disposition,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.04,Authorized Supply Disposition,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.04,Authorized Supply Disposition,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.08 Authorized Task Constraints (84.6% similar), P-PCR.IO.12 Supply Exception Context (76.9% similar), P-PCR.IF.06 Purchase Governance Interface (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.04,Authorized Supply Disposition,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.04,Authorized Supply Disposition,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.04,Authorized Supply Disposition,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.05,Purchase Record Retention Result,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.05,Purchase Record Retention Result,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.05,Purchase Record Retention Result,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.05,Purchase Record Retention Result,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.05,Purchase Record Retention Result,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.05,Purchase Record Retention Result,Necessary,"R30 - Potential duplicate of: [P-PCR.IF.03 Purchase Record Interface (83.9% similar), P-PCR.IO.13 Purchase Transaction Record (83.9% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.05,Purchase Record Retention Result,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.05,Purchase Record Retention Result,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.05,Purchase Record Retention Result,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.06,Order State Query,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.06,Order State Query,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.06,Order State Query,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.06,Order State Query,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.06,Order State Query,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.06,Order State Query,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.11 Recorded Supplier Order State (81.5% similar), P-PCR.IF.05 Purchase Presentation Interface (74.0% similar), P-PCR.IO.10 Reviewable Purchase Draft (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.06,Order State Query,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.06,Order State Query,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.06,Order State Query,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.07,Explicit Purchase Approvals,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.07,Explicit Purchase Approvals,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.07,Explicit Purchase Approvals,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.07,Explicit Purchase Approvals,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.07,Explicit Purchase Approvals,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.07,Explicit Purchase Approvals,Necessary,"R30 - Potential duplicate of: [1.1.3 Accept Explicit Purchase Approvals (73.8% similar), P-PCR.IO.01 Purchase Quantity Revisions (73.0% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.07,Explicit Purchase Approvals,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.07,Explicit Purchase Approvals,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.07,Explicit Purchase Approvals,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.08,Authorized Task Constraints,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.08,Authorized Task Constraints,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.08,Authorized Task Constraints,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.08,Authorized Task Constraints,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.08,Authorized Task Constraints,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.08,Authorized Task Constraints,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.04 Authorized Supply Disposition (84.6% similar), P-PCR.IO.14 Operating Task Observations (76.9% similar), P-PCR.IF.06 Purchase Governance Interface (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.08,Authorized Task Constraints,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.08,Authorized Task Constraints,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.08,Authorized Task Constraints,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.09,Approved Purchase Orders,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.09,Approved Purchase Orders,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.09,Approved Purchase Orders,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.09,Approved Purchase Orders,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.09,Approved Purchase Orders,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.09,Approved Purchase Orders,Necessary,R30 - Potential duplicate of: [1.2.4 Provide Approved Purchase Orders (77.0% similar)],No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.09,Approved Purchase Orders,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.09,Approved Purchase Orders,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.09,Approved Purchase Orders,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.10,Reviewable Purchase Draft,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.10,Reviewable Purchase Draft,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.10,Reviewable Purchase Draft,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.10,Reviewable Purchase Draft,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.10,Reviewable Purchase Draft,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.10,Reviewable Purchase Draft,Necessary,"R30 - Potential duplicate of: [P-PCR.IF.05 Purchase Presentation Interface (81.4% similar), P-PCR.IO.11 Recorded Supplier Order State (75.9% similar), P-PCR.IO.13 Purchase Transaction Record (73.3% similar), P-PCR.IO.06 Order State Query (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.10,Reviewable Purchase Draft,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.10,Reviewable Purchase Draft,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.10,Reviewable Purchase Draft,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.11,Recorded Supplier Order State,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.11,Recorded Supplier Order State,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.11,Recorded Supplier Order State,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.11,Recorded Supplier Order State,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.11,Recorded Supplier Order State,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.11,Recorded Supplier Order State,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.06 Order State Query (81.5% similar), P-PCR.IO.10 Reviewable Purchase Draft (75.9% similar), P-PCR.IF.05 Purchase Presentation Interface (71.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.11,Recorded Supplier Order State,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.11,Recorded Supplier Order State,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.11,Recorded Supplier Order State,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.12,Supply Exception Context,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.12,Supply Exception Context,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.12,Supply Exception Context,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.12,Supply Exception Context,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.12,Supply Exception Context,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.12,Supply Exception Context,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.14 Operating Task Observations (76.9% similar), P-PCR.IO.04 Authorized Supply Disposition (76.9% similar), P-PCR.IF.06 Purchase Governance Interface (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.12,Supply Exception Context,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.12,Supply Exception Context,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.12,Supply Exception Context,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.13,Purchase Transaction Record,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.13,Purchase Transaction Record,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.13,Purchase Transaction Record,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.13,Purchase Transaction Record,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.13,Purchase Transaction Record,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.13,Purchase Transaction Record,Necessary,"R30 - Potential duplicate of: [P-PCR.IF.03 Purchase Record Interface (86.7% similar), P-PCR.IO.05 Purchase Record Retention Result (83.9% similar), P-PCR.IO.10 Reviewable Purchase Draft (73.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.13,Purchase Transaction Record,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.13,Purchase Transaction Record,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.13,Purchase Transaction Record,Verifiable,N/A,Yes,Native check passed.
+P-PCR.IO.14,Operating Task Observations,Appropriate,N/A,Yes,Native check passed.
+P-PCR.IO.14,Operating Task Observations,Complete,N/A,Yes,Native check passed.
+P-PCR.IO.14,Operating Task Observations,Conforming,N/A,Yes,Native check passed.
+P-PCR.IO.14,Operating Task Observations,Correct,Requires Human Verification,No,Obtain owner review against the source need and operating policy.
+P-PCR.IO.14,Operating Task Observations,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.IO.14,Operating Task Observations,Necessary,"R30 - Potential duplicate of: [P-PCR.IO.12 Supply Exception Context (76.9% similar), P-PCR.IO.08 Authorized Task Constraints (76.9% similar), P-PCR.IF.06 Purchase Governance Interface (71.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-PCR.IO.14,Operating Task Observations,Singular,N/A,Yes,Native check passed.
+P-PCR.IO.14,Operating Task Observations,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.IO.14,Operating Task Observations,Verifiable,N/A,Yes,Native check passed.
+P-PCR.SW.01,Purchase workflow availability,Appropriate,N/A,Yes,Native check passed.
+P-PCR.SW.01,Purchase workflow availability,Complete,N/A,Yes,Native check passed.
+P-PCR.SW.01,Purchase workflow availability,Conforming,N/A,Yes,Native check passed.
+P-PCR.SW.01,Purchase workflow availability,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.SW.01,Purchase workflow availability,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.SW.01,Purchase workflow availability,Necessary,N/A,Yes,Native check passed.
+P-PCR.SW.01,Purchase workflow availability,Singular,N/A,Yes,Native check passed.
+P-PCR.SW.01,Purchase workflow availability,Unambiguous,R7 - Contains vague terms: [most],No,"Use explicit quantities, units and named conditions for each decision."
+P-PCR.SW.01,Purchase workflow availability,Verifiable,N/A,Yes,Native check passed.
+P-PCR.SW.02,Purchase task authorization,Appropriate,N/A,Yes,Native check passed.
+P-PCR.SW.02,Purchase task authorization,Complete,N/A,Yes,Native check passed.
+P-PCR.SW.02,Purchase task authorization,Conforming,N/A,Yes,Native check passed.
+P-PCR.SW.02,Purchase task authorization,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.SW.02,Purchase task authorization,Feasible,R26 - Potential use of absolutes detected: [100 %],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.SW.02,Purchase task authorization,Necessary,N/A,Yes,Native check passed.
+P-PCR.SW.02,Purchase task authorization,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-PCR.SW.02,Purchase task authorization,Unambiguous,R7 - Contains vague terms: [at least],No,"Use explicit quantities, units and named conditions for each decision."
+P-PCR.SW.02,Purchase task authorization,Verifiable,N/A,Yes,Native check passed.
+P-PCR.SW.03,Recoverable purchase transaction state,Appropriate,N/A,Yes,Native check passed.
+P-PCR.SW.03,Recoverable purchase transaction state,Complete,N/A,Yes,Native check passed.
+P-PCR.SW.03,Recoverable purchase transaction state,Conforming,N/A,Yes,Native check passed.
+P-PCR.SW.03,Recoverable purchase transaction state,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-PCR.SW.03,Recoverable purchase transaction state,Feasible,R26 - Potential use of absolutes detected: [100 %],No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-PCR.SW.03,Recoverable purchase transaction state,Necessary,N/A,Yes,Native check passed.
+P-PCR.SW.03,Recoverable purchase transaction state,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-PCR.SW.03,Recoverable purchase transaction state,Unambiguous,N/A,Yes,Native check passed.
+P-PCR.SW.03,Recoverable purchase transaction state,Verifiable,N/A,Yes,Native check passed.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Appropriate,N/A,Yes,Native check passed.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Complete,N/A,Yes,Native check passed.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Conforming,N/A,Yes,Native check passed.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Necessary,N/A,Yes,Native check passed.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-SFR.01,Provide Restaurant Ingredient Planning and Coordination,Verifiable,N/A,Yes,Native check passed.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Appropriate,N/A,Yes,Native check passed.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Complete,N/A,Yes,Native check passed.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Conforming,N/A,Yes,Native check passed.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Necessary,"R30 - Potential duplicate of: [P-SFR.03 Provide Authorized PANTRI Interaction State to Restaurant Staff (91.7% similar), 1.2.14 Provide Authorized PANTRI Interaction State (PANTRI Staff) (86.6% similar), P-SFR.04 Provide Authorized PANTRI Interaction State to Ingredient Supplier (83.3% similar), P-SFR.05 Provide Authorized PANTRI Interaction State to Recovery Partner (83.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Singular,N/A,Yes,Native check passed.
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-SFR.02,Provide Authorized PANTRI Interaction State to Restaurant Manager,Verifiable,N/A,Yes,Native check passed.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Appropriate,N/A,Yes,Native check passed.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Complete,N/A,Yes,Native check passed.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Conforming,N/A,Yes,Native check passed.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Necessary,"R30 - Potential duplicate of: [1.2.14 Provide Authorized PANTRI Interaction State (PANTRI Staff) (93.8% similar), P-SFR.02 Provide Authorized PANTRI Interaction State to Restaurant Manager (91.7% similar), P-SFR.04 Provide Authorized PANTRI Interaction State to Ingredient Supplier (83.3% similar), P-SFR.05 Provide Authorized PANTRI Interaction State to Recovery Partner (83.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Singular,N/A,Yes,Native check passed.
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-SFR.03,Provide Authorized PANTRI Interaction State to Restaurant Staff,Verifiable,N/A,Yes,Native check passed.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Appropriate,N/A,Yes,Native check passed.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Complete,N/A,Yes,Native check passed.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Conforming,N/A,Yes,Native check passed.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Necessary,"R30 - Potential duplicate of: [1.2.14 Provide Authorized PANTRI Interaction State (PANTRI Staff) (86.6% similar), P-SFR.03 Provide Authorized PANTRI Interaction State to Restaurant Staff (83.3% similar), P-SFR.02 Provide Authorized PANTRI Interaction State to Restaurant Manager (83.3% similar), P-SFR.05 Provide Authorized PANTRI Interaction State to Recovery Partner (83.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Singular,N/A,Yes,Native check passed.
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-SFR.04,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Verifiable,N/A,Yes,Native check passed.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Appropriate,N/A,Yes,Native check passed.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Complete,N/A,Yes,Native check passed.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Conforming,N/A,Yes,Native check passed.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Necessary,"R30 - Potential duplicate of: [1.2.14 Provide Authorized PANTRI Interaction State (PANTRI Staff) (86.6% similar), P-SFR.03 Provide Authorized PANTRI Interaction State to Restaurant Staff (83.3% similar), P-SFR.02 Provide Authorized PANTRI Interaction State to Restaurant Manager (83.3% similar), P-SFR.04 Provide Authorized PANTRI Interaction State to Ingredient Supplier (83.3% similar)]",No,Trace the obligation to its parent need or external constraint.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Singular,N/A,Yes,Native check passed.
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+P-SFR.05,Provide Authorized PANTRI Interaction State to Recovery Partner,Verifiable,N/A,Yes,Native check passed.
+SR.01,Review current ingredient inventory,Appropriate,N/A,Yes,Native check passed.
+SR.01,Review current ingredient inventory,Complete,N/A,Yes,Native check passed.
+SR.01,Review current ingredient inventory,Conforming,N/A,Yes,Native check passed.
+SR.01,Review current ingredient inventory,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.01,Review current ingredient inventory,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.01,Review current ingredient inventory,Necessary,"R30 - Potential duplicate of: [SR.10 Retain food-waste context (72.3% similar), SR.08 Record ingredient usage (72.0% similar), SR.07 Record actual ingredient delivery (71.2% similar)]",No,Trace the obligation to its parent need or external constraint.
+SR.01,Review current ingredient inventory,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.01,Review current ingredient inventory,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.01,Review current ingredient inventory,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.02,Review the basis of purchasing advice,Appropriate,N/A,Yes,Native check passed.
+SR.02,Review the basis of purchasing advice,Complete,N/A,Yes,Native check passed.
+SR.02,Review the basis of purchasing advice,Conforming,N/A,Yes,Native check passed.
+SR.02,Review the basis of purchasing advice,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.02,Review the basis of purchasing advice,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.02,Review the basis of purchasing advice,Necessary,R30 - Potential duplicate of: [P-AFR.05 Provide purchasing advice basis (80.5% similar)],No,Trace the obligation to its parent need or external constraint.
+SR.02,Review the basis of purchasing advice,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.02,Review the basis of purchasing advice,Unambiguous,"R7 - Contains vague terms: [usable]
+R10 - Contains superfluous infinitive(s): [to generate]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.02,Review the basis of purchasing advice,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.03,Transmit only approved final orders,Appropriate,N/A,Yes,Native check passed.
+SR.03,Transmit only approved final orders,Complete,N/A,Yes,Native check passed.
+SR.03,Transmit only approved final orders,Conforming,N/A,Yes,Native check passed.
+SR.03,Transmit only approved final orders,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.03,Transmit only approved final orders,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.03,Transmit only approved final orders,Necessary,N/A,Yes,Native check passed.
+SR.03,Transmit only approved final orders,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.03,Transmit only approved final orders,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.03,Transmit only approved final orders,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.03A,Revise proposed purchase quantities,Appropriate,N/A,Yes,Native check passed.
+SR.03A,Revise proposed purchase quantities,Complete,N/A,Yes,Native check passed.
+SR.03A,Revise proposed purchase quantities,Conforming,N/A,Yes,Native check passed.
+SR.03A,Revise proposed purchase quantities,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.03A,Revise proposed purchase quantities,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.03A,Revise proposed purchase quantities,Necessary,N/A,Yes,Native check passed.
+SR.03A,Revise proposed purchase quantities,Singular,N/A,Yes,Native check passed.
+SR.03A,Revise proposed purchase quantities,Unambiguous,"R10 - Contains superfluous infinitive(s): [to revise]
+R35 - Contains indefinite temporal word(s): [before]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.03A,Revise proposed purchase quantities,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.04,Follow the approved order,Appropriate,N/A,Yes,Native check passed.
+SR.04,Follow the approved order,Complete,N/A,Yes,Native check passed.
+SR.04,Follow the approved order,Conforming,N/A,Yes,Native check passed.
+SR.04,Follow the approved order,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.04,Follow the approved order,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.04,Follow the approved order,Necessary,N/A,Yes,Native check passed.
+SR.04,Follow the approved order,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [or]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.04,Follow the approved order,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.04,Follow the approved order,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.05,Identify approaching expiration,Appropriate,N/A,Yes,Native check passed.
+SR.05,Identify approaching expiration,Complete,N/A,Yes,Native check passed.
+SR.05,Identify approaching expiration,Conforming,N/A,Yes,Native check passed.
+SR.05,Identify approaching expiration,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.05,Identify approaching expiration,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.05,Identify approaching expiration,Necessary,N/A,Yes,Native check passed.
+SR.05,Identify approaching expiration,Singular,N/A,Yes,Native check passed.
+SR.05,Identify approaching expiration,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.05,Identify approaching expiration,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.06,Assess waste and availability together,Appropriate,N/A,Yes,Native check passed.
+SR.06,Assess waste and availability together,Complete,N/A,Yes,Native check passed.
+SR.06,Assess waste and availability together,Conforming,N/A,Yes,Native check passed.
+SR.06,Assess waste and availability together,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.06,Assess waste and availability together,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.06,Assess waste and availability together,Necessary,N/A,Yes,Native check passed.
+SR.06,Assess waste and availability together,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.06,Assess waste and availability together,Unambiguous,"R6 - Unit(s) not consistent with a primary measurement system (i.e., British Imperial, US, Metric): [diner]
+R7 - Contains vague terms: [same]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.06,Assess waste and availability together,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.07,Record actual ingredient delivery,Appropriate,N/A,Yes,Native check passed.
+SR.07,Record actual ingredient delivery,Complete,N/A,Yes,Native check passed.
+SR.07,Record actual ingredient delivery,Conforming,N/A,Yes,Native check passed.
+SR.07,Record actual ingredient delivery,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.07,Record actual ingredient delivery,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.07,Record actual ingredient delivery,Necessary,"R30 - Potential duplicate of: [SR.01 Review current ingredient inventory (71.2% similar), SR.10 Retain food-waste context (70.4% similar), P-AFR.01 Retain accepted ingredient events (70.3% similar), SR.09 Preserve inventory reconciliation history (70.0% similar)]",No,Trace the obligation to its parent need or external constraint.
+SR.07,Record actual ingredient delivery,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and, or]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.07,Record actual ingredient delivery,Unambiguous,"R5 - Contains indefinite article(s): [a, an]. Consider replacing with the definite article, ""the.""
+R24 - Personal/indefinite pronoun detected: [either]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.07,Record actual ingredient delivery,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.08,Record ingredient usage,Appropriate,N/A,Yes,Native check passed.
+SR.08,Record ingredient usage,Complete,N/A,Yes,Native check passed.
+SR.08,Record ingredient usage,Conforming,N/A,Yes,Native check passed.
+SR.08,Record ingredient usage,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.08,Record ingredient usage,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.08,Record ingredient usage,Necessary,"R30 - Potential duplicate of: [SR.10 Retain food-waste context (81.1% similar), SR.01 Review current ingredient inventory (72.0% similar)]",No,Trace the obligation to its parent need or external constraint.
+SR.08,Record ingredient usage,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.08,Record ingredient usage,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.08,Record ingredient usage,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.09,Preserve inventory reconciliation history,Appropriate,N/A,Yes,Native check passed.
+SR.09,Preserve inventory reconciliation history,Complete,N/A,Yes,Native check passed.
+SR.09,Preserve inventory reconciliation history,Conforming,N/A,Yes,Native check passed.
+SR.09,Preserve inventory reconciliation history,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.09,Preserve inventory reconciliation history,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.09,Preserve inventory reconciliation history,Necessary,"R30 - Potential duplicate of: [SR.14 Recover confirmed operational records (70.6% similar), P-AFR.01 Retain accepted ingredient events (70.3% similar), SR.07 Record actual ingredient delivery (70.0% similar)]",No,Trace the obligation to its parent need or external constraint.
+SR.09,Preserve inventory reconciliation history,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and, or]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.09,Preserve inventory reconciliation history,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.09,Preserve inventory reconciliation history,Verifiable,N/A,Yes,Native check passed.
+SR.10,Retain food-waste context,Appropriate,N/A,Yes,Native check passed.
+SR.10,Retain food-waste context,Complete,N/A,Yes,Native check passed.
+SR.10,Retain food-waste context,Conforming,N/A,Yes,Native check passed.
+SR.10,Retain food-waste context,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.10,Retain food-waste context,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.10,Retain food-waste context,Necessary,"R30 - Potential duplicate of: [SR.08 Record ingredient usage (81.1% similar), SR.01 Review current ingredient inventory (72.3% similar), SR.07 Record actual ingredient delivery (70.4% similar)]",No,Trace the obligation to its parent need or external constraint.
+SR.10,Retain food-waste context,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.10,Retain food-waste context,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.10,Retain food-waste context,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.11,Maintain actionable exception records,Appropriate,N/A,Yes,Native check passed.
+SR.11,Maintain actionable exception records,Complete,N/A,Yes,Native check passed.
+SR.11,Maintain actionable exception records,Conforming,N/A,Yes,Native check passed.
+SR.11,Maintain actionable exception records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.11,Maintain actionable exception records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.11,Maintain actionable exception records,Necessary,R30 - Potential duplicate of: [P-AFR.14 Retain recovery exception context (72.7% similar)],No,Trace the obligation to its parent need or external constraint.
+SR.11,Maintain actionable exception records,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and, or]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.11,Maintain actionable exception records,Unambiguous,"R5 - Contains indefinite article(s): [an]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.11,Maintain actionable exception records,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.12,Maintain operating-hour availability,Appropriate,N/A,Yes,Native check passed.
+SR.12,Maintain operating-hour availability,Complete,N/A,Yes,Native check passed.
+SR.12,Maintain operating-hour availability,Conforming,N/A,Yes,Native check passed.
+SR.12,Maintain operating-hour availability,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.12,Maintain operating-hour availability,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.12,Maintain operating-hour availability,Necessary,R30 - Potential duplicate of: [P-NFR.01 Provide Operating Hour Workflow Availability (100.0% similar)],No,Trace the obligation to its parent need or external constraint.
+SR.12,Maintain operating-hour availability,Singular,N/A,Yes,Native check passed.
+SR.12,Maintain operating-hour availability,Unambiguous,"R7 - Contains vague terms: [at least]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.12,Maintain operating-hour availability,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+SR.13,Limit access to authorized restaurant records,Appropriate,N/A,Yes,Native check passed.
+SR.13,Limit access to authorized restaurant records,Complete,N/A,Yes,Native check passed.
+SR.13,Limit access to authorized restaurant records,Conforming,N/A,Yes,Native check passed.
+SR.13,Limit access to authorized restaurant records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.13,Limit access to authorized restaurant records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.13,Limit access to authorized restaurant records,Necessary,N/A,Yes,Native check passed.
+SR.13,Limit access to authorized restaurant records,Singular,"R19 - Contains combinator(s): [and]
+Consider splitting into multiple requirements.",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.13,Limit access to authorized restaurant records,Unambiguous,"R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.13,Limit access to authorized restaurant records,Verifiable,N/A,Yes,Native check passed.
+SR.14,Recover confirmed operational records,Appropriate,N/A,Yes,Native check passed.
+SR.14,Recover confirmed operational records,Complete,N/A,Yes,Native check passed.
+SR.14,Recover confirmed operational records,Conforming,N/A,Yes,Native check passed.
+SR.14,Recover confirmed operational records,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.14,Recover confirmed operational records,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.14,Recover confirmed operational records,Necessary,"R30 - Potential duplicate of: [P-NFR.03 Preserve Confirmed Records Through Recovery (82.9% similar), SR.09 Preserve inventory reconciliation history (70.6% similar)]",No,Trace the obligation to its parent need or external constraint.
+SR.14,Recover confirmed operational records,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.14,Recover confirmed operational records,Unambiguous,"R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R35 - Contains indefinite temporal word(s): [after]
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.14,Recover confirmed operational records,Verifiable,N/A,Yes,Native check passed.
+SR.15,Transfer operational records for handover,Appropriate,N/A,Yes,Native check passed.
+SR.15,Transfer operational records for handover,Complete,N/A,Yes,Native check passed.
+SR.15,Transfer operational records for handover,Conforming,N/A,Yes,Native check passed.
+SR.15,Transfer operational records for handover,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+SR.15,Transfer operational records for handover,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+SR.15,Transfer operational records for handover,Necessary,N/A,Yes,Native check passed.
+SR.15,Transfer operational records for handover,Singular,"R18 - Contains a comma.
+Consider splitting into multiple requirements.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+SR.15,Transfer operational records for handover,Unambiguous,"R5 - Contains indefinite article(s): [an]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [PANTRI]",No,"Use explicit quantities, units and named conditions for each decision."
+SR.15,Transfer operational records for handover,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.
+T6.CON.01,Bound the classroom persistence increment,Appropriate,N/A,Yes,Native check passed.
+T6.CON.01,Bound the classroom persistence increment,Complete,N/A,Yes,Native check passed.
+T6.CON.01,Bound the classroom persistence increment,Conforming,N/A,Yes,Native check passed.
+T6.CON.01,Bound the classroom persistence increment,Correct,"Please resolve issues found with the Complete, Singular, and/or Unambiguous attributes.
+Requires Human Verification",No,Obtain owner review against the source need and operating policy.
+T6.CON.01,Bound the classroom persistence increment,Feasible,Requires Human Verification,No,Confirm feasibility against measured implementation capabilities and deployment assumptions.
+T6.CON.01,Bound the classroom persistence increment,Necessary,N/A,Yes,Native check passed.
+T6.CON.01,Bound the classroom persistence increment,Singular,"R18 - Contains multiple sentences.
+Consider splitting into multiple requirements.
+R18 - Contains a comma.
+R19 - Contains combinator(s): [and]",No,Inspect each conjunction. Separate independently verifiable obligations in a controlled revision.
+T6.CON.01,Bound the classroom persistence increment,Unambiguous,"R6 - Unit(s) not consistent with a primary measurement system (i.e., British Imperial, US, Metric): [months, engineering, per]
+R5 - Contains indefinite article(s): [a]. Consider replacing with the definite article, ""the.""
+R37 - Contains undefined acronym(s) without ""relates"" relationship(s) to Acronym entities: [USD]",No,"Use explicit quantities, units and named conditions for each decision."
+T6.CON.01,Bound the classroom persistence increment,Verifiable,Not verified by a Requirement nor Test Case.,No,Identify a measurable rule and evidence method before accepting a result.

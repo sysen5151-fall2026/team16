@@ -184,6 +184,7 @@ The [P-F.0 hierarchy](https://cloud.innoslate.com/cornell/p/687/diagrams/hierarc
 | [P-AFR.19](https://cloud.innoslate.com/cornell/p/687/database/entity/269401) | Retain service and exception observations | P-F.0.6, P-F.0.6.2 |
 | [P-AFR.20](https://cloud.innoslate.com/cornell/p/687/database/entity/269403) | Restore confirmed linked records | P-F.0.6, P-F.0.6.3 |
 | [P-AFR.21](https://cloud.innoslate.com/cornell/p/687/database/entity/269405) | Export scoped handover records | P-F.0.6, P-F.0.6.4 |
+| [P-AFR.22](https://cloud.innoslate.com/cornell/p/687/database/entity/319916) | Ground model-assisted information in PANTRI records | P-F.0.2.2, P-F.0.5.1, P-F.0.5.2 |
 | [P-DFR.01](https://cloud.innoslate.com/cornell/p/687/database/entity/297540) | Maintain Ingredient Operational Records | P-F.0.1 |
 | [P-DFR.02](https://cloud.innoslate.com/cornell/p/687/database/entity/297542) | Derive Ingredient Planning Information | P-F.0.2 |
 | [P-DFR.03](https://cloud.innoslate.com/cornell/p/687/database/entity/297544) | Coordinate Approved Ingredient Orders | P-F.0.3 |

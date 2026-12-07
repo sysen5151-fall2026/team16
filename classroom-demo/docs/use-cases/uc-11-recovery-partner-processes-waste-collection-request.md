@@ -1,6 +1,6 @@
 # UC.11 Recovery Partner Processes Waste Collection Request
 
-This is the provisional third product demo. Use the native [UC.11 entity](https://cloud.innoslate.com/cornell/p/687/database/entity/199022) and [SEQ.R01 system interaction](https://cloud.innoslate.com/cornell/p/687/diagrams/sequence/299065) for context. The independent UC.11 Action, Sequence and Activity details are pending. The steps below trace the release workflow to the existing recovery functions.
+This is the third classroom product demo. Use the native [UC.11 entity](https://cloud.innoslate.com/cornell/p/687/database/entity/199022) (`UC.11.1`–`UC.11.7`, saved Nov. 22, 2026) and [SEQ.R01 system interaction](https://cloud.innoslate.com/cornell/p/687/diagrams/sequence/299065) for context. The steps below trace the release workflow to the existing recovery functions.
 
 ## Adjacent UC.8 Restaurant Staff Records Food Waste
 

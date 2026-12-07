@@ -1,0 +1,100 @@
+﻿Case ID,Number,Name,Native status,Verifies
+297563,P-V.PCR.IO.06,Verify Order State Query,Not Run,P-PCR.IO.06
+269406,P-AVT.21,Verify P-AFR.21 Export scoped handover records,Not Run,P-AFR.21
+265687,P-VT.25,Evaluate 1.3.3 Waste Collection & Recovery Information,Not Run,1.3.3
+265663,P-VT.01,Evaluate P-SFR.01 Provide Restaurant Ingredient Planning and Coordination,Not Run,P-SFR.01
+265673,P-VT.11,Evaluate 1.2.3 Provide Joint Waste and Availability Measures,Not Run,1.2.3
+265665,P-VT.03,Evaluate 1.1.2 Accept Purchase Quantity Revisions,Not Run,1.1.2
+297543,P-V.DFR.02,Verify Derive Ingredient Planning Information,Not Run,P-DFR.02
+269404,P-AVT.20,Verify P-AFR.20 Restore confirmed linked records,Not Run,P-AFR.20
+272745,T16.CHK.05,Multiple Inventory Corrections,Passed,"P-AFR.02, P-AFR.16"
+297585,P-V.PCR.F.03,Verify Transmit Approved Purchase Orders,Not Run,P-PCR.F.03
+297569,P-V.PCR.IO.09,Verify Approved Purchase Orders,Not Run,P-PCR.IO.09
+265688,P-VT.26,Evaluate 1.3.4 System Operation & Support Information,Not Run,1.3.4
+269388,P-AVT.12,Verify P-AFR.12 Prepare authorized recovery requests,Not Run,P-AFR.12
+269368,P-AVT.02,Verify P-AFR.02 Preserve reconciliation history,Not Run,P-AFR.02
+297579,P-V.PCR.IO.14,Verify Operating Task Observations,Not Run,P-PCR.IO.14
+269396,P-AVT.16,Verify P-AFR.16 Present reviewable planning results,Not Run,P-AFR.16
+269378,P-AVT.07,Verify P-AFR.07 Calculate paired waste and availability measures,Not Run,P-AFR.07
+297565,P-V.PCR.IO.07,Verify Explicit Purchase Approvals,Not Run,P-PCR.IO.07
+265691,P-VT.29,Evaluate P-NFR.02 Support Authorized Use Without Cross Restaurant Access,Not Run,P-NFR.02
+297557,P-V.PCR.IO.03,Verify Proposed Purchasing Advice,Not Run,P-PCR.IO.03
+265672,P-VT.10,Evaluate 1.2.2 Provide Reviewable Purchasing Recommendations,Not Run,1.2.2
+297571,P-V.PCR.IO.10,Verify Reviewable Purchase Draft,Not Run,P-PCR.IO.10
+265686,P-VT.24,Evaluate 1.3.2 Approved Orders & Delivery Information,Not Run,1.3.2
+265679,P-VT.17,Evaluate 1.2.9 Provide Recovered and Handover Records,Not Run,1.2.9
+265692,P-VT.30,Evaluate P-NFR.03 Preserve Confirmed Records Through Recovery,Not Run,P-NFR.03
+297599,P-V.PCR.IF.06,Verify Purchase Governance Interface,Not Run,P-PCR.IF.06
+269366,P-AVT.01,Verify P-AFR.01 Retain accepted ingredient events,Not Run,P-AFR.01
+297553,P-V.PCR.IO.01,Verify Purchase Quantity Revisions,Not Run,P-PCR.IO.01
+297549,P-V.DFR.05,Verify Present Restaurant Decision Information,Not Run,P-DFR.05
+265677,P-VT.15,Evaluate 1.2.7 Provide Operational Record Acknowledgments,Not Run,1.2.7
+322144,VVT.T2,Interrupt and restore the purchase record at four boundaries,Passed,"P-PCR.SW.03, SR.14, P-NFR.03, P-AFR.20"
+265674,P-VT.12,Evaluate 1.2.4 Provide Approved Purchase Orders,Not Run,1.2.4
+297541,P-V.DFR.01,Verify Maintain Ingredient Operational Records,Not Run,P-DFR.01
+265668,P-VT.06,Evaluate 1.1.5 Accept Supplier Confirmation Delivery and Exception Information,Not Run,1.1.5
+297545,P-V.DFR.03,Verify Coordinate Approved Ingredient Orders,Not Run,P-DFR.03
+297595,P-V.PCR.IF.04,Verify Purchasing Advice Interface,Not Run,P-PCR.IF.04
+269390,P-AVT.13,Verify P-AFR.13 Associate recovery responses,Not Run,P-AFR.13
+269398,P-AVT.17,Verify P-AFR.17 Present recorded transaction status,Not Run,P-AFR.17
+319919,P-AVT.24,Verify Calculated Quantities with Checked Model Advice,Passed,"P-AFR.22, P-AFR.05, P-AFR.16"
+297561,P-V.PCR.IO.05,Verify Purchase Record Retention Result,Not Run,P-PCR.IO.05
+269372,P-AVT.04,Verify P-AFR.04 Forecast scoped ingredient demand,Not Run,P-AFR.04
+265683,P-VT.21,Evaluate P-SFR.04 Provide Authorized PANTRI Interaction State to Ingredient Supplier,Not Run,P-SFR.04
+297601,P-V.PCR.SW.01,Verify Purchase workflow availability,Not Run,P-PCR.SW.01
+297547,P-V.DFR.04,Verify Coordinate Food Recovery Requests,Not Run,P-DFR.04
+297555,P-V.PCR.IO.02,Verify Supplier Confirmation Delivery and Exception Information,Not Run,P-PCR.IO.02
+297603,P-V.PCR.SW.02,Verify Purchase task authorization,Not Run,P-PCR.SW.02
+296912,T16.VT.SR09,Verify retained inventory correction evidence for SR09,Not Run,SR.09
+319918,P-AVT.23,Verify Model Interpretation Containment and Fallback,Passed,"P-AFR.22, P-AFR.15"
+269386,P-AVT.11,Verify P-AFR.11 Maintain evidence based order state,Not Run,P-AFR.11
+265670,P-VT.08,Evaluate 1.1.7 Accept Service Policies and Authorized Support Commands,Not Run,1.1.7
+269376,P-AVT.06,Verify P-AFR.06 Distinguish expiration information,Not Run,P-AFR.06
+265682,P-VT.20,Evaluate P-SFR.03 Provide Authorized PANTRI Interaction State to Restaurant Staff,Not Run,P-SFR.03
+269370,P-AVT.03,Verify P-AFR.03 Preserve transaction relationships,Not Run,P-AFR.03
+269392,P-AVT.14,Verify P-AFR.14 Retain recovery exception context,Not Run,P-AFR.14
+297551,P-V.DFR.06,Verify Govern PANTRI Service Continuity,Not Run,P-DFR.06
+265690,P-VT.28,Evaluate P-NFR.01 Provide Operating Hour Workflow Availability,Not Run,P-NFR.01
+272744,T16.CHK.04,One Inventory Correction,Passed,"P-AFR.16, P-AFR.02"
+265669,P-VT.07,Evaluate 1.1.6 Accept Recovery Response and Exception Information,Not Run,1.1.6
+265680,P-VT.18,Evaluate 1.2.14 Provide Authorized PANTRI Interaction State (PANTRI Staff),Not Run,1.2.14
+272741,T16.CHK.01,Complete Ingredient Information,Passed,"P-AFR.05, P-AFR.16"
+297577,P-V.PCR.IO.13,Verify Purchase Transaction Record,Not Run,P-PCR.IO.13
+297605,P-V.PCR.SW.03,Verify Recoverable purchase transaction state,Not Run,P-PCR.SW.03
+265664,P-VT.02,Evaluate 1.1.1 Accept Planning and Information Requests,Not Run,1.1.1
+297589,P-V.PCR.IF.01,Verify Manager Approval Interface,Not Run,P-PCR.IF.01
+265676,P-VT.14,Evaluate 1.2.6 Provide Recorded Order and Collection Status,Not Run,1.2.6
+297593,P-V.PCR.IF.03,Verify Purchase Record Interface,Not Run,P-PCR.IF.03
+322147,VVT.W4,Run the baseline acceptance and integrated regression suites,Passed,"P-PCR.SW.03, P-PCR.SW.02"
+265681,P-VT.19,Evaluate P-SFR.02 Provide Authorized PANTRI Interaction State to Restaurant Manager,Not Run,P-SFR.02
+269384,P-AVT.10,Verify P-AFR.10 Transmit only the approved final order,Not Run,P-AFR.10
+269402,P-AVT.19,Verify P-AFR.19 Retain service and exception observations,Not Run,P-AFR.19
+297581,P-V.PCR.F.01,Verify Revise Purchase Drafts,Not Run,P-PCR.F.01
+265678,P-VT.16,Evaluate 1.2.8 Provide Exception and Service Monitoring Information,Not Run,1.2.8
+297567,P-V.PCR.IO.08,Verify Authorized Task Constraints,Not Run,P-PCR.IO.08
+297587,P-V.PCR.F.04,Verify Maintain Supplier Order State,Not Run,P-PCR.F.04
+269380,P-AVT.08,Verify P-AFR.08 Version quantity revisions,Not Run,P-AFR.08
+269382,P-AVT.09,Verify P-AFR.09 Bind approval to the final version,Not Run,P-AFR.09
+319917,P-AVT.22,Verify Read-Only Grounded Assistant Answers,Passed,"P-AFR.22, P-AFR.15, P-AFR.16"
+297559,P-V.PCR.IO.04,Verify Authorized Supply Disposition,Not Run,P-PCR.IO.04
+322134,VVT.T1,Exercise the classroom role and task matrix,Passed,"SR.13, P-PCR.SW.02, P-NFR.02, P-AFR.18"
+265675,P-VT.13,Evaluate 1.2.5 Provide Waste Collection Requests,Not Run,1.2.5
+297583,P-V.PCR.F.02,Verify Record Explicit Purchase Approval,Not Run,P-PCR.F.02
+265671,P-VT.09,Evaluate 1.2.1 Provide Inventory and Expiration Information,Not Run,1.2.1
+322145,VVT.A1,Estimate restart integrity and recovery time,Passed,"P-PCR.SW.03, SR.14, P-NFR.03"
+269400,P-AVT.18,Verify P-AFR.18 Apply scoped task authorization,Not Run,P-AFR.18
+265667,P-VT.05,Evaluate 1.1.4 Accept Restaurant Operational Records,Not Run,1.1.4
+265666,P-VT.04,Evaluate 1.1.3 Accept Explicit Purchase Approvals,Not Run,1.1.3
+297575,P-V.PCR.IO.12,Verify Supply Exception Context,Not Run,P-PCR.IO.12
+297597,P-V.PCR.IF.05,Verify Purchase Presentation Interface,Not Run,P-PCR.IF.05
+322146,VVT.A2,Estimate the approval-to-dispatch interruption window,Passed,"P-PCR.SW.03, P-NFR.03"
+272746,T16.CHK.06,No Inventory Correction History,Passed,"P-AFR.16, P-AFR.02"
+265689,P-VT.27,"Evaluate 1.3.5 Receiving, Usage, Inventory & Waste Information",Not Run,1.3.5
+269374,P-AVT.05,Verify P-AFR.05 Provide purchasing advice basis,Not Run,P-AFR.05
+272743,T16.CHK.03,Unknown Expiration Date,Passed,"P-AFR.05, P-AFR.16, P-AFR.01"
+297573,P-V.PCR.IO.11,Verify Recorded Supplier Order State,Not Run,P-PCR.IO.11
+297591,P-V.PCR.IF.02,Verify Supplier Order Interface,Not Run,P-PCR.IF.02
+265684,P-VT.22,Evaluate P-SFR.05 Provide Authorized PANTRI Interaction State to Recovery Partner,Not Run,P-SFR.05
+272742,T16.CHK.02,Missing Inventory Quantity,Passed,"P-AFR.05, P-AFR.16, P-AFR.01"
+265685,P-VT.23,"Evaluate 1.3.1 Demand, Order Approval, Recommendations & Alerts",Not Run,1.3.1
+269394,P-AVT.15,Verify P-AFR.15 Scope information requests,Not Run,P-AFR.15

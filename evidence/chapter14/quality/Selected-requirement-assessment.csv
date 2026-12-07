@@ -1,0 +1,9 @@
+﻿Requirement,Feasibility,Correctness
+SR.13,The seven demo accounts exercised all eleven permitted tasks. Restaurant isolation still needs three integrated sites.,The access outcome matches N.13. The operating sponsor must approve which role may perform each task.
+P-AFR.18,The service denied all four prescribed tasks without changing the saved record. Production identity binding remains open.,The rule covers task authorization. SR.13 also needs authenticated operator and restaurant identity at session creation.
+P-NFR.02,One restaurant met the permitted-task and denial thresholds. Integrated feasibility across three restaurants remains open.,The percentages measure task access. Restaurant coverage needs its own denominator and decision.
+P-PCR.SW.02,The manager approved a purchase and staff could not. Supplier scope passed regression. Stale policy and cross-site purchase remain open.,The manager-only purchase rule matches UC.1. The operating matrix is pending approval.
+SR.14,All 40 completed-write fixtures reopened exactly. The measured recovery time has no agreed pilot target.,Recovery of confirmed records matches N.14. Recipient usability is assessed separately under SR.15.
+P-AFR.20,All 40 restored snapshots preserved the required fields and links. Damaged or incomplete stores need independent fixtures.,Linked-record equality measures the intended restoration behavior. Independent reference records are needed for NC-02.
+P-NFR.03,All 40 trials preserved their reference sets. The Wilson lower bound is 91.24% for these trial-level outcomes.,Trial-level integrity measures N.14. Repeated seed entries cannot establish independent field reliability.
+P-PCR.SW.03,All 20 saved dispatch replays left state unchanged. The four tested boundaries are reproducible.,A replay that creates no second commitment addresses the purchase risk. Interruptions during a write remain outside T2.

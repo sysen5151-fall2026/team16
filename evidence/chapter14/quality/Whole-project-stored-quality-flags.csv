@@ -1,0 +1,919 @@
+﻿Requirement,Entity,Name,Attribute,Last recorded flag
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Feasible,false
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Verifiable,true
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Singular,true
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Necessary,false
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Complete,true
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Conforming,true
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Appropriate,true
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Correct,false
+P-SFR.03,265659,Provide Authorized PANTRI Interaction State to Restaurant Staff,Unambiguous,false
+SR.01,246355,Review current ingredient inventory,Feasible,false
+SR.01,246355,Review current ingredient inventory,Verifiable,false
+SR.01,246355,Review current ingredient inventory,Singular,false
+SR.01,246355,Review current ingredient inventory,Necessary,false
+SR.01,246355,Review current ingredient inventory,Complete,true
+SR.01,246355,Review current ingredient inventory,Conforming,true
+SR.01,246355,Review current ingredient inventory,Appropriate,true
+SR.01,246355,Review current ingredient inventory,Correct,false
+SR.01,246355,Review current ingredient inventory,Unambiguous,false
+1.2.3,265066,Provide Joint Waste and Availability Measures,Feasible,false
+1.2.3,265066,Provide Joint Waste and Availability Measures,Verifiable,true
+1.2.3,265066,Provide Joint Waste and Availability Measures,Singular,false
+1.2.3,265066,Provide Joint Waste and Availability Measures,Necessary,true
+1.2.3,265066,Provide Joint Waste and Availability Measures,Complete,true
+1.2.3,265066,Provide Joint Waste and Availability Measures,Conforming,true
+1.2.3,265066,Provide Joint Waste and Availability Measures,Appropriate,true
+1.2.3,265066,Provide Joint Waste and Availability Measures,Correct,false
+1.2.3,265066,Provide Joint Waste and Availability Measures,Unambiguous,false
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Feasible,false
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Verifiable,true
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Singular,true
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Necessary,false
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Complete,true
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Conforming,true
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Appropriate,true
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Correct,false
+P-DFR.03,297544,Coordinate Approved Ingredient Orders,Unambiguous,false
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Feasible,false
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Verifiable,true
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Singular,true
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Necessary,false
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Complete,true
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Conforming,true
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Appropriate,true
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Correct,false
+1.2.14,265059,Provide Authorized PANTRI Interaction State (PANTRI Staff),Unambiguous,false
+P-PCR.IO.11,297572,Recorded Supplier Order State,Feasible,false
+P-PCR.IO.11,297572,Recorded Supplier Order State,Verifiable,true
+P-PCR.IO.11,297572,Recorded Supplier Order State,Singular,true
+P-PCR.IO.11,297572,Recorded Supplier Order State,Necessary,false
+P-PCR.IO.11,297572,Recorded Supplier Order State,Complete,true
+P-PCR.IO.11,297572,Recorded Supplier Order State,Conforming,true
+P-PCR.IO.11,297572,Recorded Supplier Order State,Appropriate,true
+P-PCR.IO.11,297572,Recorded Supplier Order State,Correct,false
+P-PCR.IO.11,297572,Recorded Supplier Order State,Unambiguous,true
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Feasible,false
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Verifiable,true
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Singular,true
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Necessary,false
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Complete,true
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Conforming,true
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Appropriate,true
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Correct,false
+P-PCR.IO.01,297552,Purchase Quantity Revisions,Unambiguous,true
+P-PCR.IO.12,297574,Supply Exception Context,Feasible,false
+P-PCR.IO.12,297574,Supply Exception Context,Verifiable,true
+P-PCR.IO.12,297574,Supply Exception Context,Singular,true
+P-PCR.IO.12,297574,Supply Exception Context,Necessary,false
+P-PCR.IO.12,297574,Supply Exception Context,Complete,true
+P-PCR.IO.12,297574,Supply Exception Context,Conforming,true
+P-PCR.IO.12,297574,Supply Exception Context,Appropriate,true
+P-PCR.IO.12,297574,Supply Exception Context,Correct,false
+P-PCR.IO.12,297574,Supply Exception Context,Unambiguous,true
+P-PCR.IF.04,297594,Purchasing Advice Interface,Feasible,false
+P-PCR.IF.04,297594,Purchasing Advice Interface,Verifiable,true
+P-PCR.IF.04,297594,Purchasing Advice Interface,Singular,true
+P-PCR.IF.04,297594,Purchasing Advice Interface,Necessary,false
+P-PCR.IF.04,297594,Purchasing Advice Interface,Complete,true
+P-PCR.IF.04,297594,Purchasing Advice Interface,Conforming,true
+P-PCR.IF.04,297594,Purchasing Advice Interface,Appropriate,true
+P-PCR.IF.04,297594,Purchasing Advice Interface,Correct,false
+P-PCR.IF.04,297594,Purchasing Advice Interface,Unambiguous,true
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Feasible,false
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Verifiable,true
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Singular,false
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Necessary,false
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Complete,true
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Conforming,true
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Appropriate,true
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Correct,false
+P-NFR.03,265031,Preserve Confirmed Records Through Recovery,Unambiguous,false
+P-PCR.F.04,297586,Maintain Supplier Order State,Feasible,false
+P-PCR.F.04,297586,Maintain Supplier Order State,Verifiable,true
+P-PCR.F.04,297586,Maintain Supplier Order State,Singular,false
+P-PCR.F.04,297586,Maintain Supplier Order State,Necessary,false
+P-PCR.F.04,297586,Maintain Supplier Order State,Complete,true
+P-PCR.F.04,297586,Maintain Supplier Order State,Conforming,true
+P-PCR.F.04,297586,Maintain Supplier Order State,Appropriate,true
+P-PCR.F.04,297586,Maintain Supplier Order State,Correct,false
+P-PCR.F.04,297586,Maintain Supplier Order State,Unambiguous,false
+P-AFR.13,269389,Associate recovery responses,Feasible,false
+P-AFR.13,269389,Associate recovery responses,Verifiable,true
+P-AFR.13,269389,Associate recovery responses,Singular,true
+P-AFR.13,269389,Associate recovery responses,Necessary,false
+P-AFR.13,269389,Associate recovery responses,Complete,true
+P-AFR.13,269389,Associate recovery responses,Conforming,true
+P-AFR.13,269389,Associate recovery responses,Appropriate,true
+P-AFR.13,269389,Associate recovery responses,Correct,false
+P-AFR.13,269389,Associate recovery responses,Unambiguous,false
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Feasible,false
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Verifiable,true
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Singular,false
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Necessary,false
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Complete,true
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Conforming,true
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Appropriate,true
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Correct,false
+1.1.5,265071,Accept Supplier Confirmation Delivery and Exception Information,Unambiguous,false
+P-PCR.IF.01,297588,Manager Approval Interface,Feasible,false
+P-PCR.IF.01,297588,Manager Approval Interface,Verifiable,true
+P-PCR.IF.01,297588,Manager Approval Interface,Singular,true
+P-PCR.IF.01,297588,Manager Approval Interface,Necessary,true
+P-PCR.IF.01,297588,Manager Approval Interface,Complete,true
+P-PCR.IF.01,297588,Manager Approval Interface,Conforming,true
+P-PCR.IF.01,297588,Manager Approval Interface,Appropriate,true
+P-PCR.IF.01,297588,Manager Approval Interface,Correct,false
+P-PCR.IF.01,297588,Manager Approval Interface,Unambiguous,true
+SR.11,246368,Maintain actionable exception records,Feasible,false
+SR.11,246368,Maintain actionable exception records,Verifiable,false
+SR.11,246368,Maintain actionable exception records,Singular,false
+SR.11,246368,Maintain actionable exception records,Necessary,false
+SR.11,246368,Maintain actionable exception records,Complete,true
+SR.11,246368,Maintain actionable exception records,Conforming,true
+SR.11,246368,Maintain actionable exception records,Appropriate,true
+SR.11,246368,Maintain actionable exception records,Correct,false
+SR.11,246368,Maintain actionable exception records,Unambiguous,false
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Feasible,false
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Verifiable,true
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Singular,true
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Necessary,false
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Complete,true
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Conforming,true
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Appropriate,true
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Correct,false
+P-NFR.01,265029,Provide Operating Hour Workflow Availability,Unambiguous,false
+T6.CON.01,319861,Bound the classroom persistence increment,Feasible,false
+T6.CON.01,319861,Bound the classroom persistence increment,Verifiable,false
+T6.CON.01,319861,Bound the classroom persistence increment,Singular,false
+T6.CON.01,319861,Bound the classroom persistence increment,Necessary,true
+T6.CON.01,319861,Bound the classroom persistence increment,Complete,true
+T6.CON.01,319861,Bound the classroom persistence increment,Conforming,true
+T6.CON.01,319861,Bound the classroom persistence increment,Appropriate,true
+T6.CON.01,319861,Bound the classroom persistence increment,Correct,false
+T6.CON.01,319861,Bound the classroom persistence increment,Unambiguous,false
+P-PCR.IF.02,297590,Supplier Order Interface,Feasible,false
+P-PCR.IF.02,297590,Supplier Order Interface,Verifiable,true
+P-PCR.IF.02,297590,Supplier Order Interface,Singular,true
+P-PCR.IF.02,297590,Supplier Order Interface,Necessary,true
+P-PCR.IF.02,297590,Supplier Order Interface,Complete,true
+P-PCR.IF.02,297590,Supplier Order Interface,Conforming,true
+P-PCR.IF.02,297590,Supplier Order Interface,Appropriate,true
+P-PCR.IF.02,297590,Supplier Order Interface,Correct,false
+P-PCR.IF.02,297590,Supplier Order Interface,Unambiguous,true
+P-PCR.IF.03,297592,Purchase Record Interface,Feasible,false
+P-PCR.IF.03,297592,Purchase Record Interface,Verifiable,true
+P-PCR.IF.03,297592,Purchase Record Interface,Singular,true
+P-PCR.IF.03,297592,Purchase Record Interface,Necessary,false
+P-PCR.IF.03,297592,Purchase Record Interface,Complete,true
+P-PCR.IF.03,297592,Purchase Record Interface,Conforming,true
+P-PCR.IF.03,297592,Purchase Record Interface,Appropriate,true
+P-PCR.IF.03,297592,Purchase Record Interface,Correct,false
+P-PCR.IF.03,297592,Purchase Record Interface,Unambiguous,true
+1.2.1,265068,Provide Inventory and Expiration Information,Feasible,false
+1.2.1,265068,Provide Inventory and Expiration Information,Verifiable,true
+1.2.1,265068,Provide Inventory and Expiration Information,Singular,false
+1.2.1,265068,Provide Inventory and Expiration Information,Necessary,true
+1.2.1,265068,Provide Inventory and Expiration Information,Complete,true
+1.2.1,265068,Provide Inventory and Expiration Information,Conforming,true
+1.2.1,265068,Provide Inventory and Expiration Information,Appropriate,true
+1.2.1,265068,Provide Inventory and Expiration Information,Correct,false
+1.2.1,265068,Provide Inventory and Expiration Information,Unambiguous,false
+P-AFR.18,269399,Apply scoped task authorization,Feasible,false
+P-AFR.18,269399,Apply scoped task authorization,Verifiable,true
+P-AFR.18,269399,Apply scoped task authorization,Singular,false
+P-AFR.18,269399,Apply scoped task authorization,Necessary,false
+P-AFR.18,269399,Apply scoped task authorization,Complete,true
+P-AFR.18,269399,Apply scoped task authorization,Conforming,true
+P-AFR.18,269399,Apply scoped task authorization,Appropriate,true
+P-AFR.18,269399,Apply scoped task authorization,Correct,false
+P-AFR.18,269399,Apply scoped task authorization,Unambiguous,false
+P-PCR.IO.14,297578,Operating Task Observations,Feasible,false
+P-PCR.IO.14,297578,Operating Task Observations,Verifiable,true
+P-PCR.IO.14,297578,Operating Task Observations,Singular,true
+P-PCR.IO.14,297578,Operating Task Observations,Necessary,false
+P-PCR.IO.14,297578,Operating Task Observations,Complete,true
+P-PCR.IO.14,297578,Operating Task Observations,Conforming,true
+P-PCR.IO.14,297578,Operating Task Observations,Appropriate,true
+P-PCR.IO.14,297578,Operating Task Observations,Correct,false
+P-PCR.IO.14,297578,Operating Task Observations,Unambiguous,true
+1.2.9,265060,Provide Recovered and Handover Records,Feasible,false
+1.2.9,265060,Provide Recovered and Handover Records,Verifiable,true
+1.2.9,265060,Provide Recovered and Handover Records,Singular,false
+1.2.9,265060,Provide Recovered and Handover Records,Necessary,false
+1.2.9,265060,Provide Recovered and Handover Records,Complete,true
+1.2.9,265060,Provide Recovered and Handover Records,Conforming,true
+1.2.9,265060,Provide Recovered and Handover Records,Appropriate,true
+1.2.9,265060,Provide Recovered and Handover Records,Correct,false
+1.2.9,265060,Provide Recovered and Handover Records,Unambiguous,false
+SR.10,246366,Retain food-waste context,Feasible,false
+SR.10,246366,Retain food-waste context,Verifiable,false
+SR.10,246366,Retain food-waste context,Singular,false
+SR.10,246366,Retain food-waste context,Necessary,false
+SR.10,246366,Retain food-waste context,Complete,true
+SR.10,246366,Retain food-waste context,Conforming,true
+SR.10,246366,Retain food-waste context,Appropriate,true
+SR.10,246366,Retain food-waste context,Correct,false
+SR.10,246366,Retain food-waste context,Unambiguous,false
+SR.13,246370,Limit access to authorized restaurant records,Feasible,false
+SR.13,246370,Limit access to authorized restaurant records,Verifiable,true
+SR.13,246370,Limit access to authorized restaurant records,Singular,false
+SR.13,246370,Limit access to authorized restaurant records,Necessary,true
+SR.13,246370,Limit access to authorized restaurant records,Complete,true
+SR.13,246370,Limit access to authorized restaurant records,Conforming,true
+SR.13,246370,Limit access to authorized restaurant records,Appropriate,true
+SR.13,246370,Limit access to authorized restaurant records,Correct,false
+SR.13,246370,Limit access to authorized restaurant records,Unambiguous,false
+SR.03,246357,Transmit only approved final orders,Feasible,false
+SR.03,246357,Transmit only approved final orders,Verifiable,false
+SR.03,246357,Transmit only approved final orders,Singular,false
+SR.03,246357,Transmit only approved final orders,Necessary,true
+SR.03,246357,Transmit only approved final orders,Complete,true
+SR.03,246357,Transmit only approved final orders,Conforming,true
+SR.03,246357,Transmit only approved final orders,Appropriate,true
+SR.03,246357,Transmit only approved final orders,Correct,false
+SR.03,246357,Transmit only approved final orders,Unambiguous,false
+P-DFR.04,297546,Coordinate Food Recovery Requests,Feasible,false
+P-DFR.04,297546,Coordinate Food Recovery Requests,Verifiable,true
+P-DFR.04,297546,Coordinate Food Recovery Requests,Singular,true
+P-DFR.04,297546,Coordinate Food Recovery Requests,Necessary,true
+P-DFR.04,297546,Coordinate Food Recovery Requests,Complete,true
+P-DFR.04,297546,Coordinate Food Recovery Requests,Conforming,true
+P-DFR.04,297546,Coordinate Food Recovery Requests,Appropriate,true
+P-DFR.04,297546,Coordinate Food Recovery Requests,Correct,false
+P-DFR.04,297546,Coordinate Food Recovery Requests,Unambiguous,false
+P-DFR.02,297542,Derive Ingredient Planning Information,Feasible,false
+P-DFR.02,297542,Derive Ingredient Planning Information,Verifiable,true
+P-DFR.02,297542,Derive Ingredient Planning Information,Singular,true
+P-DFR.02,297542,Derive Ingredient Planning Information,Necessary,true
+P-DFR.02,297542,Derive Ingredient Planning Information,Complete,true
+P-DFR.02,297542,Derive Ingredient Planning Information,Conforming,true
+P-DFR.02,297542,Derive Ingredient Planning Information,Appropriate,true
+P-DFR.02,297542,Derive Ingredient Planning Information,Correct,false
+P-DFR.02,297542,Derive Ingredient Planning Information,Unambiguous,false
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Feasible,false
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Verifiable,true
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Singular,false
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Necessary,true
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Complete,true
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Conforming,true
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Appropriate,true
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Correct,false
+P-SFR.01,265657,Provide Restaurant Ingredient Planning and Coordination,Unambiguous,false
+P-AFR.21,269405,Export scoped handover records,Feasible,false
+P-AFR.21,269405,Export scoped handover records,Verifiable,true
+P-AFR.21,269405,Export scoped handover records,Singular,false
+P-AFR.21,269405,Export scoped handover records,Necessary,false
+P-AFR.21,269405,Export scoped handover records,Complete,true
+P-AFR.21,269405,Export scoped handover records,Conforming,true
+P-AFR.21,269405,Export scoped handover records,Appropriate,true
+P-AFR.21,269405,Export scoped handover records,Correct,false
+P-AFR.21,269405,Export scoped handover records,Unambiguous,false
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Feasible,false
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Verifiable,true
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Singular,false
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Necessary,true
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Complete,true
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Conforming,true
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Appropriate,true
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Correct,false
+P-AFR.22,319916,Ground model-assisted information in PANTRI records,Unambiguous,false
+P-AFR.04,269371,Forecast scoped ingredient demand,Feasible,false
+P-AFR.04,269371,Forecast scoped ingredient demand,Verifiable,true
+P-AFR.04,269371,Forecast scoped ingredient demand,Singular,false
+P-AFR.04,269371,Forecast scoped ingredient demand,Necessary,false
+P-AFR.04,269371,Forecast scoped ingredient demand,Complete,true
+P-AFR.04,269371,Forecast scoped ingredient demand,Conforming,true
+P-AFR.04,269371,Forecast scoped ingredient demand,Appropriate,true
+P-AFR.04,269371,Forecast scoped ingredient demand,Correct,false
+P-AFR.04,269371,Forecast scoped ingredient demand,Unambiguous,false
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Feasible,false
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Verifiable,true
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Singular,false
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Necessary,false
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Complete,true
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Conforming,true
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Appropriate,true
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Correct,false
+P-PCR.IO.02,297554,Supplier Confirmation Delivery and Exception Information,Unambiguous,true
+P-PCR.IO.08,297566,Authorized Task Constraints,Feasible,false
+P-PCR.IO.08,297566,Authorized Task Constraints,Verifiable,true
+P-PCR.IO.08,297566,Authorized Task Constraints,Singular,true
+P-PCR.IO.08,297566,Authorized Task Constraints,Necessary,false
+P-PCR.IO.08,297566,Authorized Task Constraints,Complete,true
+P-PCR.IO.08,297566,Authorized Task Constraints,Conforming,true
+P-PCR.IO.08,297566,Authorized Task Constraints,Appropriate,true
+P-PCR.IO.08,297566,Authorized Task Constraints,Correct,false
+P-PCR.IO.08,297566,Authorized Task Constraints,Unambiguous,true
+SR.06,246361,Assess waste and availability together,Feasible,false
+SR.06,246361,Assess waste and availability together,Verifiable,false
+SR.06,246361,Assess waste and availability together,Singular,false
+SR.06,246361,Assess waste and availability together,Necessary,true
+SR.06,246361,Assess waste and availability together,Complete,true
+SR.06,246361,Assess waste and availability together,Conforming,true
+SR.06,246361,Assess waste and availability together,Appropriate,true
+SR.06,246361,Assess waste and availability together,Correct,false
+SR.06,246361,Assess waste and availability together,Unambiguous,false
+1.1.6,265070,Accept Recovery Response and Exception Information,Feasible,false
+1.1.6,265070,Accept Recovery Response and Exception Information,Verifiable,true
+1.1.6,265070,Accept Recovery Response and Exception Information,Singular,false
+1.1.6,265070,Accept Recovery Response and Exception Information,Necessary,true
+1.1.6,265070,Accept Recovery Response and Exception Information,Complete,true
+1.1.6,265070,Accept Recovery Response and Exception Information,Conforming,true
+1.1.6,265070,Accept Recovery Response and Exception Information,Appropriate,true
+1.1.6,265070,Accept Recovery Response and Exception Information,Correct,false
+1.1.6,265070,Accept Recovery Response and Exception Information,Unambiguous,false
+SR.02,246356,Review the basis of purchasing advice,Feasible,false
+SR.02,246356,Review the basis of purchasing advice,Verifiable,false
+SR.02,246356,Review the basis of purchasing advice,Singular,false
+SR.02,246356,Review the basis of purchasing advice,Necessary,false
+SR.02,246356,Review the basis of purchasing advice,Complete,true
+SR.02,246356,Review the basis of purchasing advice,Conforming,true
+SR.02,246356,Review the basis of purchasing advice,Appropriate,true
+SR.02,246356,Review the basis of purchasing advice,Correct,false
+SR.02,246356,Review the basis of purchasing advice,Unambiguous,false
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Feasible,false
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Verifiable,true
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Singular,false
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Necessary,false
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Complete,true
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Conforming,true
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Appropriate,true
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Correct,false
+P-PCR.F.02,297582,Record Explicit Purchase Approval,Unambiguous,true
+1.3.3,265056,Waste Collection & Recovery Information,Feasible,false
+1.3.3,265056,Waste Collection & Recovery Information,Verifiable,true
+1.3.3,265056,Waste Collection & Recovery Information,Singular,true
+1.3.3,265056,Waste Collection & Recovery Information,Necessary,false
+1.3.3,265056,Waste Collection & Recovery Information,Complete,true
+1.3.3,265056,Waste Collection & Recovery Information,Conforming,true
+1.3.3,265056,Waste Collection & Recovery Information,Appropriate,true
+1.3.3,265056,Waste Collection & Recovery Information,Correct,false
+1.3.3,265056,Waste Collection & Recovery Information,Unambiguous,false
+SR.09,246365,Preserve inventory reconciliation history,Feasible,false
+SR.09,246365,Preserve inventory reconciliation history,Verifiable,true
+SR.09,246365,Preserve inventory reconciliation history,Singular,false
+SR.09,246365,Preserve inventory reconciliation history,Necessary,false
+SR.09,246365,Preserve inventory reconciliation history,Complete,true
+SR.09,246365,Preserve inventory reconciliation history,Conforming,true
+SR.09,246365,Preserve inventory reconciliation history,Appropriate,true
+SR.09,246365,Preserve inventory reconciliation history,Correct,false
+SR.09,246365,Preserve inventory reconciliation history,Unambiguous,false
+P-PCR.IO.05,297560,Purchase Record Retention Result,Feasible,false
+P-PCR.IO.05,297560,Purchase Record Retention Result,Verifiable,true
+P-PCR.IO.05,297560,Purchase Record Retention Result,Singular,true
+P-PCR.IO.05,297560,Purchase Record Retention Result,Necessary,false
+P-PCR.IO.05,297560,Purchase Record Retention Result,Complete,true
+P-PCR.IO.05,297560,Purchase Record Retention Result,Conforming,true
+P-PCR.IO.05,297560,Purchase Record Retention Result,Appropriate,true
+P-PCR.IO.05,297560,Purchase Record Retention Result,Correct,false
+P-PCR.IO.05,297560,Purchase Record Retention Result,Unambiguous,true
+1.2.5,265064,Provide Waste Collection Requests,Feasible,false
+1.2.5,265064,Provide Waste Collection Requests,Verifiable,true
+1.2.5,265064,Provide Waste Collection Requests,Singular,true
+1.2.5,265064,Provide Waste Collection Requests,Necessary,false
+1.2.5,265064,Provide Waste Collection Requests,Complete,true
+1.2.5,265064,Provide Waste Collection Requests,Conforming,true
+1.2.5,265064,Provide Waste Collection Requests,Appropriate,true
+1.2.5,265064,Provide Waste Collection Requests,Correct,false
+1.2.5,265064,Provide Waste Collection Requests,Unambiguous,false
+P-PCR.IO.04,297558,Authorized Supply Disposition,Feasible,false
+P-PCR.IO.04,297558,Authorized Supply Disposition,Verifiable,true
+P-PCR.IO.04,297558,Authorized Supply Disposition,Singular,true
+P-PCR.IO.04,297558,Authorized Supply Disposition,Necessary,false
+P-PCR.IO.04,297558,Authorized Supply Disposition,Complete,true
+P-PCR.IO.04,297558,Authorized Supply Disposition,Conforming,true
+P-PCR.IO.04,297558,Authorized Supply Disposition,Appropriate,true
+P-PCR.IO.04,297558,Authorized Supply Disposition,Correct,false
+P-PCR.IO.04,297558,Authorized Supply Disposition,Unambiguous,true
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Feasible,false
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Verifiable,true
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Singular,true
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Necessary,false
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Complete,true
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Conforming,true
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Appropriate,true
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Correct,false
+P-SFR.02,265658,Provide Authorized PANTRI Interaction State to Restaurant Manager,Unambiguous,false
+P-AFR.08,269379,Version quantity revisions,Feasible,false
+P-AFR.08,269379,Version quantity revisions,Verifiable,true
+P-AFR.08,269379,Version quantity revisions,Singular,true
+P-AFR.08,269379,Version quantity revisions,Necessary,false
+P-AFR.08,269379,Version quantity revisions,Complete,true
+P-AFR.08,269379,Version quantity revisions,Conforming,true
+P-AFR.08,269379,Version quantity revisions,Appropriate,true
+P-AFR.08,269379,Version quantity revisions,Correct,false
+P-AFR.08,269379,Version quantity revisions,Unambiguous,false
+1.2.6,265063,Provide Recorded Order and Collection Status,Feasible,false
+1.2.6,265063,Provide Recorded Order and Collection Status,Verifiable,true
+1.2.6,265063,Provide Recorded Order and Collection Status,Singular,false
+1.2.6,265063,Provide Recorded Order and Collection Status,Necessary,true
+1.2.6,265063,Provide Recorded Order and Collection Status,Complete,true
+1.2.6,265063,Provide Recorded Order and Collection Status,Conforming,true
+1.2.6,265063,Provide Recorded Order and Collection Status,Appropriate,true
+1.2.6,265063,Provide Recorded Order and Collection Status,Correct,false
+1.2.6,265063,Provide Recorded Order and Collection Status,Unambiguous,false
+P-AFR.06,269375,Distinguish expiration information,Feasible,false
+P-AFR.06,269375,Distinguish expiration information,Verifiable,true
+P-AFR.06,269375,Distinguish expiration information,Singular,true
+P-AFR.06,269375,Distinguish expiration information,Necessary,false
+P-AFR.06,269375,Distinguish expiration information,Complete,true
+P-AFR.06,269375,Distinguish expiration information,Conforming,true
+P-AFR.06,269375,Distinguish expiration information,Appropriate,true
+P-AFR.06,269375,Distinguish expiration information,Correct,false
+P-AFR.06,269375,Distinguish expiration information,Unambiguous,false
+1.1.2,265074,Accept Purchase Quantity Revisions,Feasible,false
+1.1.2,265074,Accept Purchase Quantity Revisions,Verifiable,true
+1.1.2,265074,Accept Purchase Quantity Revisions,Singular,true
+1.1.2,265074,Accept Purchase Quantity Revisions,Necessary,false
+1.1.2,265074,Accept Purchase Quantity Revisions,Complete,true
+1.1.2,265074,Accept Purchase Quantity Revisions,Conforming,true
+1.1.2,265074,Accept Purchase Quantity Revisions,Appropriate,true
+1.1.2,265074,Accept Purchase Quantity Revisions,Correct,false
+1.1.2,265074,Accept Purchase Quantity Revisions,Unambiguous,false
+1.1.1,265075,Accept Planning and Information Requests,Feasible,false
+1.1.1,265075,Accept Planning and Information Requests,Verifiable,true
+1.1.1,265075,Accept Planning and Information Requests,Singular,false
+1.1.1,265075,Accept Planning and Information Requests,Necessary,true
+1.1.1,265075,Accept Planning and Information Requests,Complete,true
+1.1.1,265075,Accept Planning and Information Requests,Conforming,true
+1.1.1,265075,Accept Planning and Information Requests,Appropriate,true
+1.1.1,265075,Accept Planning and Information Requests,Correct,false
+1.1.1,265075,Accept Planning and Information Requests,Unambiguous,false
+P-AFR.14,269391,Retain recovery exception context,Feasible,false
+P-AFR.14,269391,Retain recovery exception context,Verifiable,true
+P-AFR.14,269391,Retain recovery exception context,Singular,false
+P-AFR.14,269391,Retain recovery exception context,Necessary,false
+P-AFR.14,269391,Retain recovery exception context,Complete,true
+P-AFR.14,269391,Retain recovery exception context,Conforming,true
+P-AFR.14,269391,Retain recovery exception context,Appropriate,true
+P-AFR.14,269391,Retain recovery exception context,Correct,false
+P-AFR.14,269391,Retain recovery exception context,Unambiguous,false
+SR.08,246364,Record ingredient usage,Feasible,false
+SR.08,246364,Record ingredient usage,Verifiable,false
+SR.08,246364,Record ingredient usage,Singular,false
+SR.08,246364,Record ingredient usage,Necessary,false
+SR.08,246364,Record ingredient usage,Complete,true
+SR.08,246364,Record ingredient usage,Conforming,true
+SR.08,246364,Record ingredient usage,Appropriate,true
+SR.08,246364,Record ingredient usage,Correct,false
+SR.08,246364,Record ingredient usage,Unambiguous,false
+P-AFR.15,269393,Scope information requests,Feasible,false
+P-AFR.15,269393,Scope information requests,Verifiable,true
+P-AFR.15,269393,Scope information requests,Singular,false
+P-AFR.15,269393,Scope information requests,Necessary,false
+P-AFR.15,269393,Scope information requests,Complete,true
+P-AFR.15,269393,Scope information requests,Conforming,true
+P-AFR.15,269393,Scope information requests,Appropriate,true
+P-AFR.15,269393,Scope information requests,Correct,false
+P-AFR.15,269393,Scope information requests,Unambiguous,false
+1.3.2,265057,Approved Orders & Delivery Information,Feasible,false
+1.3.2,265057,Approved Orders & Delivery Information,Verifiable,true
+1.3.2,265057,Approved Orders & Delivery Information,Singular,true
+1.3.2,265057,Approved Orders & Delivery Information,Necessary,false
+1.3.2,265057,Approved Orders & Delivery Information,Complete,true
+1.3.2,265057,Approved Orders & Delivery Information,Conforming,true
+1.3.2,265057,Approved Orders & Delivery Information,Appropriate,true
+1.3.2,265057,Approved Orders & Delivery Information,Correct,false
+1.3.2,265057,Approved Orders & Delivery Information,Unambiguous,false
+1.2.7,265062,Provide Operational Record Acknowledgments,Feasible,false
+1.2.7,265062,Provide Operational Record Acknowledgments,Verifiable,true
+1.2.7,265062,Provide Operational Record Acknowledgments,Singular,true
+1.2.7,265062,Provide Operational Record Acknowledgments,Necessary,false
+1.2.7,265062,Provide Operational Record Acknowledgments,Complete,true
+1.2.7,265062,Provide Operational Record Acknowledgments,Conforming,true
+1.2.7,265062,Provide Operational Record Acknowledgments,Appropriate,true
+1.2.7,265062,Provide Operational Record Acknowledgments,Correct,false
+1.2.7,265062,Provide Operational Record Acknowledgments,Unambiguous,false
+P-AFR.11,269385,Maintain evidence based order state,Feasible,false
+P-AFR.11,269385,Maintain evidence based order state,Verifiable,true
+P-AFR.11,269385,Maintain evidence based order state,Singular,false
+P-AFR.11,269385,Maintain evidence based order state,Necessary,false
+P-AFR.11,269385,Maintain evidence based order state,Complete,true
+P-AFR.11,269385,Maintain evidence based order state,Conforming,true
+P-AFR.11,269385,Maintain evidence based order state,Appropriate,true
+P-AFR.11,269385,Maintain evidence based order state,Correct,false
+P-AFR.11,269385,Maintain evidence based order state,Unambiguous,false
+P-PCR.IO.13,297576,Purchase Transaction Record,Feasible,false
+P-PCR.IO.13,297576,Purchase Transaction Record,Verifiable,true
+P-PCR.IO.13,297576,Purchase Transaction Record,Singular,true
+P-PCR.IO.13,297576,Purchase Transaction Record,Necessary,false
+P-PCR.IO.13,297576,Purchase Transaction Record,Complete,true
+P-PCR.IO.13,297576,Purchase Transaction Record,Conforming,true
+P-PCR.IO.13,297576,Purchase Transaction Record,Appropriate,true
+P-PCR.IO.13,297576,Purchase Transaction Record,Correct,false
+P-PCR.IO.13,297576,Purchase Transaction Record,Unambiguous,true
+1.2.8,265061,Provide Exception and Service Monitoring Information,Feasible,false
+1.2.8,265061,Provide Exception and Service Monitoring Information,Verifiable,true
+1.2.8,265061,Provide Exception and Service Monitoring Information,Singular,false
+1.2.8,265061,Provide Exception and Service Monitoring Information,Necessary,false
+1.2.8,265061,Provide Exception and Service Monitoring Information,Complete,true
+1.2.8,265061,Provide Exception and Service Monitoring Information,Conforming,true
+1.2.8,265061,Provide Exception and Service Monitoring Information,Appropriate,true
+1.2.8,265061,Provide Exception and Service Monitoring Information,Correct,false
+1.2.8,265061,Provide Exception and Service Monitoring Information,Unambiguous,false
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Feasible,false
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Verifiable,true
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Singular,false
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Necessary,true
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Complete,true
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Conforming,true
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Appropriate,true
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Correct,false
+1.1.7,265069,Accept Service Policies and Authorized Support Commands,Unambiguous,false
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Feasible,false
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Verifiable,true
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Singular,false
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Necessary,true
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Complete,true
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Conforming,true
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Appropriate,true
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Correct,false
+1.3.1,265058,"Demand, Order Approval, Recommendations & Alerts",Unambiguous,false
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Feasible,false
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Verifiable,true
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Singular,false
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Necessary,true
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Complete,true
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Conforming,true
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Appropriate,true
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Correct,false
+1.3.5,265054,"Receiving, Usage, Inventory & Waste Information",Unambiguous,false
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Feasible,false
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Verifiable,true
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Singular,true
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Necessary,false
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Complete,true
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Conforming,true
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Appropriate,true
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Correct,false
+P-PCR.IO.07,297564,Explicit Purchase Approvals,Unambiguous,true
+P-AFR.10,269383,Transmit only the approved final order,Feasible,false
+P-AFR.10,269383,Transmit only the approved final order,Verifiable,true
+P-AFR.10,269383,Transmit only the approved final order,Singular,false
+P-AFR.10,269383,Transmit only the approved final order,Necessary,false
+P-AFR.10,269383,Transmit only the approved final order,Complete,true
+P-AFR.10,269383,Transmit only the approved final order,Conforming,true
+P-AFR.10,269383,Transmit only the approved final order,Appropriate,true
+P-AFR.10,269383,Transmit only the approved final order,Correct,false
+P-AFR.10,269383,Transmit only the approved final order,Unambiguous,false
+P-PCR.F.01,297580,Revise Purchase Drafts,Feasible,false
+P-PCR.F.01,297580,Revise Purchase Drafts,Verifiable,true
+P-PCR.F.01,297580,Revise Purchase Drafts,Singular,true
+P-PCR.F.01,297580,Revise Purchase Drafts,Necessary,false
+P-PCR.F.01,297580,Revise Purchase Drafts,Complete,true
+P-PCR.F.01,297580,Revise Purchase Drafts,Conforming,true
+P-PCR.F.01,297580,Revise Purchase Drafts,Appropriate,true
+P-PCR.F.01,297580,Revise Purchase Drafts,Correct,false
+P-PCR.F.01,297580,Revise Purchase Drafts,Unambiguous,false
+P-AFR.20,269403,Restore confirmed linked records,Feasible,false
+P-AFR.20,269403,Restore confirmed linked records,Verifiable,true
+P-AFR.20,269403,Restore confirmed linked records,Singular,false
+P-AFR.20,269403,Restore confirmed linked records,Necessary,false
+P-AFR.20,269403,Restore confirmed linked records,Complete,true
+P-AFR.20,269403,Restore confirmed linked records,Conforming,true
+P-AFR.20,269403,Restore confirmed linked records,Appropriate,true
+P-AFR.20,269403,Restore confirmed linked records,Correct,false
+P-AFR.20,269403,Restore confirmed linked records,Unambiguous,false
+SR.15,246372,Transfer operational records for handover,Feasible,false
+SR.15,246372,Transfer operational records for handover,Verifiable,false
+SR.15,246372,Transfer operational records for handover,Singular,false
+SR.15,246372,Transfer operational records for handover,Necessary,true
+SR.15,246372,Transfer operational records for handover,Complete,true
+SR.15,246372,Transfer operational records for handover,Conforming,true
+SR.15,246372,Transfer operational records for handover,Appropriate,true
+SR.15,246372,Transfer operational records for handover,Correct,false
+SR.15,246372,Transfer operational records for handover,Unambiguous,false
+1.2.4,265065,Provide Approved Purchase Orders,Feasible,false
+1.2.4,265065,Provide Approved Purchase Orders,Verifiable,true
+1.2.4,265065,Provide Approved Purchase Orders,Singular,true
+1.2.4,265065,Provide Approved Purchase Orders,Necessary,false
+1.2.4,265065,Provide Approved Purchase Orders,Complete,true
+1.2.4,265065,Provide Approved Purchase Orders,Conforming,true
+1.2.4,265065,Provide Approved Purchase Orders,Appropriate,true
+1.2.4,265065,Provide Approved Purchase Orders,Correct,false
+1.2.4,265065,Provide Approved Purchase Orders,Unambiguous,false
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Feasible,false
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Verifiable,true
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Singular,false
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Necessary,true
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Complete,true
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Conforming,true
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Appropriate,true
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Correct,false
+P-NFR.02,265030,Support Authorized Use Without Cross Restaurant Access,Unambiguous,false
+P-AFR.05,269373,Provide purchasing advice basis,Feasible,false
+P-AFR.05,269373,Provide purchasing advice basis,Verifiable,true
+P-AFR.05,269373,Provide purchasing advice basis,Singular,false
+P-AFR.05,269373,Provide purchasing advice basis,Necessary,false
+P-AFR.05,269373,Provide purchasing advice basis,Complete,true
+P-AFR.05,269373,Provide purchasing advice basis,Conforming,true
+P-AFR.05,269373,Provide purchasing advice basis,Appropriate,true
+P-AFR.05,269373,Provide purchasing advice basis,Correct,false
+P-AFR.05,269373,Provide purchasing advice basis,Unambiguous,false
+P-DFR.01,297540,Maintain Ingredient Operational Records,Feasible,false
+P-DFR.01,297540,Maintain Ingredient Operational Records,Verifiable,true
+P-DFR.01,297540,Maintain Ingredient Operational Records,Singular,true
+P-DFR.01,297540,Maintain Ingredient Operational Records,Necessary,true
+P-DFR.01,297540,Maintain Ingredient Operational Records,Complete,true
+P-DFR.01,297540,Maintain Ingredient Operational Records,Conforming,true
+P-DFR.01,297540,Maintain Ingredient Operational Records,Appropriate,true
+P-DFR.01,297540,Maintain Ingredient Operational Records,Correct,false
+P-DFR.01,297540,Maintain Ingredient Operational Records,Unambiguous,false
+SR.14,246371,Recover confirmed operational records,Feasible,false
+SR.14,246371,Recover confirmed operational records,Verifiable,true
+SR.14,246371,Recover confirmed operational records,Singular,false
+SR.14,246371,Recover confirmed operational records,Necessary,false
+SR.14,246371,Recover confirmed operational records,Complete,true
+SR.14,246371,Recover confirmed operational records,Conforming,true
+SR.14,246371,Recover confirmed operational records,Appropriate,true
+SR.14,246371,Recover confirmed operational records,Correct,false
+SR.14,246371,Recover confirmed operational records,Unambiguous,false
+P-PCR.SW.01,297600,Purchase workflow availability,Feasible,false
+P-PCR.SW.01,297600,Purchase workflow availability,Verifiable,true
+P-PCR.SW.01,297600,Purchase workflow availability,Singular,true
+P-PCR.SW.01,297600,Purchase workflow availability,Necessary,true
+P-PCR.SW.01,297600,Purchase workflow availability,Complete,true
+P-PCR.SW.01,297600,Purchase workflow availability,Conforming,true
+P-PCR.SW.01,297600,Purchase workflow availability,Appropriate,true
+P-PCR.SW.01,297600,Purchase workflow availability,Correct,false
+P-PCR.SW.01,297600,Purchase workflow availability,Unambiguous,false
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Feasible,false
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Verifiable,true
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Singular,true
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Necessary,false
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Complete,true
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Conforming,true
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Appropriate,true
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Correct,false
+P-PCR.IO.03,297556,Proposed Purchasing Advice,Unambiguous,true
+1.1.4,265072,Accept Restaurant Operational Records,Feasible,false
+1.1.4,265072,Accept Restaurant Operational Records,Verifiable,true
+1.1.4,265072,Accept Restaurant Operational Records,Singular,true
+1.1.4,265072,Accept Restaurant Operational Records,Necessary,false
+1.1.4,265072,Accept Restaurant Operational Records,Complete,true
+1.1.4,265072,Accept Restaurant Operational Records,Conforming,true
+1.1.4,265072,Accept Restaurant Operational Records,Appropriate,true
+1.1.4,265072,Accept Restaurant Operational Records,Correct,false
+1.1.4,265072,Accept Restaurant Operational Records,Unambiguous,false
+P-PCR.IO.09,297568,Approved Purchase Orders,Feasible,false
+P-PCR.IO.09,297568,Approved Purchase Orders,Verifiable,true
+P-PCR.IO.09,297568,Approved Purchase Orders,Singular,true
+P-PCR.IO.09,297568,Approved Purchase Orders,Necessary,false
+P-PCR.IO.09,297568,Approved Purchase Orders,Complete,true
+P-PCR.IO.09,297568,Approved Purchase Orders,Conforming,true
+P-PCR.IO.09,297568,Approved Purchase Orders,Appropriate,true
+P-PCR.IO.09,297568,Approved Purchase Orders,Correct,false
+P-PCR.IO.09,297568,Approved Purchase Orders,Unambiguous,true
+P-DFR.05,297548,Present Restaurant Decision Information,Feasible,false
+P-DFR.05,297548,Present Restaurant Decision Information,Verifiable,true
+P-DFR.05,297548,Present Restaurant Decision Information,Singular,true
+P-DFR.05,297548,Present Restaurant Decision Information,Necessary,true
+P-DFR.05,297548,Present Restaurant Decision Information,Complete,true
+P-DFR.05,297548,Present Restaurant Decision Information,Conforming,true
+P-DFR.05,297548,Present Restaurant Decision Information,Appropriate,true
+P-DFR.05,297548,Present Restaurant Decision Information,Correct,false
+P-DFR.05,297548,Present Restaurant Decision Information,Unambiguous,false
+P-AFR.17,269397,Present recorded transaction status,Feasible,false
+P-AFR.17,269397,Present recorded transaction status,Verifiable,true
+P-AFR.17,269397,Present recorded transaction status,Singular,false
+P-AFR.17,269397,Present recorded transaction status,Necessary,false
+P-AFR.17,269397,Present recorded transaction status,Complete,true
+P-AFR.17,269397,Present recorded transaction status,Conforming,true
+P-AFR.17,269397,Present recorded transaction status,Appropriate,true
+P-AFR.17,269397,Present recorded transaction status,Correct,false
+P-AFR.17,269397,Present recorded transaction status,Unambiguous,false
+P-AFR.16,269395,Present reviewable planning results,Feasible,false
+P-AFR.16,269395,Present reviewable planning results,Verifiable,true
+P-AFR.16,269395,Present reviewable planning results,Singular,false
+P-AFR.16,269395,Present reviewable planning results,Necessary,false
+P-AFR.16,269395,Present reviewable planning results,Complete,true
+P-AFR.16,269395,Present reviewable planning results,Conforming,true
+P-AFR.16,269395,Present reviewable planning results,Appropriate,true
+P-AFR.16,269395,Present reviewable planning results,Correct,false
+P-AFR.16,269395,Present reviewable planning results,Unambiguous,false
+P-AFR.03,269369,Preserve transaction relationships,Feasible,false
+P-AFR.03,269369,Preserve transaction relationships,Verifiable,true
+P-AFR.03,269369,Preserve transaction relationships,Singular,false
+P-AFR.03,269369,Preserve transaction relationships,Necessary,false
+P-AFR.03,269369,Preserve transaction relationships,Complete,true
+P-AFR.03,269369,Preserve transaction relationships,Conforming,true
+P-AFR.03,269369,Preserve transaction relationships,Appropriate,true
+P-AFR.03,269369,Preserve transaction relationships,Correct,false
+P-AFR.03,269369,Preserve transaction relationships,Unambiguous,false
+P-PCR.SW.02,297602,Purchase task authorization,Feasible,false
+P-PCR.SW.02,297602,Purchase task authorization,Verifiable,true
+P-PCR.SW.02,297602,Purchase task authorization,Singular,false
+P-PCR.SW.02,297602,Purchase task authorization,Necessary,true
+P-PCR.SW.02,297602,Purchase task authorization,Complete,true
+P-PCR.SW.02,297602,Purchase task authorization,Conforming,true
+P-PCR.SW.02,297602,Purchase task authorization,Appropriate,true
+P-PCR.SW.02,297602,Purchase task authorization,Correct,false
+P-PCR.SW.02,297602,Purchase task authorization,Unambiguous,false
+P-DFR.06,297550,Govern PANTRI Service Continuity,Feasible,false
+P-DFR.06,297550,Govern PANTRI Service Continuity,Verifiable,true
+P-DFR.06,297550,Govern PANTRI Service Continuity,Singular,true
+P-DFR.06,297550,Govern PANTRI Service Continuity,Necessary,true
+P-DFR.06,297550,Govern PANTRI Service Continuity,Complete,true
+P-DFR.06,297550,Govern PANTRI Service Continuity,Conforming,true
+P-DFR.06,297550,Govern PANTRI Service Continuity,Appropriate,true
+P-DFR.06,297550,Govern PANTRI Service Continuity,Correct,false
+P-DFR.06,297550,Govern PANTRI Service Continuity,Unambiguous,false
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Feasible,false
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Verifiable,true
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Singular,true
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Necessary,true
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Complete,true
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Conforming,true
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Appropriate,true
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Correct,false
+1.2.2,265067,Provide Reviewable Purchasing Recommendations,Unambiguous,false
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Feasible,false
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Verifiable,true
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Singular,true
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Necessary,false
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Complete,true
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Conforming,true
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Appropriate,true
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Correct,false
+P-PCR.IO.10,297570,Reviewable Purchase Draft,Unambiguous,true
+P-PCR.IF.06,297598,Purchase Governance Interface,Feasible,false
+P-PCR.IF.06,297598,Purchase Governance Interface,Verifiable,true
+P-PCR.IF.06,297598,Purchase Governance Interface,Singular,true
+P-PCR.IF.06,297598,Purchase Governance Interface,Necessary,false
+P-PCR.IF.06,297598,Purchase Governance Interface,Complete,true
+P-PCR.IF.06,297598,Purchase Governance Interface,Conforming,true
+P-PCR.IF.06,297598,Purchase Governance Interface,Appropriate,true
+P-PCR.IF.06,297598,Purchase Governance Interface,Correct,false
+P-PCR.IF.06,297598,Purchase Governance Interface,Unambiguous,true
+SR.12,246369,Maintain operating-hour availability,Feasible,false
+SR.12,246369,Maintain operating-hour availability,Verifiable,false
+SR.12,246369,Maintain operating-hour availability,Singular,true
+SR.12,246369,Maintain operating-hour availability,Necessary,false
+SR.12,246369,Maintain operating-hour availability,Complete,true
+SR.12,246369,Maintain operating-hour availability,Conforming,true
+SR.12,246369,Maintain operating-hour availability,Appropriate,true
+SR.12,246369,Maintain operating-hour availability,Correct,false
+SR.12,246369,Maintain operating-hour availability,Unambiguous,false
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Feasible,false
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Verifiable,true
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Singular,true
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Necessary,false
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Complete,true
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Conforming,true
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Appropriate,true
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Correct,false
+P-SFR.04,265660,Provide Authorized PANTRI Interaction State to Ingredient Supplier,Unambiguous,false
+SR.04,246359,Follow the approved order,Feasible,false
+SR.04,246359,Follow the approved order,Verifiable,false
+SR.04,246359,Follow the approved order,Singular,false
+SR.04,246359,Follow the approved order,Necessary,true
+SR.04,246359,Follow the approved order,Complete,true
+SR.04,246359,Follow the approved order,Conforming,true
+SR.04,246359,Follow the approved order,Appropriate,true
+SR.04,246359,Follow the approved order,Correct,false
+SR.04,246359,Follow the approved order,Unambiguous,false
+P-AFR.19,269401,Retain service and exception observations,Feasible,false
+P-AFR.19,269401,Retain service and exception observations,Verifiable,true
+P-AFR.19,269401,Retain service and exception observations,Singular,false
+P-AFR.19,269401,Retain service and exception observations,Necessary,false
+P-AFR.19,269401,Retain service and exception observations,Complete,true
+P-AFR.19,269401,Retain service and exception observations,Conforming,true
+P-AFR.19,269401,Retain service and exception observations,Appropriate,true
+P-AFR.19,269401,Retain service and exception observations,Correct,false
+P-AFR.19,269401,Retain service and exception observations,Unambiguous,false
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Feasible,false
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Verifiable,true
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Singular,true
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Necessary,false
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Complete,true
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Conforming,true
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Appropriate,true
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Correct,false
+P-SFR.05,265661,Provide Authorized PANTRI Interaction State to Recovery Partner,Unambiguous,false
+P-AFR.07,269377,Calculate paired waste and availability measures,Feasible,false
+P-AFR.07,269377,Calculate paired waste and availability measures,Verifiable,true
+P-AFR.07,269377,Calculate paired waste and availability measures,Singular,false
+P-AFR.07,269377,Calculate paired waste and availability measures,Necessary,false
+P-AFR.07,269377,Calculate paired waste and availability measures,Complete,true
+P-AFR.07,269377,Calculate paired waste and availability measures,Conforming,true
+P-AFR.07,269377,Calculate paired waste and availability measures,Appropriate,true
+P-AFR.07,269377,Calculate paired waste and availability measures,Correct,false
+P-AFR.07,269377,Calculate paired waste and availability measures,Unambiguous,false
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Feasible,false
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Verifiable,true
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Singular,false
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Necessary,true
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Complete,true
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Conforming,true
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Appropriate,true
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Correct,false
+P-PCR.SW.03,297604,Recoverable purchase transaction state,Unambiguous,true
+SR.03A,246358,Revise proposed purchase quantities,Feasible,false
+SR.03A,246358,Revise proposed purchase quantities,Verifiable,false
+SR.03A,246358,Revise proposed purchase quantities,Singular,true
+SR.03A,246358,Revise proposed purchase quantities,Necessary,true
+SR.03A,246358,Revise proposed purchase quantities,Complete,true
+SR.03A,246358,Revise proposed purchase quantities,Conforming,true
+SR.03A,246358,Revise proposed purchase quantities,Appropriate,true
+SR.03A,246358,Revise proposed purchase quantities,Correct,false
+SR.03A,246358,Revise proposed purchase quantities,Unambiguous,false
+SR.05,246360,Identify approaching expiration,Feasible,false
+SR.05,246360,Identify approaching expiration,Verifiable,false
+SR.05,246360,Identify approaching expiration,Singular,true
+SR.05,246360,Identify approaching expiration,Necessary,true
+SR.05,246360,Identify approaching expiration,Complete,true
+SR.05,246360,Identify approaching expiration,Conforming,true
+SR.05,246360,Identify approaching expiration,Appropriate,true
+SR.05,246360,Identify approaching expiration,Correct,false
+SR.05,246360,Identify approaching expiration,Unambiguous,false
+P-PCR.IO.06,297562,Order State Query,Feasible,false
+P-PCR.IO.06,297562,Order State Query,Verifiable,true
+P-PCR.IO.06,297562,Order State Query,Singular,true
+P-PCR.IO.06,297562,Order State Query,Necessary,false
+P-PCR.IO.06,297562,Order State Query,Complete,true
+P-PCR.IO.06,297562,Order State Query,Conforming,true
+P-PCR.IO.06,297562,Order State Query,Appropriate,true
+P-PCR.IO.06,297562,Order State Query,Correct,false
+P-PCR.IO.06,297562,Order State Query,Unambiguous,true
+1.1.3,265073,Accept Explicit Purchase Approvals,Feasible,false
+1.1.3,265073,Accept Explicit Purchase Approvals,Verifiable,true
+1.1.3,265073,Accept Explicit Purchase Approvals,Singular,true
+1.1.3,265073,Accept Explicit Purchase Approvals,Necessary,false
+1.1.3,265073,Accept Explicit Purchase Approvals,Complete,true
+1.1.3,265073,Accept Explicit Purchase Approvals,Conforming,true
+1.1.3,265073,Accept Explicit Purchase Approvals,Appropriate,true
+1.1.3,265073,Accept Explicit Purchase Approvals,Correct,false
+1.1.3,265073,Accept Explicit Purchase Approvals,Unambiguous,false
+P-AFR.09,269381,Bind approval to the final version,Feasible,false
+P-AFR.09,269381,Bind approval to the final version,Verifiable,true
+P-AFR.09,269381,Bind approval to the final version,Singular,false
+P-AFR.09,269381,Bind approval to the final version,Necessary,false
+P-AFR.09,269381,Bind approval to the final version,Complete,true
+P-AFR.09,269381,Bind approval to the final version,Conforming,true
+P-AFR.09,269381,Bind approval to the final version,Appropriate,true
+P-AFR.09,269381,Bind approval to the final version,Correct,false
+P-AFR.09,269381,Bind approval to the final version,Unambiguous,false
+SR.07,246363,Record actual ingredient delivery,Feasible,false
+SR.07,246363,Record actual ingredient delivery,Verifiable,false
+SR.07,246363,Record actual ingredient delivery,Singular,false
+SR.07,246363,Record actual ingredient delivery,Necessary,false
+SR.07,246363,Record actual ingredient delivery,Complete,true
+SR.07,246363,Record actual ingredient delivery,Conforming,true
+SR.07,246363,Record actual ingredient delivery,Appropriate,true
+SR.07,246363,Record actual ingredient delivery,Correct,false
+SR.07,246363,Record actual ingredient delivery,Unambiguous,false
+P-AFR.12,269387,Prepare authorized recovery requests,Feasible,false
+P-AFR.12,269387,Prepare authorized recovery requests,Verifiable,true
+P-AFR.12,269387,Prepare authorized recovery requests,Singular,false
+P-AFR.12,269387,Prepare authorized recovery requests,Necessary,false
+P-AFR.12,269387,Prepare authorized recovery requests,Complete,true
+P-AFR.12,269387,Prepare authorized recovery requests,Conforming,true
+P-AFR.12,269387,Prepare authorized recovery requests,Appropriate,true
+P-AFR.12,269387,Prepare authorized recovery requests,Correct,false
+P-AFR.12,269387,Prepare authorized recovery requests,Unambiguous,false
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Feasible,false
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Verifiable,true
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Singular,false
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Necessary,false
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Complete,true
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Conforming,true
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Appropriate,true
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Correct,false
+P-PCR.F.03,297584,Transmit Approved Purchase Orders,Unambiguous,false
+P-AFR.01,269365,Retain accepted ingredient events,Feasible,false
+P-AFR.01,269365,Retain accepted ingredient events,Verifiable,true
+P-AFR.01,269365,Retain accepted ingredient events,Singular,false
+P-AFR.01,269365,Retain accepted ingredient events,Necessary,false
+P-AFR.01,269365,Retain accepted ingredient events,Complete,true
+P-AFR.01,269365,Retain accepted ingredient events,Conforming,true
+P-AFR.01,269365,Retain accepted ingredient events,Appropriate,true
+P-AFR.01,269365,Retain accepted ingredient events,Correct,false
+P-AFR.01,269365,Retain accepted ingredient events,Unambiguous,false
+P-PCR.IF.05,297596,Purchase Presentation Interface,Feasible,false
+P-PCR.IF.05,297596,Purchase Presentation Interface,Verifiable,true
+P-PCR.IF.05,297596,Purchase Presentation Interface,Singular,true
+P-PCR.IF.05,297596,Purchase Presentation Interface,Necessary,false
+P-PCR.IF.05,297596,Purchase Presentation Interface,Complete,true
+P-PCR.IF.05,297596,Purchase Presentation Interface,Conforming,true
+P-PCR.IF.05,297596,Purchase Presentation Interface,Appropriate,true
+P-PCR.IF.05,297596,Purchase Presentation Interface,Correct,false
+P-PCR.IF.05,297596,Purchase Presentation Interface,Unambiguous,true
+1.3.4,265055,System Operation & Support Information,Feasible,false
+1.3.4,265055,System Operation & Support Information,Verifiable,true
+1.3.4,265055,System Operation & Support Information,Singular,true
+1.3.4,265055,System Operation & Support Information,Necessary,true
+1.3.4,265055,System Operation & Support Information,Complete,true
+1.3.4,265055,System Operation & Support Information,Conforming,true
+1.3.4,265055,System Operation & Support Information,Appropriate,true
+1.3.4,265055,System Operation & Support Information,Correct,false
+1.3.4,265055,System Operation & Support Information,Unambiguous,false
+P-AFR.02,269367,Preserve reconciliation history,Feasible,false
+P-AFR.02,269367,Preserve reconciliation history,Verifiable,true
+P-AFR.02,269367,Preserve reconciliation history,Singular,false
+P-AFR.02,269367,Preserve reconciliation history,Necessary,false
+P-AFR.02,269367,Preserve reconciliation history,Complete,true
+P-AFR.02,269367,Preserve reconciliation history,Conforming,true
+P-AFR.02,269367,Preserve reconciliation history,Appropriate,true
+P-AFR.02,269367,Preserve reconciliation history,Correct,false
+P-AFR.02,269367,Preserve reconciliation history,Unambiguous,false

@@ -1,0 +1,8 @@
+{
+  "homePage": true,
+  "receivedOrders": 1,
+  "ingredients": 132,
+  "match": true,
+  "referenceSHA256": "597035cc6c5c4516f1b67c75c759c4dfda5293892f567e0c4bf483e877af0445",
+  "node": "v24.22.3"
+}

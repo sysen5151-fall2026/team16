@@ -1,0 +1,190 @@
+[
+  {
+    "account": "manager",
+    "route": "snapshot",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "staff",
+    "route": "snapshot",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "supplier",
+    "route": "snapshot",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "supplier-fresh-fields",
+    "route": "snapshot",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "supplier-pantry-supply",
+    "route": "snapshot",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "recovery",
+    "route": "snapshot",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "support",
+    "route": "snapshot",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "manager",
+    "route": "inventory",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "items"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "staff",
+    "route": "inventory",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "items"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "support",
+    "route": "support",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "storage",
+      "model",
+      "logs"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "manager",
+    "route": "drafts/draft-001/approval",
+    "expected": 200,
+    "status": 200,
+    "keys": [
+      "account",
+      "state",
+      "storage",
+      "recordId"
+    ],
+    "unchanged": false,
+    "pass": true
+  },
+  {
+    "account": "staff",
+    "route": "drafts/draft-002/approval",
+    "expected": 403,
+    "status": 403,
+    "keys": [
+      "code",
+      "message"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "supplier",
+    "route": "inventory",
+    "expected": 403,
+    "status": 403,
+    "keys": [
+      "code",
+      "message"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "recovery",
+    "route": "inventory",
+    "expected": 403,
+    "status": 403,
+    "keys": [
+      "code",
+      "message"
+    ],
+    "unchanged": true,
+    "pass": true
+  },
+  {
+    "account": "manager",
+    "route": "support",
+    "expected": 403,
+    "status": 403,
+    "keys": [
+      "code",
+      "message"
+    ],
+    "unchanged": true,
+    "pass": true
+  }
+]

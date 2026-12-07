@@ -210,3 +210,11 @@ The authenticated export and direct diagram checks establish the before-state. F
 | 8 | UC.2.12 | 319936 | Ask PANTRI About Inventory |
 | 8 | UC.2.13 | 319937 | Provide Grounded Inventory Answer |
 | 8 | UC.2.15 | 319941 | Review Grounded Inventory Answer (UC.2.14 is unused; the team kept these Actions out of the UC.2 Action diagram) |
+
+## December 2–6 V&V and Advice Updates
+
+Subsequent verification, validation, and model quality updates in Project 687 brought the unique exported entity count to **731 entities** and **5,668 directional relationships** (`evidence/chapter14/model/PANTRI_Final.xml`, Dec. 6, 2026):
+
+- **Advice generation and containment actions:** `P-F.0.5.2.1` (`325055`) Generate Candidate Planning Advice and `P-F.0.5.2.2` (`325078`) Validate Candidate Planning Advice.
+- **Chapter 14 V&V suite and artifacts:** Test Suite `VVT.0` (`322133`) with Test Cases `VVT.T1` (`322134`), `VVT.T2` (`322144`), `VVT.A1` (`322145`), `VVT.A2` (`322146`), and `VVT.W4` (`322147`); VCRM document `VVT.M` (`322135`, superseding legacy narrative `P-RVTM` `265662`); as-built decision record `VVT.D1` (`322148`); all-102 Requirement Quality Review `VVT.Q` (`325045`); glossary acronym `VVT.TERM.01 PANTRI` (`325054`).
+- **Release scope and rationales:** Updated `INT.01` (`319928`) scope notes to `main 0b834bc` and attached December 2026 classroom verification rationales across the 8 VCRM requirements (`SR.13`, `SR.14`, `P-AFR.18`, `P-AFR.20`, `P-NFR.02`, `P-NFR.03`, `P-PCR.SW.02`, `P-PCR.SW.03`).
