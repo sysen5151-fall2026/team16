@@ -12,6 +12,10 @@ Open [PANTRI](http://127.0.0.1:5173) after starting the service. See the [setup 
 
 ---
 
+## R4 verification
+
+Run [the R4 replay](verification/r4/README.md) for the strict server checks and evidence boundaries. For recovery requests, first issue a matching one-use code in the PANTRI Support role. See [the recovery walkthrough](classroom-demo/docs/use-cases/uc-11-recovery-partner-processes-waste-collection-request.md).
+
 ## Previous PMC2 product: PANTRI_App.html (reference)
 
 **PANTRI_App.html** was used for the PMC2 team video. This is the original classroom Drive app, reviewed directly on 2026-11-08. Its UI and business logic are unchanged; four function/ICOM comments were added for traceability. Open the HTML in a browser, with synthetic localStorage data and explicitly simulated supplier responses.

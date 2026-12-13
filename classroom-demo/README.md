@@ -45,7 +45,7 @@ Set PANTRI_MODEL_ENABLED to 1 for the local model. Other optional settings are P
 | --- | --- |
 | First minute | Manager verifies the overview and opens the Sliced beef draft, reviews the calculation, changes 4 kg to 5 kg and approves. |
 | Second minute | Supplier confirms in the supplier workspace. Staff opens the pending receipt and records 5 kg. Inventory moves from 8 kg to 13 kg when the receipt is recorded. |
-| Third minute | Staff records 1 kg waste, manager requests recovery, and partner accepts and records collection. Manager opens Today in Reports, then asks about Sliced beef and compares the 11 kg answer to Inventory. |
+| Third minute | Staff records 1 kg waste, support issues a one-use code, the manager requests recovery, and partner accepts and records collection. Manager opens Today in Reports, then asks about Sliced beef and compares the 11 kg answer to Inventory. |
 
 Use the detailed scripts for set-up, controls, expected values and modeled boundaries.
 
@@ -110,7 +110,11 @@ node classroom-demo/study/assistant-eval.mjs
 
 ## Known limits and handover
 
-**Sign in by role. Passwords are not used in this release..** Use the loopback service with the synthetic data. One restaurant and one PANTRI process own the file. Partner workspaces represent human actions in the classroom and do not send messages to real suppliers or recovery organizations. The support console shows service and model health, checkpoint metadata, and the recent operation/error log. Its log resets when the service restarts.
+**Sign in by role. Passwords are not used in this release..** Use the loopback service with the synthetic data. One restaurant and one PANTRI process own the file. Partner workspaces represent human actions in the classroom and do not send messages to real suppliers or recovery organizations. The support console shows service and model health, checkpoint metadata, and the recent operation/error log. The last 100 entries are read from the local .observations.jsonl journal after a restart. Store and retire that file alongside the state file. Resetting demo business data does not clear the journal.
+
+### R4 collection walkthrough
+
+Switch to **PANTRI Support**. Under **Authorize a collection** use a new code such as rec-001, batch-001, 1 kg, Community Food Recovery and the exact window **Today, 14:00–16:00**. Choose **Authorize**. Switch to Restaurant Manager, start a new recovery request, enter the same terms and the support code. The ticket can be consumed once. A different window, quantity or partner requires a new ticket. The process uses local demo roles, not identity verification. [Replay and control specifications](../verification/r4/README.md).
 
 **Sessions and assistant history.** Sessions live in the service process. After a restart, the browser returns to sign-in when it detects the expired session. Select an account again to access the saved records. The assistant covers the English question types listed above and can ask you to rephrase ambiguous questions. Its conversation history clears on page reload or account change.
 

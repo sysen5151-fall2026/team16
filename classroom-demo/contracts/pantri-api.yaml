@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: PANTRI classroom demo API
-  version: 1.0.0
+  version: 1.1.0
   description: |
     Same-origin JSON API for one synthetic restaurant on one local service process.
     Select a demo account to obtain a process-local bearer token. Sign in again if
@@ -40,6 +40,237 @@ tags:
   - name: Decision Presentation
   - name: Service Continuity
 paths:
+  /api/policies:
+    post:
+      tags:
+      - Service Continuity
+      summary: Support — Advance the active restaurant policy by one version.
+      responses:
+        '200':
+          description: Scoped result returned.
+        '400':
+          description: Invalid input.
+        '403':
+          description: Disallowed role, scope or policy.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - restaurantId
+              - version
+              - start
+              - end
+              - tasks
+              - operationId
+              additionalProperties: false
+              properties:
+                restaurantId:
+                  type: string
+                version:
+                  type: integer
+                start:
+                  type: string
+                end:
+                  type: string
+                tasks:
+                  type: array
+                  items:
+                    type: string
+                operationId:
+                  type: string
+  /api/commands:
+    post:
+      tags:
+      - Service Continuity
+      summary: Support — Authorize collection or scoped export. Collection needs batchId, quantity, partnerId
+        and requestedWindow. Export needs reference.
+      responses:
+        '200':
+          description: Scoped result returned.
+        '400':
+          description: Invalid input.
+        '403':
+          description: Disallowed role, scope or policy.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - restaurantId
+              - commandId
+              - task
+              - policyVersion
+              - operationId
+              additionalProperties: false
+              properties:
+                restaurantId:
+                  type: string
+                commandId:
+                  type: string
+                task:
+                  type: string
+                policyVersion:
+                  type: integer
+                operationId:
+                  type: string
+                reference:
+                  type: string
+                batchId:
+                  type: string
+                quantity:
+                  type: number
+                partnerId:
+                  type: string
+                requestedWindow:
+                  type: string
+  /api/orders/{id}/disposition:
+    post:
+      tags:
+      - Service Continuity
+      summary: Support — Record an open exception follow-up while retaining the prior action.
+      responses:
+        '200':
+          description: Scoped result returned.
+        '400':
+          description: Invalid input.
+        '403':
+          description: Disallowed role, scope or policy.
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - restaurantId
+              - commandId
+              - policyVersion
+              - action
+              - reason
+              - operationId
+              additionalProperties: false
+              properties:
+                restaurantId:
+                  type: string
+                commandId:
+                  type: string
+                policyVersion:
+                  type: integer
+                action:
+                  type: string
+                reason:
+                  type: string
+                operationId:
+                  type: string
+  /api/observations:
+    post:
+      tags:
+      - Operational Records
+      summary: Staff or manager — Record totals and preserve the previous observation.
+      responses:
+        '200':
+          description: Scoped result returned.
+        '400':
+          description: Invalid input.
+        '403':
+          description: Disallowed role, scope or policy.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - restaurantId
+              - date
+              - covers
+              - opportunities
+              - unavailable
+              - operationId
+              additionalProperties: false
+              properties:
+                restaurantId:
+                  type: string
+                date:
+                  type: string
+                covers:
+                  type: integer
+                opportunities:
+                  type: integer
+                unavailable:
+                  type: integer
+                operationId:
+                  type: string
+  /api/information:
+    post:
+      tags:
+      - Decision Presentation
+      summary: Manager — Read stock, advice or metrics. Advice requires dailyDemand. Metrics require the full
+        site roster.
+      responses:
+        '200':
+          description: Scoped result returned.
+        '400':
+          description: Invalid input.
+        '403':
+          description: Disallowed role, scope or policy.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+              - restaurantId
+              - ingredientIds
+              - task
+              - start
+              - end
+              additionalProperties: false
+              properties:
+                restaurantId:
+                  type: string
+                ingredientIds:
+                  type: array
+                  items:
+                    type: string
+                task:
+                  type: string
+                start:
+                  type: string
+                end:
+                  type: string
+                dailyDemand:
+                  type: number
+  /api/handover:
+    get:
+      tags:
+      - Service Continuity
+      summary: Manager — Read a selected record set under a current export command.
+      responses:
+        '200':
+          description: Scoped result returned.
+        '400':
+          description: Invalid input.
+        '403':
+          description: Disallowed role, scope or policy.
+      parameters:
+      - name: commandId
+        in: query
+        required: true
+        schema:
+          type: string
   /api/health:
     get:
       operationId: getHealth
@@ -1115,10 +1346,11 @@ components:
           minItems: 1
           items:
             type: object
-            required: [ingredientId, managerQty]
+            required: [ingredientId, managerQty, unit]
             additionalProperties: false
             properties:
               ingredientId: { $ref: '#/components/schemas/Identifier' }
+              unit: { $ref: '#/components/schemas/Unit' }
               managerQty: { $ref: '#/components/schemas/Quantity' }
 
     InventoryRecord:
@@ -1207,9 +1439,10 @@ components:
         operationId: { $ref: '#/components/schemas/OperationId' }
     RecoveryRequest:
       type: object
-      required: [batchId, quantity, partnerId, requestedWindow, operationId]
+      required: [batchId, quantity, partnerId, requestedWindow, operationId, commandId]
       additionalProperties: false
       properties:
+        commandId: { $ref: '#/components/schemas/Identifier' }
         batchId: { $ref: '#/components/schemas/Identifier' }
         quantity: { $ref: '#/components/schemas/PositiveQuantity' }
         partnerId:
