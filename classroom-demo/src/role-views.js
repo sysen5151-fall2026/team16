@@ -259,6 +259,7 @@ function renderSupportPage(state, ui) {
   const recent = [...(logs ?? [])].sort((a, b) => String(b.at ?? '').localeCompare(String(a.at ?? '')));
   const errors = recent.filter(log => ['error', 'failed', 'rejected'].includes(log.outcome) || log.fallback).slice(0, 10);
   return title + `
+    ${ui.support.policy ? '<section class="card role-section"><div class="card-body"><h2>Authorize a collection</h2><p>Match the manager’s batch, quantity, partner and pickup window. Issue a unique one-use code.</p><form data-form="support-command"><label>Code <input name="commandId" required maxlength="80"></label> <label>Batch ID <input name="batchId" required></label> <label>Quantity <input name="quantity" type="number" min="0.001" step="0.001" required></label> <label>Partner <input name="partnerId" value="Community Food Recovery" required></label> <label>Pickup window <input name="requestedWindow" required></label> <button type="submit" class="primary">Authorize</button><output role="status"></output></form></div></section>' : ''}
     <div class="support-metrics">
       <section class="card"><div class="card-head"><h2>Service</h2></div><div class="card-body"><strong>${esc(status(health?.status))}</strong></div></section>
       <section class="card"><div class="card-head"><h2>Local model</h2></div><div class="card-body">

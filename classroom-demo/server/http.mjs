@@ -1,3 +1,6 @@
+import { readFileSync, appendFileSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
+import { controlRoutes, currentPolicy, requirePolicy } from './continuity/controls.mjs';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
@@ -17,16 +20,26 @@ const htmlFile = new URL('../PANTRI_Final.html', import.meta.url);
 const allRoutes = [...continuityRoutes, ...recordRoutes, ...purchaseRoutes, ...recoveryRoutes, ...presentationRoutes, ...assistantRoutes];
 const auditLimit = 100;
 
-function createAudit(logger) {
+function createAudit(logger, journal, site, serviceRevision=0) {
   const entries = [];
+  let gap=false;
+  if (journal) {
+    try {
+      const saved=readFileSync(journal,'utf8').trim().split('\n').slice(-auditLimit).map(s=>JSON.parse(s));
+      entries.push(...saved.filter(x=>x.restaurantId===site));
+    } catch(error){ if(error.code!=='ENOENT'||serviceRevision>0)gap=true; }
+  }
   return {
     record(event) {
-      const entry = { at: new Date().toISOString(), ...event };
+      const key=event.event?.split(' ')[1]?.split('/')[2] || 'service';
+      const source=({inventory:'P-F.0.1',observations:'P-F.0.1',reports:'P-F.0.2',drafts:'P-F.0.3',orders:'P-F.0.3',recoveries:'P-F.0.4',information:'P-F.0.5',snapshot:'P-F.0.5'})[key] || 'P-F.0.6';
+      const entry={at:new Date().toISOString(),...event,...(journal?{source,restaurantId:site,taskId:randomUUID()}:{})};
+      if(journal)try{appendFileSync(journal,JSON.stringify(entry)+'\n',{mode:0o600});}catch{gap=true;}
       if (entries.length >= auditLimit) entries.shift();
       entries.push(entry);
       logger(JSON.stringify(entry));
     },
-    recent: () => [...entries].reverse(),
+    gap:()=>gap, recent: () => [...entries].reverse(),
   };
 }
 
@@ -75,7 +88,7 @@ async function servePage(request, response, pathname) {
 }
 
 export function createPantriServer({
-  dataFile,
+  dataFile, strict = false, restaurantId = 'restaurant-demo-1', minimumRevision=0, countContext, uncertainOrders=[],
   modelEnabled = process.env.PANTRI_MODEL_ENABLED !== '0',
   modelBaseUrl = process.env.PANTRI_OLLAMA_URL,
   modelName = process.env.PANTRI_OLLAMA_MODEL,
@@ -83,9 +96,11 @@ export function createPantriServer({
   logger = console.log,
 } = {}) {
   const file = resolveDataFile(dataFile);
-  const service = openState(file);
+  identifier(restaurantId,'Restaurant');
+  const service = openState(file, restaurantId);
+  const routes=strict ? [...allRoutes,...controlRoutes] : allRoutes;
   const sessions = createSessions();
-  const audit = createAudit(logger);
+  const audit = createAudit(logger,strict ? file+'.observations.jsonl' : null,restaurantId,service.getSnapshot().revision);
   const timeoutMs = Number.isInteger(modelTimeoutMs) && modelTimeoutMs >= 1 && modelTimeoutMs <= 60000
     ? modelTimeoutMs : 8000;
   const explain = createModelAdapter({
@@ -101,15 +116,29 @@ export function createPantriServer({
       const url = new URL(request.url, 'http://127.0.0.1');
       if (await servePage(request, response, url.pathname)) return;
       validateOrigin(request);
-      chosen = allRoutes.find(item => item.method === request.method && item.matcher.test(url.pathname));
+      chosen = routes.find(item => item.method === request.method && item.matcher.test(url.pathname));
       if (!chosen) throw new HttpError(404, 'NOT_FOUND', 'That PANTRI route was not found.');
 
       if (chosen.roles) {
         account = sessions.getAccount(request.headers.authorization);
         if (!chosen.roles.includes(account.role)) forbidden();
       }
+      if(strict && account){
+        const selectors=url.searchParams.getAll('restaurantId');
+        if(selectors.length>1 || (selectors.length===1 && selectors[0]!==restaurantId))forbidden();
+        const policy=currentPolicy(service.getSnapshot());
+        const requested=request.headers['x-pantri-policy'];
+        if(requested!==undefined && requested!==String(policy.version)) forbidden();
+        if(service.getSnapshot().revision<minimumRevision)throw new HttpError(503,'STALE_SNAPSHOT','Reconcile the latest confirmed revision.');
+        if(chosen.path==='/api/storage/raw' || chosen.path==='/api/checkpoints/previous') requirePolicy(service.getSnapshot(),'export',policy.version);
+      }
+      if(strict && account && service.getProblem() &&
+         !['/api/storage/raw','/api/demo/reset','/api/support','/api/snapshot'].includes(chosen.path))
+        throw new HttpError(503,'QUARANTINE','Reconcile the saved data first.');
       const resource = chosen.matcher.exec(url.pathname)[1];
       const id = resource === undefined ? undefined : identifier(resource, 'Record');
+      if(strict && chosen.path==='/api/orders/:id/dispatch' && uncertainOrders.includes(id))
+        throw new HttpError(409,'RECONCILE','Confirm the external outcome before retrying.');
       const hasBody = chosen.method === 'POST' || chosen.method === 'PATCH';
       const write = hasBody && !chosen.readOnly;
       const body = hasBody ? await readJson(request) : undefined;
@@ -121,14 +150,31 @@ export function createPantriServer({
 
       const state = service.getSnapshot();
       const payload = await chosen.handle({
-        account, body, id, state, service, sessions, audit, explain, query: url.searchParams,
+        strict, countContext, account, body, id, state, service, sessions, audit, explain, query: url.searchParams,
         op: write && account ? requestId(account, chosen, id, body.operationId) : undefined,
         present(next, recordId) {
           return { account, state: scopedState(next, account), storage: storageStatus(service), recordId };
         },
-        ...(write && { commit: work => commandResult(service.commit(work)) }),
+        ...(write && { commit: work => commandResult(service.commit(current=>{
+          const res=work(current);
+          if(strict && res.ok && res.value!==current && ['orders','drafts'].includes(chosen.path.split('/')[2])){
+            const s=res.value;
+            const order=s.orders.find(o=>o.id===id || o.sourceDraftId===id);
+            const draft=s.drafts.find(d=>d.id===(order?.sourceDraftId||id));
+            const ledger=(s.purchaseLedger??=[]);
+            const eventId=requestId(account,chosen,id,body.operationId);
+            const previous=ledger.find(e=>e.orderId===order?.id && e.eventType.endsWith('/approval'));
+            const approvalRef=chosen.path.endsWith('/approval') ? eventId : previous?.eventId??null;
+            if(!ledger.some(e=>e.eventId===eventId)) ledger.push({eventId,restaurantId,actor:account.id,
+              eventType:chosen.method+' '+chosen.path,at:new Date().toISOString(),
+              draftId:draft.id,orderId:order?.id??null,version:order?.approvedVersion??draft.version,approvalRef,
+              lines:structuredClone(order?.approvedLines??draft.lines),state:order?.supplierStatus??draft.status});
+          }
+          return res;
+        })) }),
       });
-      if (write) audit.record({ type: 'operation', event: chosen.method + ' ' + chosen.path,
+      if (write || (strict && account)) audit.record({ type: 'operation', event: chosen.method + ' ' + chosen.path,
+        ...(strict && account ? {recordRef:payload.recordId || id,revision:service.getSnapshot().revision}:{}),
         role: account?.role ?? payload.account?.role, outcome: 'ok', elapsedMs: Math.round(performance.now() - started) });
       json(response, chosen.path === '/api/sessions' ? 201 : 200, payload);
     } catch (error) {

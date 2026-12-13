@@ -6,7 +6,7 @@ const risks = ['attention', 'healthy', 'low', 'expiring', 'expired', 'unknown'];
 const movementKinds = ['receipt', 'usage', 'count', 'waste'];
 
 function recordMovement(context) {
-  const { body, state, account, op, commit, present } = context;
+  const { countContext, body, state, account, op, commit, present } = context;
   const kind = oneOf(body.kind, movementKinds, 'Record type');
   const common = ['kind', 'ingredientId', 'batchId', 'unit', 'operationId', 'reason'];
   const receipt = kind === 'receipt';
@@ -34,7 +34,19 @@ function recordMovement(context) {
     if (orderId) findRecord(state.orders, orderId, 'Order');
     Object.assign(input, { expiresOn: body.expiresOn, unitCostCents: cents, orderId });
   }
-  const next = commit(current => applyInventoryCommand(current, input));
+  const next = commit(current => {
+    const result=applyInventoryCommand(current,input);
+    if(countContext && input.kind==='count' && result.ok && result.value!==current) {
+      const {userId,occurredAt}=countContext(account);
+      check(typeof userId==='string' && userId.length>0 && /[+-]\d\d:\d\d$/.test(occurredAt) && Number.isFinite(Date.parse(occurredAt)),'Invalid signed observation context.');
+      const event=result.value.inventoryEvents.at(-1);
+      event.sourceActor=userId;
+      event.sourceTime=occurredAt;
+      event.occurredAt=new Date(occurredAt).toISOString().slice(0,19);
+      result.value.batches.find(x=>x.id===event.batchId).updatedAt=event.occurredAt;
+    }
+    return result;
+  });
   return present(next, next.inventoryEvents.find(event => event.operationId === op)?.id);
 }
 

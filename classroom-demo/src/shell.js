@@ -521,6 +521,7 @@ function recoveryForm(state, overlay, ui) {
         : '<p class="notice compact">This ingredient has no unreserved stock in a known, unexpired batch.</p>'}
       ${partners.length ? selectField(overlay, 'partnerId', 'Recovery partner', partners, partners[0])
         : '<p class="notice compact">No recovery partners are available. Reopen this request after accounts load.</p>'}
+      ${field(overlay, 'commandId', 'Support authorization code', '', 'text', 'required maxlength="80"')}
       ${field(overlay, 'requestedWindow', 'Pickup window', 'Today, 14:00–16:00', 'text', 'required maxlength="120"')}
       ${noteField(overlay, 'note', 'Coordination notes', '', false)}
       ${selected ? stockPreview('Available after reservation', maximum, item.unit, -1) : ''}

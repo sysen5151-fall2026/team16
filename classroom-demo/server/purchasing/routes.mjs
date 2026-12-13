@@ -5,7 +5,7 @@ import { check, fields, findRecord, identifier, oneOf, route, text, version } fr
 
 const managers = ['manager'];
 
-function updateDraft({ body, state, id, op, commit, present }) {
+function updateDraft({ strict, body, state, id, op, commit, present }) {
   fields(body, ['version', 'edits', 'operationId']);
   const draft = findRecord(state.drafts, id, 'Draft');
   const currentVersion = version(body.version);
@@ -13,11 +13,12 @@ function updateDraft({ body, state, id, op, commit, present }) {
     'Provide at least one valid draft line and no more than the number on the draft.');
   const ingredients = new Set();
   for (const edit of body.edits) {
-    fields(edit, ['ingredientId', 'managerQty']);
+    fields(edit, ['ingredientId', 'managerQty', 'unit']);
     const ingredientId = identifier(edit.ingredientId, 'Ingredient');
     check(!ingredients.has(ingredientId), 'Each ingredient can appear once in the edits.');
     ingredients.add(ingredientId);
     const line = draft.lines.find(item => item.ingredientId === ingredientId);
+    if(strict || edit.unit!==undefined) check(line && edit.unit===line.unit, "Provide the original stock unit.");
     check(line && validQuantity(edit.managerQty, line.unit, true) && edit.managerQty === qty(edit.managerQty),
       'Enter a valid quantity for a line in this draft.');
   }

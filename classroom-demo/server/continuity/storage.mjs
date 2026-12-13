@@ -42,22 +42,22 @@ function readState(file) {
   }
 }
 
-export function seedStateFile(file) {
-  atomicWrite(file, serializeState(createSeed()));
+export function seedStateFile(file,site) {
+  atomicWrite(file, serializeState(createSeed(site)));
 }
 
-export function openState(file) {
+export function openState(file,site) {
   let missing = false;
   try {
     missing = readState(file) === null;
   } catch {
     // Preserve an unreadable file so the shared service can report the recovery problem.
   }
-  if (missing) seedStateFile(file);
+  if (missing) seedStateFile(file,site);
   return createDemoService({
     getItem: () => readFileSync(file, 'utf8'),
     setItem: (_, data) => atomicWrite(file, data),
-  });
+  },site);
 }
 
 export function storageStatus(service) {

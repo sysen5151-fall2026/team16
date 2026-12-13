@@ -612,6 +612,18 @@ root.addEventListener('submit', event => {
   const kind = form.dataset.form;
   if (!kind) return;
   event.preventDefault();
+  if(kind==='support-command'){
+    if(interactionBusy() || ui.account?.role!=='support')return;
+    const f=Object.fromEntries(new FormData(form));
+    const result=form.querySelector('output');
+    const policy=ui.support.policy;
+    form.querySelector('button').disabled=true;
+    api.write('/api/commands',{...f,task:'collection',quantity:Number(f.quantity),restaurantId:policy.restaurantId,policyVersion:policy.version})
+      .then(r=>{result.textContent='Authorized. Give the manager code '+r.recordId;})
+      .catch(e=>{result.textContent=e.message;})
+      .finally(()=>{form.querySelector('button').disabled=false;});
+    return;
+  }
   if (kind === 'ask-assistant') return void submitAssistant(form.elements.question.value);
   const { state, overlay } = ui;
   if (interactionBusy() || !state || !overlay) return;
@@ -621,7 +633,7 @@ root.addEventListener('submit', event => {
       return void mutate('/api/inventory/records', movementInput(state, overlay, values), 'Inventory record saved.', () => closeOverlay(true));
     case 'draft': {
       const draft = state.drafts.find(draft => draft.id === overlay.id);
-      const edits = draft.lines.map(line => ({ ingredientId: line.ingredientId, managerQty: Number(values['qty_' + line.ingredientId]) }));
+      const edits = draft.lines.map(line => ({ ingredientId: line.ingredientId, unit:line.unit, managerQty: Number(values['qty_' + line.ingredientId]) }));
       return void mutate(draftPath(overlay.id), { version: Number(values.version), edits }, 'Draft saved. Approval is required.', undefined, { method: 'PATCH' });
     }
     case 'supplier-response': {
@@ -633,7 +645,7 @@ root.addEventListener('submit', event => {
     case 'recovery-request': {
       const body = {
         batchId: values.batchId, quantity: Number(values.quantity), partnerId: values.partnerId,
-        requestedWindow: values.requestedWindow, note: values.note,
+        commandId:values.commandId, requestedWindow: values.requestedWindow, note: values.note,
       };
       return void mutate('/api/recoveries', body, 'Recovery requested. Quantity reserved.', result => {
         ui.wasteTab = 'recovery';

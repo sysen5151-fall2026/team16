@@ -160,6 +160,8 @@ function orderOverlay(state, overlay) {
     actions: button('Create follow-up draft', 'new-draft-from-order', `data-id="${esc(order.id)}"`, 'secondary', 'plus') + actions,
     body: `<div class="status-pair"><div><small>Supplier</small>${badge(order.supplierStatus)}</div>
       <div><small>Receiving</small>${badge(order.fulfillmentStatus)}</div></div>
+      <p>Responsible owner <strong>${esc(order.owner || 'Unassigned')}</strong></p>
+      <p>Follow-up ${esc(order.followUp || 'No action recorded')}</p>
       <h3 class="section-heading">Approved snapshot <span>v${order.approvedVersion}</span></h3>
       <div class="approved-lines">${order.approvedLines.map(line => `<div><span>${esc(ingredientName(state, line.ingredientId))}
         <small class="block muted">Received ${amount(order.receivedQuantities[line.ingredientId] ?? 0)} ${esc(line.unit)}</small></span>

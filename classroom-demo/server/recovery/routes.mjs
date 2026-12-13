@@ -1,10 +1,11 @@
+import { permission } from '../continuity/controls.mjs';
 import { cancelRecovery, eventTime, qty, recordCollection, recordRecoveryEvent, requestRecovery,
   validQuantity, validTimestamp } from '../../src/domain.js';
 import { requirePartner, scopedState } from '../continuity/access.mjs';
 import { check, fields, findRecord, identifier, oneOf, route, text } from '../validation.mjs';
 
-function newRequest({ body, state, sessions, op, commit, present }) {
-  fields(body, ['batchId', 'quantity', 'partnerId', 'requestedWindow', 'note', 'operationId']);
+function newRequest({ strict, body, state, sessions, op, commit, present }) {
+  fields(body, ['batchId', 'quantity', 'partnerId', 'requestedWindow', 'note', 'operationId', 'commandId']);
   const { partnerId } = body;
   check(sessions.accounts.some(account => account.role === 'recovery' && account.name === partnerId),
     'Choose a registered recovery partner.');
@@ -18,6 +19,12 @@ function newRequest({ body, state, sessions, op, commit, present }) {
     requestedWindow: text(body.requestedWindow, 'Pickup window', 120),
     note: text(body.note, 'Note', 500, { optional: true, allowEmpty: true }),
   };
+  if(strict) {
+    const c=permission(state, identifier(body.commandId,'Support command'),'collection');
+    check(['batchId','partnerId','requestedWindow','quantity'].every(k=>input[k]===c[k]),'The support command does not match the request.');
+    check(!state.recoveries.some(r=>r.commandId===c.commandId && r.createdByOperation!==op),'Command already consumed.');
+    input.commandId=c.commandId;
+  }
   const next = commit(current => requestRecovery(current, input, op));
   return present(next, next.recoveries.find(item => item.createdByOperation === op)?.id);
 }

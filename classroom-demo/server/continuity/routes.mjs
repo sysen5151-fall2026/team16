@@ -1,3 +1,4 @@
+import { currentPolicy } from './controls.mjs';
 import { commandResult, fields, HttpError, identifier, route } from '../validation.mjs';
 import { storageStatus } from './storage.mjs';
 
@@ -27,7 +28,7 @@ export const continuityRoutes = [
     if (raw === null) throw new HttpError(404, 'NOT_FOUND', 'No saved state record is available.');
     return { raw };
   }),
-  route('GET', '/api/support', ['support'], ({ service, explain, audit }) => ({
-    storage: storageStatus(service), model: explain.health(), logs: audit.recent(),
+  route('GET', '/api/support', ['support'], ({ service, explain, audit, state, strict }) => ({
+    storage: storageStatus(service), model: explain.health(), logs: audit.recent(), ...(strict?{policy:currentPolicy(state),observationGap:audit.gap()}:{}),
   })),
 ];

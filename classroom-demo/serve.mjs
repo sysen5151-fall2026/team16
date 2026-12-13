@@ -6,7 +6,7 @@ if (!Number.isInteger(port) || port < 0 || port > 65535) {
   process.exitCode = 1;
 } else {
   try {
-    const server = createPantriServer();
+    const server = createPantriServer({strict:true});
     server.once('error', error => {
       console.error('PANTRI could not start: ' + error.code);
       process.exitCode = 1;
