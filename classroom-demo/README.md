@@ -15,13 +15,24 @@ npm.cmd start --prefix classroom-demo
 
 The verified direct launch runs node classroom-demo/build.mjs followed by node classroom-demo/serve.mjs from the repository root.
 
+## Run on macOS or Linux
+
+Use Terminal with Node.js 22 or later, Git, and a current browser. The commands are the same, with `npm` in place of `npm.cmd`.
+
+~~~bash
+git clone https://github.com/sysen5151-fall2026/team16.git
+cd team16
+npm run seed --prefix classroom-demo
+npm start --prefix classroom-demo
+~~~
+
 Open [PANTRI](http://127.0.0.1:5173) and choose **Restaurant Manager**. The sample dataset describes one restaurant on October 21, 2026. It begins with 132 tracked ingredients, 3 drafts, 7 ingredients with a primary Low stock status, and 8 kg of Sliced beef on hand. On first start, PANTRI seeds the data file automatically if it is missing.
 
-The seven accounts across five roles share the data in `classroom-demo/data/pantri-state.json`. At sign-in or under **Switch role**, choose the supplier account for **Prime Foods**, **Fresh Fields Produce**, or **Pantry Supply Co.** Each supplier sees orders sent to its own organization. **Community Food Recovery** is the registered recovery partner available in the manager's request form. **Data tools → Reset data** resets the shared data for another run. Run the seed command with the app stopped when recreating data from PowerShell.
+The seven accounts across five roles share the data in `classroom-demo/data/pantri-state.json`. At sign-in or under **Switch role**, choose the supplier account for **Prime Foods**, **Fresh Fields Produce**, or **Pantry Supply Co.** Each supplier sees orders sent to its own organization. **Community Food Recovery** is the registered recovery partner available in the manager's request form. **Data tools → Reset data** resets the shared data for another run. Run the seed command with the app stopped when recreating data from PowerShell or Terminal.
 
 ## Start the local model
 
-Install [Ollama for Windows](https://ollama.com/download/windows) and start Ollama. Run these commands in PowerShell before starting PANTRI.
+Install [Ollama](https://ollama.com/download) for Windows, macOS or Linux and start Ollama. Run these commands in PowerShell or Terminal before starting PANTRI.
 
 ~~~powershell
 ollama pull qwen2.5:3b
@@ -35,6 +46,12 @@ PANTRI can run with Node alone. If Ollama or the model is unavailable, the purch
 ~~~powershell
 $env:PANTRI_MODEL_ENABLED = '0'
 npm.cmd start --prefix classroom-demo
+~~~
+
+On macOS or Linux:
+
+~~~bash
+PANTRI_MODEL_ENABLED=0 npm start --prefix classroom-demo
 ~~~
 
 Set PANTRI_MODEL_ENABLED to 1 for the local model. Other optional settings are PANTRI_DEMO_PORT (default 5173), PANTRI_DATA_FILE (path to the server's JSON), PANTRI_OLLAMA_URL (default http://127.0.0.1:11434), PANTRI_OLLAMA_MODEL (default qwen2.5:3b), and PANTRI_MODEL_TIMEOUT_MS (per chat call). The Ollama URL must be HTTP loopback.
@@ -96,6 +113,13 @@ npm.cmd test --prefix classroom-demo
 npm.cmd test
 ~~~
 
+On macOS or Linux:
+
+~~~bash
+npm test --prefix classroom-demo
+npm test
+~~~
+
 The classroom tests rebuild the release bundle and exercise the workflows, API roles and continuity, guarded explanations, and assistant interpretation and fallback with local test stubs. For a local model timing run, stop PANTRI and run the following command. It unloads only qwen2.5:3b to measure cold requests.
 
 ~~~powershell
@@ -110,7 +134,7 @@ node classroom-demo/study/assistant-eval.mjs
 
 ## Known limits and handover
 
-**Sign in by role. Passwords are not used in this release..** Use the loopback service with the synthetic data. One restaurant and one PANTRI process own the file. Partner workspaces represent human actions in the classroom and do not send messages to real suppliers or recovery organizations. The support console shows service and model health, checkpoint metadata, and the recent operation/error log. The last 100 entries are read from the local .observations.jsonl journal after a restart. Store and retire that file alongside the state file. Resetting demo business data does not clear the journal.
+**Sign in by role. Passwords are not used in this release.** Use the loopback service with the synthetic data. One restaurant and one PANTRI process own the file. Partner workspaces represent human actions in the classroom and do not send messages to real suppliers or recovery organizations. The support console shows service and model health, checkpoint metadata, and the recent operation/error log. The last 100 entries are read from the local .observations.jsonl journal after a restart. Store and retire that file alongside the state file. Resetting demo business data does not clear the journal.
 
 ### R4 collection walkthrough
 
@@ -122,4 +146,4 @@ If the saved approval and order conflict, the service quarantines transaction wr
 
 ### Platform scope
 
-Recorded verification runs were executed on Windows 11 (Node.js 22+/24.x, Edge, optional Ollama `qwen2.5:3b`). The Node.js standard-library service and browser UI use cross-platform APIs; macOS and Linux runs remain outside the recorded Windows verification evidence.
+Recorded verification runs were executed on Windows 11 (Node.js 22+/24.x, Edge, optional Ollama `qwen2.5:3b`). The Node.js standard-library service and browser UI use cross-platform APIs. Continuous integration runs both test suites on Ubuntu with Node 22. On December 18, 2026 the macOS commands above were run on a fresh checkout (Node 24.14.1): seed, start, the health check and both test suites passed. The recorded evidence in this repository remains the Windows runs.
